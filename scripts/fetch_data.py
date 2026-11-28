@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Fetch fixtures, results, tables, rest days, weather and a numbers-only estimate, then write data.json."""
-import json, os, sys, time, math, datetime, urllib.request, urllib.parse, urllib.error
+import json, os, sys, time, math, hashlib, datetime, urllib.request, urllib.parse, urllib.error
 
 TOKEN = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
 GROQ = os.environ.get("GROQ_API_KEY", "").strip()
@@ -119,6 +119,8 @@ TEAM_CITY = {
 }
 
 MISSING = set()
+AI_CACHE = {}
+AI_BUDGET = [6]          # max AI calls per run; everything else is served from the cache or written from the numbers
 
 def ar(team):
     """Arabic display name for a team. Falls back to the English name and records it."""
@@ -359,40 +361,56 @@ def build_text(m):
         parts.append(s + ".")
     return "\n".join(parts)
 
+def facts_for(m):
+    return {"home": m["home"], "away": m["away"], "competition": m.get("compAr"),
+            "kickoff_cairo": m.get("cairo"), "table": (m.get("pre") or {}).get("table"),
+            "form": (m.get("pre") or {}).get("form"), "rest_days": (m.get("pre") or {}).get("rest"),
+            "weather": (m.get("pre") or {}).get("weather"), "score": m.get("score"),
+            "scorers": (m.get("post") or {}).get("scorers"),
+            "estimate": (m.get("pre") or {}).get("pred")}
+
 def ai_text(m):
+    """AI wording for the reading, cached per match and only when the numbers changed."""
     if not GROQ: return None
-    facts = {"home": m["home"], "away": m["away"], "competition": m.get("compAr"),
-             "kickoff_cairo": m.get("cairo"), "table": (m.get("pre") or {}).get("table"),
-             "form": (m.get("pre") or {}).get("form"), "rest_days": (m.get("pre") or {}).get("rest"),
-             "weather": (m.get("pre") or {}).get("weather"), "score": m.get("score"),
-             "scorers": (m.get("post") or {}).get("scorers"),
-             "estimate": (m.get("pre") or {}).get("pred")}
+    import re
+    facts = facts_for(m)
+    h = hashlib.sha1(json.dumps(facts, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+    cached = AI_CACHE.get(str(m["id"]))
+    if cached and cached.get("h") == h:
+        return cached.get("t")
+    if AI_BUDGET[0] <= 0:
+        return None
     payload = {
         "model": "openai/gpt-oss-120b",
         "temperature": 0.2,
-        "max_tokens": 450,
+        "max_tokens": 900,
         "messages": [
-            {"role": "system", "content": "اكتب تحليل ماتش قصير بالمصري (4-6 سطور) اعتمادًا على البيانات المرفقة فقط. ممنوع تضيف أي رقم أو لاعب أو إصابة أو معلومة مش موجودة في البيانات. لو حاجة ناقصة اكتب (غير متوفر). ممنوع تتوقع نتيجة نهائية بشكل قاطع، استخدم صياغة قراءة. ممنوع أي كلام عن المراهنات. اكتب أسماء الفرق زي ما هي في البيانات."},
+            {"role": "system", "content": "اكتب تحليل ماتش قصير بالمصري (4-6 سطور) اعتمادًا على البيانات المرفقة فقط. ممنوع تضيف أي رقم أو لاعب أو إصابة أو معلومة مش موجودة في البيانات. لو حاجة ناقصة اكتب (غير متوفر). ممنوع تتوقع نتيجة نهائية بشكل قاطع، استخدم صياغة قراءة. ممنوع أي كلام عن المراهنات. اكتب أسماء الفرق زي ما هي في البيانات. متكتبش الساعة ولا التاريخ."},
             {"role": "user", "content": json.dumps(facts, ensure_ascii=False)},
         ],
     }
     req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions",
                                  data=json.dumps(payload).encode("utf-8"),
-                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + GROQ})
+                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + GROQ,
+                                          "User-Agent": "matchday-app/1.0 (+https://storysaqr-cmd.github.io/matchday/)"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             out = json.loads(r.read().decode("utf-8"))
-        text = out["choices"][0]["message"]["content"].strip()
+        text = (out["choices"][0]["message"].get("content") or "").strip()
+        if not text:
+            log("groq empty content"); return None
     except Exception as e:
         log("groq err", e); return None
-    # every number in the text must exist in the facts
-    import re
+    AI_BUDGET[0] -= 1
+    # every number in the text must exist in the facts (clock times are not numbers to check)
     allowed = set(re.findall(r"\d+", json.dumps(facts, ensure_ascii=False)))
-    for n in re.findall(r"\d+", text):
+    probe = re.sub(r"\d{1,2}:\d{2}", " ", text)
+    for n in re.findall(r"\d+", probe):
         if n not in allowed:
             log("ai rejected: number not in data:", n); return None
     if "إصاب" in text or "غياب" in text:
         log("ai rejected: injury talk"); return None
+    AI_CACHE[str(m["id"])] = {"h": h, "t": text}
     return text
 
 def main():
@@ -437,6 +455,7 @@ def main():
         budget -= 1
     save_json("tables.json", cache)
 
+    AI_CACHE.update(load_json("ai.json", {}))
     teams = load_json("teams.json", {})
     out = []
     for m in all_matches:
@@ -501,7 +520,8 @@ def main():
                 pre["pred"] = predict(hrow, arow, pre.get("rest"), pre.get("weather"))
                 pre["predNote"] = "التوقعات محسوبة من الترتيب والفورمة والراحة والجو."
         row["pre"] = pre
-        row["text"] = ai_text(row) or build_text(row)
+        near = -1 <= delta <= 1
+        row["text"] = (ai_text(row) if near else None) or build_text(row)
         out.append(row)
 
     out.sort(key=lambda x: x["utc"])
@@ -509,6 +529,7 @@ def main():
     with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
     save_json("teams.json", teams)
+    save_json("ai.json", AI_CACHE)
     if MISSING:
         log("MISSING ARABIC NAMES:", sorted(MISSING))
     log("wrote", len(out), "matches")
