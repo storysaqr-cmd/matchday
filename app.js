@@ -14,7 +14,11 @@ function formChips(f){
 function card(m){
   const mid = m.score ? `<div class="mid score" dir="ltr">${m.score[0]} - ${m.score[1]}</div>`
     : `<div class="mid ${m.status==='IN_PLAY'?'live':''}">${m.status==='IN_PLAY'?'مباشر':esc(m.cairo)}</div>`;
-  const hint = (m.pre && m.pre.pred) ? `<div class="hint">تقدير: ${m.pre.pred.pH}% · تعادل ${m.pre.pred.pD}% · ${m.pre.pred.pA}%</div>` : '';
+  const p0 = m.pre && m.pre.pred;
+  const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
+  let hint = '';
+  if(p0) hint = `<div class="hint">تقدير: ${p0.pH}% · تعادل ${p0.pD}% · ${p0.pA}%</div>`;
+  else if(upcoming) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
   return `<button class="card" onclick="openDetail(${m.id})">
     <div class="comp"><b>${esc(m.compAr)}</b><span>${esc(m.dateLabel)}${m.matchday?' · جولة '+m.matchday:''}</span></div>
     <div class="teams">
@@ -60,6 +64,13 @@ function openDetail(id){
     </div>`;
 
   let pred = '';
+  const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
+  if(!p && upcoming){
+    pred = `<div class="sec"><h3>التوقعات</h3>
+      <p>التوقعات تنزل قبل الماتش بـ6 ساعات${pre.predAtCairo?'، يعني الساعة '+esc(pre.predAtCairo):''}.</p>
+      <div class="note">ساعتها بتتحسب من الترتيب والفورمة والراحة والجو، وبتتحدث كل ما البيانات تتغير.</div>
+    </div>`;
+  }
   if(p){
     pred = `<div class="sec"><h3>تقدير من الأرقام</h3>
       <div class="two">
@@ -73,7 +84,7 @@ function openDetail(id){
         ${bar('تعادل', p.pD, '#64748b')}
         ${bar('فوز ' + esc(m.away), p.pA, '#38bdf8')}
       </div>
-      <div class="note">الحساب من الأهداف المسجلة والمستقبلة في الدوري ومن فارق الأرض. تقدير تقريبي، ومش نصيحة للمراهنة.</div>
+      <div class="note">الحساب من الأهداف المسجلة والمستقبلة في الدوري، والفورمة، والراحة، والجو. تقدير تقريبي، ومش نصيحة للمراهنة.</div>
     </div>`;
   }
 

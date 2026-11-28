@@ -72,6 +72,10 @@ TEAM_AR = {
  "Fluminense":"فلومينينسي","Grêmio":"جريميو","Internacional":"إنترناسيونال","Mineiro":"أتلتيكو مينيرو",
  "Mirassol":"ميراسول","Paranaense":"أتلتيكو بارانينسي","Santos":"سانتوس","São Paulo":"ساو باولو",
  "Vasco da Gama":"فاسكو دا جاما",
+ # أوروبا
+ "Bodø/Glimt":"بودو جليمت","Chapecoense":"شابيكوينسي","Club Brugge":"كلوب بروج","Fenerbahçe":"فنربخشة",
+ "Galatasaray":"جالطة سراي","LASK":"لاسك","PAE AEK":"أيك أثينا","Palmeiras":"بالميراس","Sabah FK":"صاباح",
+ "Shaktar":"شاختار","Sl. Bratislava":"سلوفان براتيسلافا","Slavia Praha":"سلافيا براغ","Viking":"فيكينج",
 }
 
 
@@ -109,6 +113,9 @@ TEAM_CITY = {
  "Coritiba":"Curitiba","Cruzeiro":"Belo Horizonte","Flamengo":"Rio de Janeiro","Fluminense":"Rio de Janeiro","Grêmio":"Porto Alegre",
  "Internacional":"Porto Alegre","Mineiro":"Belo Horizonte","Mirassol":"Mirassol","Paranaense":"Curitiba","Santos":"Santos",
  "São Paulo":"Sao Paulo","Vasco da Gama":"Rio de Janeiro",
+ "Bodø/Glimt":"Bodo","Chapecoense":"Chapeco","Club Brugge":"Bruges","Fenerbahçe":"Istanbul","Galatasaray":"Istanbul",
+ "LASK":"Linz","PAE AEK":"Athens","Palmeiras":"Sao Paulo","Sabah FK":"Baku","Shaktar":"Kyiv",
+ "Sl. Bratislava":"Bratislava","Slavia Praha":"Prague","Viking":"Stavanger",
 }
 
 MISSING = set()
@@ -210,13 +217,33 @@ def form_points(form):
 def poisson(k, lam):
     return math.exp(-lam) * (lam ** k) / math.factorial(k)
 
-def predict(hrow, arow):
-    """Rough estimate from league goals only: no injuries, no lineups, no corners."""
+def predict(hrow, arow, rest=None, weather=None):
+    """Estimate from league goals + form + rest + weather. No injuries, no lineups, no corners."""
     ph = max(1, hrow.get("p") or 1); pa = max(1, arow.get("p") or 1)
     att_h = (hrow.get("gf") or 0) / ph; def_h = (hrow.get("ga") or 0) / ph
     att_a = (arow.get("gf") or 0) / pa; def_a = (arow.get("ga") or 0) / pa
     xh = max(0.25, min(4.0, ((att_h + def_a) / 2.0) * 1.10))
     xa = max(0.25, min(4.0, ((att_a + def_h) / 2.0) * 0.92))
+    # form: last-5 points (0..15) shifts each side by up to +-12%
+    fh = form_points((hrow.get("form") or "")) / 15.0
+    fa = form_points((arow.get("form") or "")) / 15.0
+    xh *= (0.88 + 0.24 * fh)
+    xa *= (0.88 + 0.24 * fa)
+    # rest: short rest costs, long rest helps a little
+    def rest_adj(r):
+        if r is None: return 1.0
+        if r < 3: return 0.92
+        if r >= 6: return 1.04
+        return 1.0
+    xh *= rest_adj((rest or {}).get("home"))
+    xa *= rest_adj((rest or {}).get("away"))
+    # weather: rain or strong wind trims the total a bit
+    w = weather or {}
+    rain = w.get("rain_mm") or 0
+    wind = w.get("wind") or 0
+    if rain >= 1 or wind >= 25:
+        xh *= 0.93; xa *= 0.93
+    xh = max(0.2, min(4.5, xh)); xa = max(0.2, min(4.5, xa))
     pH = pD = pA = 0.0
     for i in range(0, 9):
         for j in range(0, 9):
@@ -306,6 +333,8 @@ def build_text(m):
         parts.append("تقدير من الأرقام: أهداف متوقعة %s لـ%s و%s لـ%s، والاحتمالات %s%% فوز %s، %s%% تعادل، %s%% فوز %s." % (
             pr["xgHome"], m["home"], pr["xgAway"], m["away"],
             pr["pH"], m["home"], pr["pD"], pr["pA"], m["away"]))
+    if not pr and m.get("status") in ("SCHEDULED", "TIMED") and pre.get("predAtCairo"):
+        parts.append("التوقعات تنزل قبل الماتش بـ6 ساعات، يعني الساعة %s." % pre["predAtCairo"])
     hp = form_points(f.get("home")); ap = form_points(f.get("away"))
     if h and a:
         ppg_h = (h.get("pts") or 0) / max(1, h.get("p") or 1)
@@ -367,10 +396,16 @@ def ai_text(m):
 def main():
     today = datetime.datetime.now(CAIRO).date()
     now_ts = time.time()
-    d0 = (today - datetime.timedelta(days=7)).isoformat()
-    d1 = (today + datetime.timedelta(days=2)).isoformat()
-    feed = api("/matches?dateFrom=%s&dateTo=%s" % (d0, d1))
-    all_matches = feed.get("matches") or []
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    windows = [(today - datetime.timedelta(days=9), today - datetime.timedelta(days=2)),
+               (today - datetime.timedelta(days=1), today + datetime.timedelta(days=7)),
+               (today + datetime.timedelta(days=8), today + datetime.timedelta(days=17))]
+    all_matches, seen = [], set()
+    for w0, w1 in windows:
+        feed = api("/matches?dateFrom=%s&dateTo=%s" % (w0.isoformat(), w1.isoformat()))
+        for m in feed.get("matches") or []:
+            if m["id"] not in seen:
+                seen.add(m["id"]); all_matches.append(m)
     log("matches in window:", len(all_matches))
 
     upcoming = [m for m in all_matches
@@ -406,7 +441,7 @@ def main():
         dtu = parse(m["utcDate"])
         cai = dtu.astimezone(CAIRO)
         delta = (cai.date() - today).days
-        if delta < -2 or delta > 2:
+        if delta < -2 or delta > 17:
             continue
         code = m["competition"]["code"]
         if code not in COMP_AR:
@@ -434,8 +469,6 @@ def main():
         if hrow and arow:
             pre["table"] = {"home": hrow, "away": arow}
             pre["form"] = {"home": hrow.get("form"), "away": arow.get("form")}
-            if m["status"] in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"):
-                pre["pred"] = predict(hrow, arow)
 
         def last_match(tid):
             prev = [x for x in all_matches if x["status"] == "FINISHED" and x["utcDate"] < m["utcDate"]
@@ -456,6 +489,12 @@ def main():
                     teams[city] = geo
                 if geo.get("lat") is not None:
                     pre["weather"] = weather_for(geo["lat"], geo["lon"], dtu)
+        pred_from = dtu - datetime.timedelta(hours=6)
+        pre["predAtCairo"] = cairo_str(pred_from)
+        if hrow and arow and m["status"] in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"):
+            if now_utc >= pred_from:
+                pre["pred"] = predict(hrow, arow, pre.get("rest"), pre.get("weather"))
+                pre["predNote"] = "التوقعات محسوبة من الترتيب والفورمة والراحة والجو."
         row["pre"] = pre
         row["text"] = ai_text(row) or build_text(row)
         out.append(row)
