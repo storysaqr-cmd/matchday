@@ -55,9 +55,9 @@ function openDetail(id){
   let table = '';
   if(t.home && t.away){
     table = `<div class="sec"><h3>الترتيب</h3><div class="two">
-      <div class="mini"><div class="t">${esc(m.home)}</div><div class="v">${t.home.pos} · ${t.home.pts} نقطة</div>
+      <div class="mini"><div class="t">${esc(m.home)}</div><div class="v" dir="rtl">${t.home.pos} · ${t.home.pts} نقطة</div>
         <div class="f">${t.home.p} ماتش · ${t.home.gf}-${t.home.ga}</div></div>
-      <div class="mini"><div class="t">${esc(m.away)}</div><div class="v">${t.away.pos} · ${t.away.pts} نقطة</div>
+      <div class="mini"><div class="t">${esc(m.away)}</div><div class="v" dir="rtl">${t.away.pos} · ${t.away.pts} نقطة</div>
         <div class="f">${t.away.p} ماتش · ${t.away.gf}-${t.away.ga}</div></div>
     </div></div>`;
   }
@@ -73,7 +73,8 @@ function openDetail(id){
   if(w.desc) bits.push(`الجو: ${w.temp}° · ${esc(w.desc)}`);
   if(bits.length) conds = `<div class="sec"><h3>ظروف الماتش</h3><p>${bits.join('\n')}</p></div>`;
 
-  const text = `<div class="sec"><h3>القراءة</h3><p>${esc(m.text || '')}</p></div>`;
+  const body = (m.text || '').replace(/^القراءة:\s*/, '');
+  const text = `<div class="sec"><h3>القراءة</h3><p>${esc(body)}</p></div>`;
   const note = `<div class="note">الغيابات والإصابات: غير متوفرة من مصدر مجاني موثوق، فمش مكتوبة هنا. الأرقام كلها من بيانات الماتش نفسها.</div>`;
 
   document.getElementById('dbody').innerHTML = big + table + form + conds + text + note;
