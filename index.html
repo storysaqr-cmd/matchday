@@ -24,6 +24,7 @@ h1{font-size:20px;margin:0;letter-spacing:.2px}
 h1 span{color:var(--accent)}
 .stamp{font-size:11px;color:var(--dim)}
 .wrap{padding:0 12px 24px}
+.livebar{font-size:11px;color:var(--dim);text-align:center;padding:0 14px 8px;line-height:1.6}
 .day{font-size:12px;color:var(--dim);margin:16px 4px 8px;font-weight:600}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:10px;
   display:block;width:100%;text-align:right;color:inherit;font:inherit}
@@ -78,12 +79,13 @@ footer{color:var(--dim);font-size:11px;text-align:center;padding:18px 16px 26px;
   <h1>تحليل <span>الماتش</span></h1>
   <div style="display:flex;align-items:center;gap:10px"><div class="stamp" id="stamp">…</div><button class="inst" id="install" hidden>ثبّت التطبيق</button></div>
 </header>
+<div class="livebar">النتايج بتتحدث كل 10-15 دقيقة · المصدر المجاني متأخر عن البث المباشر</div>
 <div class="wrap" id="list"><div class="empty">جاري التحميل…</div></div>
 <div id="detail">
   <div class="dhead"><button class="back" onclick="closeDetail()">‹ رجوع</button><div class="dtitle" id="dtitle"></div></div>
   <div class="dbody" id="dbody"></div>
 </div>
 <footer>البيانات من football-data.org (الباقة المجانية) والجو من Open-Meteo.<br>الغيابات والإصابات مش متاحة من مصدر مجاني، فمش بنكتبها.<br>التقديرات محسوبة من الأرقام ومش نصيحة للمراهنة.</footer>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
