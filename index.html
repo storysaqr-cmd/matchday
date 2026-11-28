@@ -7,6 +7,9 @@
 <title>تحليل الماتش</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 :root{
   --bg:#0b1220; --card:#141d2e; --card2:#1b2740; --line:#233250;
@@ -57,20 +60,27 @@ h1 span{color:var(--accent)}
 .mini .f{font-size:11px;color:var(--dim);margin-top:4px}
 .note{font-size:11.5px;color:var(--dim);line-height:1.7;padding:2px 4px 0}
 .empty{color:var(--dim);text-align:center;padding:40px 20px;font-size:14px}
+.hint{font-size:11px;color:var(--dim);margin-top:8px;text-align:center;border-top:1px solid var(--line);padding-top:7px}
+.probs{margin-top:12px}
+.pb{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;font-size:12px;margin-bottom:7px;color:#cfdaee}
+.pbar{height:8px;background:#0e1728;border-radius:6px;overflow:hidden}
+.pbar i{display:block;height:100%;border-radius:6px}
+.pb b{font-size:12px;color:var(--txt);min-width:34px;text-align:left}
+.inst{background:var(--accent);color:#05230f;border:0;border-radius:999px;padding:7px 13px;font:inherit;font-size:12px;font-weight:800}
 footer{color:var(--dim);font-size:11px;text-align:center;padding:18px 16px 26px;line-height:1.7}
 </style>
 </head>
 <body>
 <header>
   <h1>تحليل <span>الماتش</span></h1>
-  <div class="stamp" id="stamp">…</div>
+  <div style="display:flex;align-items:center;gap:10px"><div class="stamp" id="stamp">…</div><button class="inst" id="install" hidden>ثبّت التطبيق</button></div>
 </header>
 <div class="wrap" id="list"><div class="empty">جاري التحميل…</div></div>
 <div id="detail">
   <div class="dhead"><button class="back" onclick="closeDetail()">‹ رجوع</button><div class="dtitle" id="dtitle"></div></div>
   <div class="dbody" id="dbody"></div>
 </div>
-<footer>بيانات من football-data.org (المجاني) والجو من Open-Meteo.<br>الغيابات والإصابات مش متاحة من مصدر مجاني، فمش بنكتبها.</footer>
-<script src="app.js?v=2"></script>
+<footer>البيانات من football-data.org (الباقة المجانية) والجو من Open-Meteo.<br>الغيابات والإصابات مش متاحة من مصدر مجاني، فمش بنكتبها.<br>التقديرات محسوبة من الأرقام ومش نصيحة للمراهنة.</footer>
+<script src="app.js?v=3"></script>
 </body>
 </html>

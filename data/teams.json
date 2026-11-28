@@ -53,5 +53,53 @@
   "city": "Milaanstraat 120 Sittard 6135 LH",
   "lat": null,
   "lon": null
+ },
+ "519": {
+  "addr": "Route de Vaux BP 349 Auxerre 89006",
+  "city": "Route de Vaux BP 349 Auxerre 89006",
+  "lat": 35.97859,
+  "lon": -114.83249
+ },
+ "471": {
+  "addr": "Piazza Risorgimento, 47 Sassuolo 41049",
+  "city": "Piazza Risorgimento, 47 Sassuolo 41049",
+  "lat": 38.29341,
+  "lon": -83.6588
+ },
+ "71": {
+  "addr": "The Sunderland Stadium of Light Sunderland SR5 1SU",
+  "city": "The Sunderland Stadium of Light Sunderland",
+  "lat": 54.90465,
+  "lon": -1.38222
+ },
+ "63": {
+  "addr": "Craven Cottage, Stevenage Road London SW6 6HH",
+  "city": "Craven Cottage, Stevenage Road London",
+  "lat": 51.50853,
+  "lon": -0.12574
+ },
+ "397": {
+  "addr": "44 North Road Brighton & Hove BN1 1YR",
+  "city": "44 North Road Brighton & Hove",
+  "lat": 50.83088,
+  "lon": -0.1672
+ },
+ "354": {
+  "addr": "Whitehorse Lane London SE25 6PU",
+  "city": "Whitehorse Lane London",
+  "lat": 51.50853,
+  "lon": -0.12574
+ },
+ "17": {
+  "addr": "Schwarzwaldstraße 193 Freiburg 79117",
+  "city": "Schwarzwaldstraße 193 Freiburg 79117",
+  "lat": 35.222,
+  "lon": -101.8313
+ },
+ "560": {
+  "addr": "Plaza de Pontevedra, 19 A Coruña 15003",
+  "city": "Plaza de Pontevedra, 19 A Coruña 15003",
+  "lat": 43.37135,
+  "lon": -8.396
  }
 }

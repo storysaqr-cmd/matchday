@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Fetch fixtures, results, tables, rest days and weather, then write data.json."""
-import json, os, sys, time, datetime, urllib.request, urllib.parse, urllib.error
+"""Fetch fixtures, results, tables, rest days, weather and a numbers-only estimate, then write data.json."""
+import json, os, sys, time, math, datetime, urllib.request, urllib.parse, urllib.error
 
 TOKEN = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
 GROQ = os.environ.get("GROQ_API_KEY", "").strip()
@@ -14,11 +14,77 @@ AR_DAYS = ["الاثنين", "الثلاثاء", "الأربعاء", "الخمي
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 
 COMP_AR = {
-    "PL": "الدوري الإنجليزي", "ELC": "دوري البطولة الإنجليزي", "CL": "دوري أبطال أوروبا",
+    "PL": "الدوري الإنجليزي الممتاز", "ELC": "دوري البطولة الإنجليزي", "CL": "دوري أبطال أوروبا",
     "BL1": "الدوري الألماني", "SA": "الدوري الإيطالي", "PD": "الدوري الإسباني",
     "FL1": "الدوري الفرنسي", "DED": "الدوري الهولندي", "PPL": "الدوري البرتغالي",
     "BSA": "الدوري البرازيلي", "WC": "كأس العالم", "EC": "كأس أوروبا",
 }
+
+TEAM_AR = {
+ # إنجلترا
+ "Arsenal":"أرسنال","Aston Villa":"أستون فيلا","Bournemouth":"بورنموث","Brentford":"برينتفورد",
+ "Brighton Hove":"برايتون","Burnley":"بيرنلي","Chelsea":"تشيلسي","Crystal Palace":"كريستال بالاس",
+ "Everton":"إيفرتون","Fulham":"فولهام","Leeds United":"ليدز يونايتد","Liverpool":"ليفربول",
+ "Man City":"مانشستر سيتي","Man United":"مانشستر يونايتد","Newcastle":"نيوكاسل","Nottingham":"نوتنجهام فورست",
+ "Sunderland":"سندرلاند","Tottenham":"توتنهام","West Ham":"وست هام","Wolverhampton":"وولفرهامبتون",
+ "Birmingham":"بيرمنجهام","Blackburn":"بلاكبيرن","Bolton":"بولتون","Bristol City":"بريستول سيتي",
+ "Cardiff":"كارديف","Charlton":"تشارلتون","Coventry City":"كوفنتري سيتي","Derby County":"ديربي كاونتي",
+ "Hull City":"هال سيتي","Ipswich Town":"إبسويتش تاون","Lincoln City":"لينكولن سيتي","Middlesbrough":"ميدلسبره",
+ "Millwall":"ميلوول","Norwich":"نوريتش","Portsmouth":"بورتسموث","Preston NE":"بريستون",
+ "QPR":"كوينز بارك رينجرز","Sheffield Utd":"شيفيلد يونايتد","Southampton":"ساوثهامبتون","Stoke":"ستوك سيتي",
+ "Swansea":"سوانزي","Watford":"واتفورد","West Brom":"وست بروميتش","Wrexham":"ريكسهام",
+ # إسبانيا
+ "Alavés":"ألافيس","Athletic":"أتلتيك بلباو","Atleti":"أتلتيكو مدريد","Barça":"برشلونة","Celta":"سيلتا فيجو",
+ "Deportivo":"ديبورتيفو لاكورونيا","Elche":"إلتشي","Espanyol":"إسبانيول","Getafe":"خيتافي","Levante":"ليفانتي",
+ "Málaga":"مالاجا","Osasuna":"أوساسونا","Rayo Vallecano":"رايو فاييكانو","Real Betis":"ريال بيتيس",
+ "Real Madrid":"ريال مدريد","Real Sociedad":"ريال سوسيداد","Santander":"راسينج سانتاندير","Sevilla FC":"إشبيلية",
+ "Valencia":"فالنسيا","Villarreal":"فياريال",
+ # إيطاليا
+ "Atalanta":"أتالانتا","Bologna":"بولونيا","Cagliari":"كالياري","Como 1907":"كومو","Fiorentina":"فيورنتينا",
+ "Frosinone":"فروزينوني","Genoa":"جنوى","Inter":"إنتر ميلان","Juventus":"يوفنتوس","Lazio":"لاتسيو",
+ "Lecce":"ليتشي","Milan":"ميلان","Monza":"مونزا","Napoli":"نابولي","Parma":"بارما","Roma":"روما",
+ "Sassuolo":"ساسولو","Torino":"تورينو","Udinese":"أودينيزي","Venezia FC":"فينيسيا",
+ # ألمانيا
+ "1. FC Köln":"كولن","Augsburg":"أوجسبورج","Bayern":"بايرن ميونخ","Bremen":"فيردر بريمن",
+ "Dortmund":"بوروسيا دورتموند","Elversberg":"إلفرسبيرج","Frankfurt":"أينتراخت فرانكفورت","Freiburg":"فرايبورج",
+ "HSV":"هامبورج","Hoffenheim":"هوفنهايم","Leverkusen":"باير ليفركوزن","M'gladbach":"مونشنجلادباخ",
+ "Mainz":"ماينز","RB Leipzig":"لايبزيج","SC Paderborn":"بادربورن","Schalke":"شالكه","Stuttgart":"شتوتجارت",
+ "Union Berlin":"يونيون برلين",
+ # فرنسا
+ "Angers SCO":"أنجيه","Auxerre":"أوكسير","Brest":"بريست","Le Havre":"لوهافر","Le Mans":"لومان","Lille":"ليل",
+ "Lorient":"لوريان","Marseille":"مارسيليا","Monaco":"موناكو","Nice":"نيس","Olympique Lyon":"ليون",
+ "PSG":"باريس سان جيرمان","Paris FC":"باريس إف سي","RC Lens":"لانس","Stade Rennais":"رين",
+ "Strasbourg":"ستراسبورج","Toulouse":"تولوز","Troyes":"تروا",
+ # هولندا
+ "AZ":"أز ألكمار","Ajax":"أياكس","Cambuur":"كامبور","Den Haag":"دن هاج","Excelsior":"إكسلسيور",
+ "Feyenoord":"فينورد","Go Ahead":"جو أهيد إيجلز","Groningen":"جرونينجن","Heerenveen":"هيرينفين","NEC":"نيميخن",
+ "PSV":"بي إس في أيندهوفن","Sparta":"سبارتا روتردام","Telstar":"تلستار","Twente":"تفينتي","Utrecht":"أوتريخت",
+ "Willem II":"فيلم الثاني","Zwolle":"زووله","Sittard":"فورتونا سيتارد",
+ # البرتغال
+ "Acad. Viseu":"أكاديميكا فيزيو","Alverca":"ألفيركا","Amadora":"أمادورا","Arouca":"أروكا","Braga":"براجا",
+ "Casa Pia":"كازا بيا","CD Nacional":"ناسيونال","Estoril Praia":"إستوريل","Famalicão":"فاماليكاو",
+ "Gil Vicente":"جيل فيسنتي","Marítimo":"ماريتيمو","Moreirense":"موريرينسي","Porto":"بورتو","Rio Ave":"ريو أفي",
+ "SL Benfica":"بنفيكا","Santa Clara":"سانتا كلارا","Sporting CP":"سبورتنج لشبونة","Vitória SC":"فيتوريا جيماريش",
+ "Vitória":"فيتوريا",
+ # البرازيل
+ "Bahia":"باهيا","Botafogo":"بوتافوجو","Bragantino":"براجانتينو","Clube do Remo":"نادي ريمو",
+ "Corinthians":"كورينثيانز","Coritiba":"كوريتيبا","Cruzeiro":"كروزيرو","Flamengo":"فلامنجو",
+ "Fluminense":"فلومينينسي","Grêmio":"جريميو","Internacional":"إنترناسيونال","Mineiro":"أتلتيكو مينيرو",
+ "Mirassol":"ميراسول","Paranaense":"أتلتيكو بارانينسي","Santos":"سانتوس","São Paulo":"ساو باولو",
+ "Vasco da Gama":"فاسكو دا جاما",
+}
+
+MISSING = set()
+
+def ar(team):
+    """Arabic display name for a team. Falls back to the English name and records it."""
+    if not team:
+        return "؟"
+    n = TEAM_AR.get(team)
+    if n:
+        return n
+    MISSING.add(team)
+    return team
 
 def log(*a):
     print(*a, file=sys.stderr)
@@ -104,6 +170,28 @@ def form_points(form):
         pts += 3 if c == "W" else (1 if c == "D" else 0)
     return pts
 
+def poisson(k, lam):
+    return math.exp(-lam) * (lam ** k) / math.factorial(k)
+
+def predict(hrow, arow):
+    """Rough estimate from league goals only: no injuries, no lineups, no corners."""
+    ph = max(1, hrow.get("p") or 1); pa = max(1, arow.get("p") or 1)
+    att_h = (hrow.get("gf") or 0) / ph; def_h = (hrow.get("ga") or 0) / ph
+    att_a = (arow.get("gf") or 0) / pa; def_a = (arow.get("ga") or 0) / pa
+    xh = max(0.25, min(4.0, ((att_h + def_a) / 2.0) * 1.10))
+    xa = max(0.25, min(4.0, ((att_a + def_h) / 2.0) * 0.92))
+    pH = pD = pA = 0.0
+    for i in range(0, 9):
+        for j in range(0, 9):
+            p = poisson(i, xh) * poisson(j, xa)
+            if i > j: pH += p
+            elif i == j: pD += p
+            else: pA += p
+    tot = pH + pD + pA or 1.0
+    return {"xgHome": round(xh, 2), "xgAway": round(xa, 2),
+            "pH": round(100 * pH / tot), "pD": round(100 * pD / tot), "pA": round(100 * pA / tot),
+            "corners": None}
+
 def geocode_city(city):
     if not city: return None
     q = urllib.parse.quote(city)
@@ -111,6 +199,20 @@ def geocode_city(city):
     res = (d or {}).get("results") or []
     if not res: return None
     return {"lat": res[0]["latitude"], "lon": res[0]["longitude"]}
+
+def city_from_address(addr):
+    """football-data addresses look like 'Goodison Park Liverpool L4 4EL'. Try the whole thing, then the tail."""
+    import re
+    a = (addr or "").strip()
+    if not a: return []
+    a = re.sub(r"\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b", " ", a)   # UK postcode
+    a = re.sub(r"\s+", " ", a).strip()
+    parts = [p.strip() for p in a.split() if p.strip()]
+    cands = [a]
+    for n in (3, 2, 1):
+        if len(parts) > n:
+            cands.append(" ".join(parts[-n:]))
+    return cands
 
 def weather_for(lat, lon, dtu):
     day = dtu.astimezone(datetime.timezone.utc).date().isoformat()
@@ -161,7 +263,11 @@ def build_text(m):
     w = pre.get("weather")
     if w:
         parts.append("الجو وقت الانطلاق: %s درجة، %s." % (w.get("temp"), w.get("desc")))
-    # reading
+    pr = pre.get("pred")
+    if pr:
+        parts.append("تقدير من الأرقام: أهداف متوقعة %s لـ%s و%s لـ%s، والاحتمالات %s%% فوز %s، %s%% تعادل، %s%% فوز %s." % (
+            pr["xgHome"], m["home"], pr["xgAway"], m["away"],
+            pr["pH"], m["home"], pr["pD"], pr["pA"], m["away"]))
     hp = form_points(f.get("home")); ap = form_points(f.get("away"))
     if h and a:
         ppg_h = (h.get("pts") or 0) / max(1, h.get("p") or 1)
@@ -190,13 +296,14 @@ def ai_text(m):
              "kickoff_cairo": m.get("cairo"), "table": (m.get("pre") or {}).get("table"),
              "form": (m.get("pre") or {}).get("form"), "rest_days": (m.get("pre") or {}).get("rest"),
              "weather": (m.get("pre") or {}).get("weather"), "score": m.get("score"),
-             "scorers": (m.get("post") or {}).get("scorers")}
+             "scorers": (m.get("post") or {}).get("scorers"),
+             "estimate": (m.get("pre") or {}).get("pred")}
     payload = {
         "model": "openai/gpt-oss-120b",
         "temperature": 0.2,
         "max_tokens": 450,
         "messages": [
-            {"role": "system", "content": "اكتب تحليل ماتش قصير بالمصري (4-6 سطور) اعتمادًا على البيانات المرفقة فقط. ممنوع تضيف أي رقم أو لاعب أو إصابة أو معلومة مش موجودة في البيانات. لو حاجة ناقصة اكتب (غير متوفر). ممنوع تتوقع نتيجة نهائية بشكل قاطع، استخدم صياغة قراءة."},
+            {"role": "system", "content": "اكتب تحليل ماتش قصير بالمصري (4-6 سطور) اعتمادًا على البيانات المرفقة فقط. ممنوع تضيف أي رقم أو لاعب أو إصابة أو معلومة مش موجودة في البيانات. لو حاجة ناقصة اكتب (غير متوفر). ممنوع تتوقع نتيجة نهائية بشكل قاطع، استخدم صياغة قراءة. ممنوع أي كلام عن المراهنات. اكتب أسماء الفرق زي ما هي في البيانات."},
             {"role": "user", "content": json.dumps(facts, ensure_ascii=False)},
         ],
     }
@@ -256,7 +363,7 @@ def main():
     save_json("tables.json", cache)
 
     teams = load_json("teams.json", {})
-    team_budget = 6
+    team_budget = 8
     out = []
     for m in all_matches:
         dtu = parse(m["utcDate"])
@@ -268,27 +375,30 @@ def main():
         if code not in COMP_AR:
             continue
         home, away = m["homeTeam"], m["awayTeam"]
+        home_ar, away_ar = ar(home.get("shortName") or home.get("name")), ar(away.get("shortName") or away.get("name"))
         row = {
             "id": m["id"], "comp": code, "compAr": COMP_AR[code],
             "utc": m["utcDate"], "cairo": cairo_str(dtu), "dateLabel": date_label(dtu, today),
             "day": cai.date().isoformat(),
-            "home": home.get("shortName") or home.get("name"),
-            "away": away.get("shortName") or away.get("name"),
+            "home": home_ar, "away": away_ar,
             "homeCrest": home.get("crest"), "awayCrest": away.get("crest"),
-            "status": m["status"], "venue": m.get("venue") or "", "matchday": m.get("matchday"),
+            "status": m["status"], "matchday": m.get("matchday"),
         }
         sc = ((m.get("score") or {}).get("fullTime") or {})
         if sc.get("home") is not None:
             row["score"] = [sc["home"], sc["away"]]
         goals = m.get("goals") or []
         if goals:
-            row["post"] = {"scorers": ["%s %s'" % (g["scorer"]["name"], g.get("minute")) for g in goals]}
+            names = {home["id"]: home_ar, away["id"]: away_ar}
+            row["post"] = {"scorers": ["%s (%s)" % (g.get("minute"), names.get(g["team"]["id"], "")) for g in goals]}
         rows = (cache.get(code) or {}).get("rows") or {}
         hrow, arow = rows.get(str(home["id"])), rows.get(str(away["id"]))
         pre = {}
         if hrow and arow:
             pre["table"] = {"home": hrow, "away": arow}
             pre["form"] = {"home": hrow.get("form"), "away": arow.get("form")}
+            if m["status"] in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"):
+                pre["pred"] = predict(hrow, arow)
 
         def last_match(tid):
             prev = [x for x in all_matches if x["status"] == "FINISHED" and x["utcDate"] < m["utcDate"]
@@ -303,9 +413,13 @@ def main():
             geo = teams.get(key)
             if not geo and team_budget > 0:
                 info = api("/teams/%s" % home["id"])
-                city = (info.get("address") or "").split(",")[0].strip()
-                coords = geocode_city(city) or {}
-                geo = {"city": city, "lat": coords.get("lat"), "lon": coords.get("lon")}
+                cands = city_from_address(info.get("address") or "")
+                coords = None
+                for cand in cands:
+                    coords = geocode_city(cand)
+                    if coords: break
+                geo = {"addr": info.get("address") or "", "city": cands[0] if cands else "",
+                       "lat": (coords or {}).get("lat"), "lon": (coords or {}).get("lon")}
                 teams[key] = geo
                 team_budget -= 1
             if geo and geo.get("lat") is not None:
@@ -319,6 +433,8 @@ def main():
     with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
     save_json("teams.json", teams)
+    if MISSING:
+        log("MISSING ARABIC NAMES:", sorted(MISSING))
     log("wrote", len(out), "matches")
 
 if __name__ == "__main__":
