@@ -349,6 +349,8 @@ def build_text(m):
         if r.get("home") is not None and r.get("away") is not None and abs(r["home"] - r["away"]) >= 3:
             read += " في فرق راحة واضح: %s مرتاح أكتر." % (m["home"] if r["home"] > r["away"] else m["away"])
         parts.append("القراءة: " + read)
+    if m.get("pending"):
+        parts.append("الماتش بدأ من فترة والنتيجة لسه مش متأكدة من المصدر.")
     if m.get("status") == "FINISHED" and m.get("score"):
         post = m.get("post") or {}
         s = "بعد الماتش: النتيجة %s-%s" % (m["score"][0], m["score"][1])
@@ -458,8 +460,10 @@ def main():
             "status": m["status"], "matchday": m.get("matchday"),
         }
         sc = ((m.get("score") or {}).get("fullTime") or {})
-        if sc.get("home") is not None:
+        if sc.get("home") is not None and m["status"] in ("FINISHED", "IN_PLAY", "PAUSED", "AWARDED"):
             row["score"] = [sc["home"], sc["away"]]
+        if m["status"] in ("SCHEDULED", "TIMED") and now_utc > dtu + datetime.timedelta(hours=2):
+            row["pending"] = True
         goals = m.get("goals") or []
         if goals:
             names = {home["id"]: home_ar, away["id"]: away_ar}
@@ -493,7 +497,7 @@ def main():
         pred_from = dtu - datetime.timedelta(hours=6)
         pre["predAtCairo"] = cairo_str(pred_from)
         if hrow and arow and m["status"] in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"):
-            if now_utc >= pred_from:
+            if now_utc >= pred_from and (m["status"] in ("IN_PLAY", "PAUSED") or now_utc < dtu):
                 pre["pred"] = predict(hrow, arow, pre.get("rest"), pre.get("weather"))
                 pre["predNote"] = "التوقعات محسوبة من الترتيب والفورمة والراحة والجو."
         row["pre"] = pre

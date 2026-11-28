@@ -18,12 +18,13 @@ const FLAG = {PL:'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F
 
 function card(m){
   const mid = m.score ? `<div class="mid score" dir="ltr">${m.score[0]} - ${m.score[1]}</div>`
-    : `<div class="mid ${m.status==='IN_PLAY'?'live':''}">${m.status==='IN_PLAY'?'مباشر':esc(m.cairo)}</div>`;
+    : (m.pending ? `<div class="mid">بانتظار التأكيد</div>`
+    : `<div class="mid ${m.status==='IN_PLAY'?'live':''}">${m.status==='IN_PLAY'?'مباشر':esc(m.cairo)}</div>`);
   const p0 = m.pre && m.pre.pred;
   const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
   let hint = '';
   if(p0) hint = `<div class="hint">تقدير: ${p0.pH}% · تعادل ${p0.pD}% · ${p0.pA}%</div>`;
-  else if(upcoming) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
+  else if(upcoming && !m.pending) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
   const md = m.matchday ? `<div class="comp"><span>جولة ${m.matchday}</span><span>${m.status==='IN_PLAY'?'<span class="live">مباشر</span>':''}</span></div>` : '';
   return `<button class="card" onclick="openDetail(${m.id})">
     ${md}
@@ -81,7 +82,7 @@ function openDetail(id){
 
   let pred = '';
   const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
-  if(!p && upcoming){
+  if(!p && upcoming && !m.pending){
     pred = `<div class="sec"><h3>التوقعات</h3>
       <p>التوقعات تنزل قبل الماتش بـ6 ساعات${pre.predAtCairo?'، يعني الساعة '+esc(pre.predAtCairo):''}.</p>
       <div class="note">ساعتها بتتحسب من الترتيب والفورمة والراحة والجو، وبتتحدث كل ما البيانات تتغير.</div>
