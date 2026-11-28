@@ -74,6 +74,43 @@ TEAM_AR = {
  "Vasco da Gama":"فاسكو دا جاما",
 }
 
+
+TEAM_CITY = {
+ "Arsenal":"London","Aston Villa":"Birmingham","Bournemouth":"Bournemouth","Brentford":"London","Brighton Hove":"Brighton",
+ "Burnley":"Burnley","Chelsea":"London","Crystal Palace":"London","Everton":"Liverpool","Fulham":"London","Leeds United":"Leeds",
+ "Liverpool":"Liverpool","Man City":"Manchester","Man United":"Manchester","Newcastle":"Newcastle upon Tyne","Nottingham":"Nottingham",
+ "Sunderland":"Sunderland","Tottenham":"London","West Ham":"London","Wolverhampton":"Wolverhampton","Birmingham":"Birmingham",
+ "Blackburn":"Blackburn","Bolton":"Bolton","Bristol City":"Bristol","Cardiff":"Cardiff","Charlton":"London","Coventry City":"Coventry",
+ "Derby County":"Derby","Hull City":"Kingston upon Hull","Ipswich Town":"Ipswich","Lincoln City":"Lincoln","Middlesbrough":"Middlesbrough",
+ "Millwall":"London","Norwich":"Norwich","Portsmouth":"Portsmouth","Preston NE":"Preston","QPR":"London","Sheffield Utd":"Sheffield",
+ "Southampton":"Southampton","Stoke":"Stoke-on-Trent","Swansea":"Swansea","Watford":"Watford","West Brom":"West Bromwich","Wrexham":"Wrexham",
+ "Alavés":"Vitoria-Gasteiz","Athletic":"Bilbao","Atleti":"Madrid","Barça":"Barcelona","Celta":"Vigo","Deportivo":"A Coruna","Elche":"Elche",
+ "Espanyol":"Barcelona","Getafe":"Getafe","Levante":"Valencia","Málaga":"Malaga","Osasuna":"Pamplona","Rayo Vallecano":"Madrid",
+ "Real Betis":"Seville","Real Madrid":"Madrid","Real Sociedad":"San Sebastian","Santander":"Santander","Sevilla FC":"Seville",
+ "Valencia":"Valencia","Villarreal":"Villarreal",
+ "Atalanta":"Bergamo","Bologna":"Bologna","Cagliari":"Cagliari","Como 1907":"Como","Fiorentina":"Florence","Frosinone":"Frosinone",
+ "Genoa":"Genoa","Inter":"Milan","Juventus":"Turin","Lazio":"Rome","Lecce":"Lecce","Milan":"Milan","Monza":"Monza","Napoli":"Naples",
+ "Parma":"Parma","Roma":"Rome","Sassuolo":"Sassuolo","Torino":"Turin","Udinese":"Udine","Venezia FC":"Venice",
+ "1. FC Köln":"Cologne","Augsburg":"Augsburg","Bayern":"Munich","Bremen":"Bremen","Dortmund":"Dortmund","Elversberg":"Elversberg",
+ "Frankfurt":"Frankfurt","Freiburg":"Freiburg im Breisgau","HSV":"Hamburg","Hoffenheim":"Sinsheim","Leverkusen":"Leverkusen",
+ "M'gladbach":"Monchengladbach","Mainz":"Mainz","RB Leipzig":"Leipzig","SC Paderborn":"Paderborn","Schalke":"Gelsenkirchen",
+ "Stuttgart":"Stuttgart","Union Berlin":"Berlin",
+ "Angers SCO":"Angers","Auxerre":"Auxerre","Brest":"Brest","Le Havre":"Le Havre","Le Mans":"Le Mans","Lille":"Lille","Lorient":"Lorient",
+ "Marseille":"Marseille","Monaco":"Monaco","Nice":"Nice","Olympique Lyon":"Lyon","PSG":"Paris","Paris FC":"Paris","RC Lens":"Lens",
+ "Stade Rennais":"Rennes","Strasbourg":"Strasbourg","Toulouse":"Toulouse","Troyes":"Troyes",
+ "AZ":"Alkmaar","Ajax":"Amsterdam","Cambuur":"Leeuwarden","Den Haag":"The Hague","Excelsior":"Rotterdam","Feyenoord":"Rotterdam",
+ "Go Ahead":"Deventer","Groningen":"Groningen","Heerenveen":"Heerenveen","NEC":"Nijmegen","PSV":"Eindhoven","Sparta":"Rotterdam",
+ "Telstar":"Velsen","Twente":"Enschede","Utrecht":"Utrecht","Willem II":"Tilburg","Zwolle":"Zwolle","Sittard":"Sittard",
+ "Acad. Viseu":"Viseu","Alverca":"Alverca do Ribatejo","Amadora":"Amadora","Arouca":"Arouca","Braga":"Braga","Casa Pia":"Lisbon",
+ "CD Nacional":"Funchal","Estoril Praia":"Estoril","Famalicão":"Famalicao","Gil Vicente":"Barcelos","Marítimo":"Funchal",
+ "Moreirense":"Moreira de Conegos","Porto":"Porto","Rio Ave":"Vila do Conde","SL Benfica":"Lisbon","Santa Clara":"Ponta Delgada",
+ "Sporting CP":"Lisbon","Vitória SC":"Guimaraes","Vitória":"Setubal",
+ "Bahia":"Salvador","Botafogo":"Rio de Janeiro","Bragantino":"Braganca Paulista","Clube do Remo":"Belem","Corinthians":"Sao Paulo",
+ "Coritiba":"Curitiba","Cruzeiro":"Belo Horizonte","Flamengo":"Rio de Janeiro","Fluminense":"Rio de Janeiro","Grêmio":"Porto Alegre",
+ "Internacional":"Porto Alegre","Mineiro":"Belo Horizonte","Mirassol":"Mirassol","Paranaense":"Curitiba","Santos":"Santos",
+ "São Paulo":"Sao Paulo","Vasco da Gama":"Rio de Janeiro",
+}
+
 MISSING = set()
 
 def ar(team):
@@ -195,10 +232,11 @@ def predict(hrow, arow):
 def geocode_city(city):
     if not city: return None
     q = urllib.parse.quote(city)
-    d = plain("https://geocoding-api.open-meteo.com/v1/search?name=%s&count=1&language=en&format=json" % q)
+    d = plain("https://geocoding-api.open-meteo.com/v1/search?name=%s&count=8&language=en&format=json" % q)
     res = (d or {}).get("results") or []
     if not res: return None
-    return {"lat": res[0]["latitude"], "lon": res[0]["longitude"]}
+    best = max(res, key=lambda r: r.get("population") or 0)
+    return {"lat": best["latitude"], "lon": best["longitude"]}
 
 def city_from_address(addr):
     """football-data addresses look like 'Goodison Park Liverpool L4 4EL'. Try the whole thing, then the tail."""
@@ -363,7 +401,6 @@ def main():
     save_json("tables.json", cache)
 
     teams = load_json("teams.json", {})
-    team_budget = 8
     out = []
     for m in all_matches:
         dtu = parse(m["utcDate"])
@@ -409,21 +446,16 @@ def main():
         pre["rest"] = {"home": last_match(home["id"]), "away": last_match(away["id"])}
 
         if m["status"] in ("SCHEDULED", "TIMED") and 0 <= delta <= 1:
-            key = str(home["id"])
-            geo = teams.get(key)
-            if not geo and team_budget > 0:
-                info = api("/teams/%s" % home["id"])
-                cands = city_from_address(info.get("address") or "")
-                coords = None
-                for cand in cands:
-                    coords = geocode_city(cand)
-                    if coords: break
-                geo = {"addr": info.get("address") or "", "city": cands[0] if cands else "",
-                       "lat": (coords or {}).get("lat"), "lon": (coords or {}).get("lon")}
-                teams[key] = geo
-                team_budget -= 1
-            if geo and geo.get("lat") is not None:
-                pre["weather"] = weather_for(geo["lat"], geo["lon"], dtu)
+            name = home.get("shortName") or home.get("name")
+            city = TEAM_CITY.get(name)
+            if city:
+                geo = teams.get(city)
+                if not geo:
+                    coords = geocode_city(city) or {}
+                    geo = {"lat": coords.get("lat"), "lon": coords.get("lon")}
+                    teams[city] = geo
+                if geo.get("lat") is not None:
+                    pre["weather"] = weather_for(geo["lat"], geo["lon"], dtu)
         row["pre"] = pre
         row["text"] = ai_text(row) or build_text(row)
         out.append(row)

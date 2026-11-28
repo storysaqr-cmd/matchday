@@ -1,105 +1,150 @@
 {
- "1081": {
-  "city": "Sir Tom Finney Way Preston PR1 6RU",
-  "lat": null,
-  "lon": null
+ "Rio de Janeiro": {
+  "lat": -22.90642,
+  "lon": -43.18223
  },
- "1126": {
-  "city": "Sincil Bank Lincoln LN5 8LD",
-  "lat": null,
-  "lon": null
+ "The Hague": {
+  "lat": 52.07667,
+  "lon": 4.29861
  },
- "59": {
-  "city": "Ewood Park Blackburn BB2 4JF",
-  "lat": null,
-  "lon": null
+ "Udine": {
+  "lat": 46.0693,
+  "lon": 13.23715
  },
- "1770": {
-  "city": "Avenida Venceslau Brás 72",
-  "lat": null,
-  "lon": null
+ "Liverpool": {
+  "lat": 53.41058,
+  "lon": -2.97794
  },
- "680": {
-  "city": "Haags Kwartier 55 Den Haag 2491 BM",
-  "lat": null,
-  "lon": null
+ "Swansea": {
+  "lat": 51.62079,
+  "lon": -3.94323
  },
- "115": {
-  "city": "Via Agostino e Angelo Candolini 2 Udine 33100",
-  "lat": null,
-  "lon": null
+ "Valencia": {
+  "lat": 10.16153,
+  "lon": -68.00044
  },
- "62": {
-  "city": "Goodison Park Liverpool L4 4EL",
-  "lat": null,
-  "lon": null
+ "Sittard": {
+  "lat": 50.99833,
+  "lon": 5.86944
  },
- "72": {
-  "city": "Liberty Stadium",
-  "lat": null,
-  "lon": null
+ "Rotterdam": {
+  "lat": 51.9225,
+  "lon": 4.47917
  },
- "95": {
-  "city": "Plaza del Valencia Club de Fútbol",
-  "lat": null,
-  "lon": null
+ "Auxerre": {
+  "lat": 47.7996,
+  "lon": 3.57033
  },
- "675": {
-  "city": "Van Zandvlietplein 3 Rotterdam 3007 AP",
-  "lat": null,
-  "lon": null
+ "Sassuolo": {
+  "lat": 44.5432,
+  "lon": 10.7848
  },
- "1920": {
-  "city": "Milaanstraat 120 Sittard 6135 LH",
-  "lat": null,
-  "lon": null
- },
- "519": {
-  "addr": "Route de Vaux BP 349 Auxerre 89006",
-  "city": "Route de Vaux BP 349 Auxerre 89006",
-  "lat": 35.97859,
-  "lon": -114.83249
- },
- "471": {
-  "addr": "Piazza Risorgimento, 47 Sassuolo 41049",
-  "city": "Piazza Risorgimento, 47 Sassuolo 41049",
-  "lat": 38.29341,
-  "lon": -83.6588
- },
- "71": {
-  "addr": "The Sunderland Stadium of Light Sunderland SR5 1SU",
-  "city": "The Sunderland Stadium of Light Sunderland",
+ "Sunderland": {
   "lat": 54.90465,
   "lon": -1.38222
  },
- "63": {
-  "addr": "Craven Cottage, Stevenage Road London SW6 6HH",
-  "city": "Craven Cottage, Stevenage Road London",
+ "London": {
   "lat": 51.50853,
   "lon": -0.12574
  },
- "397": {
-  "addr": "44 North Road Brighton & Hove BN1 1YR",
-  "city": "44 North Road Brighton & Hove",
-  "lat": 50.83088,
-  "lon": -0.1672
+ "Brighton": {
+  "lat": 50.82838,
+  "lon": -0.13947
  },
- "354": {
-  "addr": "Whitehorse Lane London SE25 6PU",
-  "city": "Whitehorse Lane London",
-  "lat": 51.50853,
-  "lon": -0.12574
+ "Freiburg im Breisgau": {
+  "lat": 47.9959,
+  "lon": 7.85222
  },
- "17": {
-  "addr": "Schwarzwaldstraße 193 Freiburg 79117",
-  "city": "Schwarzwaldstraße 193 Freiburg 79117",
-  "lat": 35.222,
-  "lon": -101.8313
- },
- "560": {
-  "addr": "Plaza de Pontevedra, 19 A Coruña 15003",
-  "city": "Plaza de Pontevedra, 19 A Coruña 15003",
+ "A Coruna": {
   "lat": 43.37135,
   "lon": -8.396
+ },
+ "Zwolle": {
+  "lat": 52.5125,
+  "lon": 6.09444
+ },
+ "Toulouse": {
+  "lat": 43.60426,
+  "lon": 1.44367
+ },
+ "Sinsheim": {
+  "lat": 49.2529,
+  "lon": 8.87867
+ },
+ "Rome": {
+  "lat": 41.89193,
+  "lon": 12.51133
+ },
+ "Vigo": {
+  "lat": 42.23282,
+  "lon": -8.72264
+ },
+ "Barcelos": {
+  "lat": -0.97357,
+  "lon": -62.9269
+ },
+ "Dortmund": {
+  "lat": 51.51494,
+  "lon": 7.466
+ },
+ "Setubal": {
+  "lat": 38.5244,
+  "lon": -8.8882
+ },
+ "Nijmegen": {
+  "lat": 51.8425,
+  "lon": 5.85278
+ },
+ "Curitiba": {
+  "lat": -25.42778,
+  "lon": -49.27306
+ },
+ "Como": {
+  "lat": -12.23333,
+  "lon": 44.44553
+ },
+ "Lyon": {
+  "lat": 45.74906,
+  "lon": 4.84789
+ },
+ "San Sebastian": {
+  "lat": 14.56177,
+  "lon": -91.64865
+ },
+ "Porto": {
+  "lat": -30.03283,
+  "lon": -51.23019
+ },
+ "Mirassol": {
+  "lat": -20.81917,
+  "lon": -49.52111
+ },
+ "Sao Paulo": {
+  "lat": -23.5475,
+  "lon": -46.63611
+ },
+ "Porto Alegre": {
+  "lat": -30.03283,
+  "lon": -51.23019
+ },
+ "Belo Horizonte": {
+  "lat": -19.92083,
+  "lon": -43.93778
+ },
+ "Lecce": {
+  "lat": 40.35481,
+  "lon": 18.17244
+ },
+ "Cagliari": {
+  "lat": 39.23054,
+  "lon": 9.11917
+ },
+ "Barcelona": {
+  "lat": 41.38879,
+  "lon": 2.15899
+ },
+ "Lisbon": {
+  "lat": 38.72509,
+  "lon": -9.1498
  }
 }
