@@ -12,7 +12,7 @@ function formChips(f){
 }
 
 function card(m){
-  const mid = m.score ? `<div class="mid score">${m.score[0]} - ${m.score[1]}</div>`
+  const mid = m.score ? `<div class="mid score" dir="ltr">${m.score[0]} - ${m.score[1]}</div>`
     : `<div class="mid ${m.status==='IN_PLAY'?'live':''}">${m.status==='IN_PLAY'?'مباشر':esc(m.cairo)}</div>`;
   return `<button class="card" onclick="openDetail(${m.id})">
     <div class="comp"><b>${esc(m.compAr)}</b><span>${esc(m.dateLabel)}${m.matchday?' · جولة '+m.matchday:''}</span></div>
@@ -26,7 +26,7 @@ function card(m){
 
 function render(){
   const list = document.getElementById('list');
-  document.getElementById('stamp').textContent = DATA.updated ? 'آخر تحديث ' + DATA.updated : '';
+  document.getElementById('stamp').innerHTML = DATA.updated ? 'آخر تحديث <span dir="ltr">' + DATA.updated + '</span>' : '';
   if(!DATA.matches.length){ list.innerHTML = '<div class="empty">مفيش ماتشات في المدى ده.</div>'; return; }
   const groups = {};
   DATA.matches.forEach(m => { (groups[m.dateLabel] = groups[m.dateLabel] || []).push(m); });
@@ -46,7 +46,7 @@ function openDetail(id){
       <div class="line"><span>${esc(m.compAr)}${m.matchday?' · جولة '+m.matchday:''}</span><span>${esc(m.dateLabel)} · ${esc(m.cairo)}</span></div>
       <div class="names">
         <div><div class="n">${esc(m.home)}</div></div>
-        <div class="s">${m.score ? m.score[0]+' - '+m.score[1] : 'VS'}</div>
+        <div class="s" dir="ltr">${m.score ? m.score[0]+' - '+m.score[1] : 'VS'}</div>
         <div><div class="n">${esc(m.away)}</div></div>
       </div>
       ${m.venue?`<div class="line" style="margin:10px 0 0;justify-content:center">${esc(m.venue)}</div>`:''}
