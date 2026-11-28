@@ -11,6 +11,11 @@ function formChips(f){
   }).join("");
 }
 
+const FLAG = {PL:'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}', ELC:'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}',
+  CL:'\u{1F1EA}\u{1F1FA}', BL1:'\u{1F1E9}\u{1F1EA}', SA:'\u{1F1EE}\u{1F1F9}', PD:'\u{1F1EA}\u{1F1F8}',
+  FL1:'\u{1F1EB}\u{1F1F7}', DED:'\u{1F1F3}\u{1F1F1}', PPL:'\u{1F1F5}\u{1F1F9}', BSA:'\u{1F1E7}\u{1F1F7}',
+  WC:'\u{1F30D}', EC:'\u{1F1EA}\u{1F1FA}'};
+
 function card(m){
   const mid = m.score ? `<div class="mid score" dir="ltr">${m.score[0]} - ${m.score[1]}</div>`
     : `<div class="mid ${m.status==='IN_PLAY'?'live':''}">${m.status==='IN_PLAY'?'مباشر':esc(m.cairo)}</div>`;
@@ -19,8 +24,9 @@ function card(m){
   let hint = '';
   if(p0) hint = `<div class="hint">تقدير: ${p0.pH}% · تعادل ${p0.pD}% · ${p0.pA}%</div>`;
   else if(upcoming) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
+  const md = m.matchday ? `<div class="comp"><span>جولة ${m.matchday}</span><span>${m.status==='IN_PLAY'?'<span class="live">مباشر</span>':''}</span></div>` : '';
   return `<button class="card" onclick="openDetail(${m.id})">
-    <div class="comp"><b>${esc(m.compAr)}</b><span>${esc(m.dateLabel)}${m.matchday?' · جولة '+m.matchday:''}</span></div>
+    ${md}
     <div class="teams">
       <div class="team">${m.homeCrest?`<img src="${esc(m.homeCrest)}" alt="">`:''}<span>${esc(m.home)}</span></div>
       ${mid}
@@ -34,11 +40,21 @@ function render(){
   const list = document.getElementById('list');
   document.getElementById('stamp').innerHTML = DATA.updated ? 'آخر تحديث ' + DATA.updated : '';
   if(!DATA.matches.length){ list.innerHTML = '<div class="empty">مفيش ماتشات في المدى ده.</div>'; return; }
-  const groups = {};
-  DATA.matches.forEach(m => { (groups[m.dateLabel] = groups[m.dateLabel] || []).push(m); });
+  const days = {};
+  DATA.matches.forEach(m => {
+    const d = days[m.day] = days[m.day] || {label: m.dateLabel, comps: {}};
+    const c = d.comps[m.comp] = d.comps[m.comp] || {name: m.compAr, emblem: m.compEmblem, list: []};
+    c.list.push(m);
+  });
   let html = '';
-  Object.keys(groups).forEach(k => {
-    html += `<div class="day">${esc(k)}</div>` + groups[k].map(card).join('');
+  Object.keys(days).sort().forEach(k => {
+    const d = days[k];
+    html += `<div class="day">${esc(d.label)}</div>`;
+    Object.keys(d.comps).forEach(cc => {
+      const c = d.comps[cc];
+      html += `<div class="compbar">${c.emblem?`<img src="${esc(c.emblem)}" alt="">`:''}<span class="flag">${FLAG[cc] || ''}</span><b>${esc(c.name)}</b></div>`;
+      html += c.list.map(card).join('');
+    });
   });
   list.innerHTML = html;
 }

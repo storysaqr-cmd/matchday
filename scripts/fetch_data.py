@@ -450,6 +450,7 @@ def main():
         home_ar, away_ar = ar(home.get("shortName") or home.get("name")), ar(away.get("shortName") or away.get("name"))
         row = {
             "id": m["id"], "comp": code, "compAr": COMP_AR[code],
+            "compEmblem": (m.get("competition") or {}).get("emblem"),
             "utc": m["utcDate"], "cairo": cairo_str(dtu), "dateLabel": date_label(dtu, today),
             "day": cai.date().isoformat(),
             "home": home_ar, "away": away_ar,
