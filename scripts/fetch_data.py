@@ -355,19 +355,22 @@ def build_text(m):
         parts.append("الماتش بدأ من فترة والنتيجة لسه مش متأكدة من المصدر.")
     if m.get("status") == "FINISHED" and m.get("score"):
         post = m.get("post") or {}
-        s = "بعد الماتش: النتيجة %s-%s" % (m["score"][0], m["score"][1])
+        s = "بعد الماتش: النتيجة %s %s-%s %s" % (m["home"], m["score"][0], m["score"][1], m["away"])
         if post.get("scorers"):
             s += ". الأهداف: " + "، ".join(post["scorers"])
         parts.append(s + ".")
     return "\n".join(parts)
 
 def facts_for(m):
-    return {"home": m["home"], "away": m["away"], "competition": m.get("compAr"),
-            "kickoff_cairo": m.get("cairo"), "table": (m.get("pre") or {}).get("table"),
-            "form": (m.get("pre") or {}).get("form"), "rest_days": (m.get("pre") or {}).get("rest"),
-            "weather": (m.get("pre") or {}).get("weather"), "score": m.get("score"),
-            "scorers": (m.get("post") or {}).get("scorers"),
-            "estimate": (m.get("pre") or {}).get("pred")}
+    f = {"home": m["home"], "away": m["away"], "competition": m.get("compAr"),
+         "kickoff_cairo": m.get("cairo"), "table": (m.get("pre") or {}).get("table"),
+         "form": (m.get("pre") or {}).get("form"), "rest_days": (m.get("pre") or {}).get("rest"),
+         "weather": (m.get("pre") or {}).get("weather"),
+         "scorers": (m.get("post") or {}).get("scorers"),
+         "estimate": (m.get("pre") or {}).get("pred")}
+    if m.get("score"):
+        f["score_line"] = "%s %d - %d %s" % (m["home"], m["score"][0], m["score"][1], m["away"])
+    return f
 
 def ai_text(m):
     """AI wording for the reading, cached per match and only when the numbers changed."""
@@ -520,7 +523,7 @@ def main():
                 pre["pred"] = predict(hrow, arow, pre.get("rest"), pre.get("weather"))
                 pre["predNote"] = "التوقعات محسوبة من الترتيب والفورمة والراحة والجو."
         row["pre"] = pre
-        near = -1 <= delta <= 1
+        near = -1 <= delta <= 1 and m["status"] in ("SCHEDULED", "TIMED", "IN_PLAY", "PAUSED")
         row["text"] = (ai_text(row) if near else None) or build_text(row)
         out.append(row)
 
