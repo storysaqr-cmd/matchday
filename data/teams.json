@@ -150,5 +150,25 @@
  "Coventry": {
   "lat": 52.40656,
   "lon": -1.51217
+ },
+ "Kingston upon Hull": {
+  "lat": 53.7446,
+  "lon": -0.33525
+ },
+ "Manchester": {
+  "lat": 53.48095,
+  "lon": -2.23743
+ },
+ "Newcastle upon Tyne": {
+  "lat": 54.97328,
+  "lon": -1.61396
+ },
+ "Birmingham": {
+  "lat": 52.48142,
+  "lon": -1.89983
+ },
+ "Bournemouth": {
+  "lat": 50.72048,
+  "lon": -1.8795
  }
 }
