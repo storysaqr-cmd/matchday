@@ -186,5 +186,25 @@
  "Braganca Paulista": {
   "lat": -22.9527,
   "lon": -46.54418
+ },
+ "Velsen": {
+  "lat": 52.47167,
+  "lon": 4.64722
+ },
+ "Munich": {
+  "lat": 48.13743,
+  "lon": 11.57549
+ },
+ "Bologna": {
+  "lat": 44.49381,
+  "lon": 11.33875
+ },
+ "Sheffield": {
+  "lat": 53.38297,
+  "lon": -1.4659
+ },
+ "Vitoria-Gasteiz": {
+  "lat": 42.84998,
+  "lon": -2.67268
  }
 }
