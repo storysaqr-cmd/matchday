@@ -16,6 +16,9 @@ const FLAG = {PL:'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F
   FL1:'\u{1F1EB}\u{1F1F7}', DED:'\u{1F1F3}\u{1F1F1}', PPL:'\u{1F1F5}\u{1F1F9}', BSA:'\u{1F1E7}\u{1F1F7}',
   WC:'\u{1F30D}', EC:'\u{1F1EA}\u{1F1FA}'};
 
+const AR_D=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const AR_M=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function arDate(day){ const [y,mo,d]=day.split('-').map(Number); const w=new Date(Date.UTC(y,mo-1,d)).getUTCDay(); return AR_D[w]+' '+d+' '+AR_M[mo-1]; }
 function card(m){
   const mid = m.score ? `<div class="mid score" dir="ltr">${m.score[0]} - ${m.score[1]}</div>`
     : (m.pending ? `<div class="mid">بانتظار التأكيد</div>`
@@ -25,7 +28,7 @@ function card(m){
   let hint = '';
   if(p0) hint = `<div class="hint">تقدير: ${p0.pH}% · تعادل ${p0.pD}% · ${p0.pA}%</div>`;
   else if(upcoming && !m.pending) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
-  const md = m.matchday ? `<div class="comp"><span>جولة ${m.matchday}</span><span>${m.status==='IN_PLAY'?'<span class="live">مباشر</span>':''}</span></div>` : '';
+  const md = `<div class="comp"><span>${m.matchday?'جولة '+m.matchday+' · ':''}${arDate(m.day)}</span><span>${m.status==='IN_PLAY'?'<span class="live">مباشر</span>':''}</span></div>`;
   return `<button class="card" onclick="openDetail(${m.id})">
     ${md}
     <div class="teams">
@@ -64,7 +67,7 @@ function crumb(title, backFn){
 function matchesHtml(list){
   const days = {};
   list.forEach(m => { (days[m.day] = days[m.day] || {label: m.dateLabel, list: []}).list.push(m); });
-  return Object.keys(days).sort().map(k => `<div class="day">${esc(days[k].label)}</div>` + days[k].list.map(card).join('')).join('');
+  return Object.keys(days).sort().map(k => `<div class="day">${arDate(k)}${days[k].label?' · '+esc(days[k].label):''}</div>` + days[k].list.map(card).join('')).join('');
 }
 function render(){
   const list = document.getElementById('list');
