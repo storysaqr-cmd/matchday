@@ -831,7 +831,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796408456.3505175,
+  "ts": 1796412057.9080784,
   "rows": [
    {
     "id": 102553697,
@@ -1045,7 +1045,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796408456.3505175,
+  "ts": 1796412057.9080784,
   "rows": [
    {
     "id": 102558964,
@@ -1065,6 +1065,52 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558966,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-04T16:45:00Z",
+    "cairo": "6:45 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "MB Rouissat",
+    "away": "CS Constantine",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png",
+    "status": "FINISHED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     2
+    ]
+   },
+   {
+    "id": 102558959,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-04T16:45:00Z",
+    "cairo": "6:45 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "ES Sétif",
+    "away": "JS El Biar",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/37vej71785948348.png",
+    "status": "FINISHED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "id": 102558962,
@@ -1130,7 +1176,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796408456.3505175,
+  "ts": 1796412057.9080784,
   "rows": [
    {
     "id": 102629915,
