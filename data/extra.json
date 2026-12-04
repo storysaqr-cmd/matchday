@@ -618,11 +618,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796411458.5437522,
+  "ts": 1796415063.779982,
   "rows": []
  },
  "KSA": {
-  "ts": 1796411458.5437522,
+  "ts": 1796415063.779982,
   "rows": [
    {
     "id": 102573424,
@@ -642,6 +642,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573422,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-04T17:30:00Z",
+    "cairo": "7:30 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "النصر",
+    "away": "القادسية",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png",
+    "status": "FINISHED",
+    "matchday": 14,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102573420,
@@ -803,11 +826,11 @@
   ]
  },
  "KSC": {
-  "ts": 1796411458.5437522,
+  "ts": 1796415063.779982,
   "rows": []
  },
  "MAR": {
-  "ts": 1796411458.5437522,
+  "ts": 1796415063.779982,
   "rows": [
    {
     "id": 102631302,
@@ -822,6 +845,63 @@
     "away": "Widad Temara",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+    "status": "SCHEDULED",
+    "matchday": 9,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102631303,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-06T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "الأحد 6 ديسمبر",
+    "day": "2026-12-06",
+    "home": "RCA Zemamra",
+    "away": "Wydad Casablanca",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
+    "status": "SCHEDULED",
+    "matchday": 9,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102631304,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-06T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "الأحد 6 ديسمبر",
+    "day": "2026-12-06",
+    "home": "Moghreb Tétouan",
+    "away": "Union Touarga Sport",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+    "status": "SCHEDULED",
+    "matchday": 9,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102631305,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-06T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "الأحد 6 ديسمبر",
+    "day": "2026-12-06",
+    "home": "FUS Rabat",
+    "away": "IR Tanger",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
     "status": "SCHEDULED",
     "matchday": 9,
     "basic": true,
