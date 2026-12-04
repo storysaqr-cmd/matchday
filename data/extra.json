@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796407266.9243302,
+  "ts": 1796410863.3164074,
   "rows": [
    {
     "id": 102561160,
@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796407266.9243302,
+  "ts": 1796410863.3164074,
   "rows": [
    {
     "id": 102606384,
@@ -338,21 +338,21 @@
   ]
  },
  "CAFCL": {
-  "ts": 1796407266.9243302,
+  "ts": 1796410863.3164074,
   "rows": [
    {
-    "id": 102624755,
+    "id": 102624757,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-04T19:00:00Z",
-    "cairo": "9:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-04",
-    "home": "مولودية الجزائر",
-    "away": "الزمالك",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "utc": "2026-12-05T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-05",
+    "home": "أورلاندو بيراتس",
+    "away": "نهضة بركان",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
     "status": "SCHEDULED",
     "matchday": 2,
     "basic": true,
@@ -372,25 +372,6 @@
     "away": "يانج أفريكانز",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png",
-    "status": "SCHEDULED",
-    "matchday": 2,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102624757,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-05T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-05",
-    "home": "أورلاندو بيراتس",
-    "away": "نهضة بركان",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
     "status": "SCHEDULED",
     "matchday": 2,
     "basic": true,
@@ -476,7 +457,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796407266.9243302,
+  "ts": 1796410863.3164074,
   "rows": [
    {
     "id": 102624991,
