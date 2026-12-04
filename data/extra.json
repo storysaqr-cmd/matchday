@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796414460.617941,
+  "ts": 1796418068.5134277,
   "rows": [
    {
     "id": 102561160,
@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796414460.617941,
+  "ts": 1796418068.5134277,
   "rows": [
    {
     "id": 102606384,
@@ -338,7 +338,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1796414460.617941,
+  "ts": 1796418068.5134277,
   "rows": [
    {
     "id": 102624757,
@@ -358,6 +358,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624755,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-04T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "مولودية الجزائر",
+    "away": "الزمالك",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    },
    {
     "id": 102624756,
@@ -457,7 +480,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796414460.617941,
+  "ts": 1796418068.5134277,
   "rows": [
    {
     "id": 102624991,
