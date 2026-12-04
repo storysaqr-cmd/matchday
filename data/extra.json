@@ -892,7 +892,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796390455.5383515,
+  "ts": 1796394060.7174706,
   "rows": [
    {
     "id": 102553697,
@@ -1106,27 +1106,8 @@
   ]
  },
  "ALG": {
-  "ts": 1796390455.5383515,
+  "ts": 1796394060.7174706,
   "rows": [
-   {
-    "id": 102558962,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-04T14:30:00Z",
-    "cairo": "4:30 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-04",
-    "home": "US Biskra",
-    "away": "Khenchela",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/de1uaw1729785654.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/zcso871695448718.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102558959,
     "comp": "ALG",
@@ -1225,7 +1206,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796390455.5383515,
+  "ts": 1796394060.7174706,
   "rows": [
    {
     "id": 102629914,
