@@ -880,7 +880,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796401255.3207598,
+  "ts": 1796404857.856048,
   "rows": [
    {
     "id": 102553697,
@@ -1094,26 +1094,49 @@
   ]
  },
  "ALG": {
-  "ts": 1796401255.3207598,
+  "ts": 1796404857.856048,
   "rows": [
    {
-    "id": 102558959,
+    "id": 102558964,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-04T16:45:00Z",
+    "utc": "2026-12-05T16:45:00Z",
     "cairo": "6:45 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-04",
-    "home": "ES Sétif",
-    "away": "JS El Biar",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/37vej71785948348.png",
+    "dateLabel": "بكرة",
+    "day": "2026-12-05",
+    "home": "ASO Chlef",
+    "away": "Olympique Akbou",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558962,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-04T14:30:00Z",
+    "cairo": "4:30 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "US Biskra",
+    "away": "Khenchela",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/de1uaw1729785654.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/zcso871695448718.png",
+    "status": "FINISHED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "id": 102558965,
@@ -1128,44 +1151,6 @@
     "away": "اتحاد الجزائر",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102558966,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-04T16:45:00Z",
-    "cairo": "6:45 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-04",
-    "home": "MB Rouissat",
-    "away": "CS Constantine",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102558964,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-05T16:45:00Z",
-    "cairo": "6:45 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-05",
-    "home": "ASO Chlef",
-    "away": "Olympique Akbou",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -1194,7 +1179,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796401255.3207598,
+  "ts": 1796404857.856048,
   "rows": [
    {
     "id": 102629915,
