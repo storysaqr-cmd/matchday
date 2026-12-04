@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796403686.4085422,
+  "ts": 1796407266.9243302,
   "rows": [
    {
     "id": 102561160,
@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796403686.4085422,
+  "ts": 1796407266.9243302,
   "rows": [
    {
     "id": 102606384,
@@ -338,7 +338,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1796403686.4085422,
+  "ts": 1796407266.9243302,
   "rows": [
    {
     "id": 102624755,
@@ -476,7 +476,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796403686.4085422,
+  "ts": 1796407266.9243302,
   "rows": [
    {
     "id": 102624991,
@@ -496,6 +496,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624996,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-04T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-04",
+    "home": "دوربان سيتي",
+    "away": "أزام",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    },
    {
     "id": 102624990,
