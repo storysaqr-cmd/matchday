@@ -527,6 +527,12 @@ def main():
         row["text"] = (ai_text(row) if near else None) or build_text(row)
         out.append(row)
 
+    try:
+        sys.path.insert(0, HERE)
+        import extra
+        out.extend(extra.run(DATA, today))
+    except Exception as e:
+        log("extra failed", e)
     out.sort(key=lambda x: x["utc"])
     payload = {"updated": datetime.datetime.now(CAIRO).strftime("%Y-%m-%d %H:%M"), "matches": out}
     with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:

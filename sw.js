@@ -1,4 +1,4 @@
-const C = 'md-v7';
+const C = 'md-v8';
 const SHELL = ['./', './index.html', './app.js', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

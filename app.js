@@ -27,7 +27,7 @@ function card(m){
   const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
   let hint = '';
   if(p0) hint = `<div class="hint">تقدير: ${p0.pH}% · تعادل ${p0.pD}% · ${p0.pA}%</div>`;
-  else if(upcoming && !m.pending) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
+  else if(upcoming && !m.pending && !m.basic) hint = `<div class="hint">التوقعات تنزل قبل الماتش بـ6 ساعات</div>`;
   const md = `<div class="comp"><span>${m.matchday?'جولة '+m.matchday+' · ':''}${arDate(m.day)}</span><span>${m.status==='IN_PLAY'?'<span class="live">مباشر</span>':''}</span></div>`;
   return `<button class="card" onclick="openDetail(${m.id})">
     ${md}
@@ -42,11 +42,14 @@ function card(m){
 
 const COUNTRY = {
   PL:'إنجلترا', ELC:'إنجلترا', SA:'إيطاليا', PD:'إسبانيا', BL1:'ألمانيا', FL1:'فرنسا',
-  DED:'هولندا', PPL:'البرتغال', BSA:'البرازيل', CL:'أوروبا', EC:'أوروبا', WC:'العالم'
+  DED:'هولندا', PPL:'البرتغال', BSA:'البرازيل', CL:'أوروبا', EC:'أوروبا', WC:'العالم',
+  EGY:'مصر', EGC:'مصر', CAFCL:'أفريقيا', CAFCC:'أفريقيا', AFCON:'أفريقيا',
+  KSA:'السعودية', KSC:'السعودية', MAR:'المغرب', TUN:'تونس', ALG:'الجزائر', QAT:'قطر'
 };
 const COUNTRY_FLAG = {'إنجلترا':FLAG.PL,'إيطاليا':FLAG.SA,'إسبانيا':FLAG.PD,'ألمانيا':FLAG.BL1,'فرنسا':FLAG.FL1,
-  'هولندا':FLAG.DED,'البرتغال':FLAG.PPL,'البرازيل':FLAG.BSA,'أوروبا':FLAG.CL,'العالم':FLAG.WC};
-const COUNTRY_ORDER = ['إنجلترا','إسبانيا','إيطاليا','ألمانيا','فرنسا','البرتغال','هولندا','البرازيل','أوروبا','العالم'];
+  'هولندا':FLAG.DED,'البرتغال':FLAG.PPL,'البرازيل':FLAG.BSA,'أوروبا':FLAG.CL,'العالم':FLAG.WC,
+  'مصر':'\u{1F1EA}\u{1F1EC}','السعودية':'\u{1F1F8}\u{1F1E6}','المغرب':'\u{1F1F2}\u{1F1E6}','تونس':'\u{1F1F9}\u{1F1F3}','الجزائر':'\u{1F1E9}\u{1F1FF}','قطر':'\u{1F1F6}\u{1F1E6}','أفريقيا':'\u{1F30D}'};
+const COUNTRY_ORDER = ['مصر','أفريقيا','السعودية','المغرب','تونس','الجزائر','قطر','إنجلترا','إسبانيا','إيطاليا','ألمانيا','فرنسا','البرتغال','هولندا','البرازيل','أوروبا','العالم'];
 let VIEW = {country:null, comp:null};
 
 function byCountry(){
@@ -120,7 +123,7 @@ function openDetail(id){
 
   let pred = '';
   const upcoming = m.status === 'SCHEDULED' || m.status === 'TIMED';
-  if(!p && upcoming && !m.pending){
+  if(!p && upcoming && !m.pending && !m.basic){
     pred = `<div class="sec"><h3>التوقعات</h3>
       <p>التوقعات تنزل قبل الماتش بـ6 ساعات${pre.predAtCairo?'، يعني الساعة '+esc(pre.predAtCairo):''}.</p>
       <div class="note">ساعتها بتتحسب من الترتيب والفورمة والراحة والجو، وبتتحدث كل ما البيانات تتغير.</div>
@@ -165,8 +168,8 @@ function openDetail(id){
   if(bits.length) conds = `<div class="sec"><h3>ظروف الماتش</h3><p>${bits.join('\n')}</p></div>`;
 
   const body = (m.text || '').replace(/^القراءة:\s*/, '');
-  const text = `<div class="sec"><h3>القراءة</h3><p>${esc(body)}</p></div>`;
-  const note = `<div class="note">الغيابات والإصابات: غير متوفرة من مصدر مجاني موثوق، فمش مكتوبة هنا. الأرقام كلها من بيانات الماتش والدوري.</div>`;
+  const text = body ? `<div class="sec"><h3>القراءة</h3><p>${esc(body)}</p></div>` : '';
+  const note = m.basic ? `<div class="note">البطولة دي بياناتها (المواعيد والنتايج) من مصدر مجاني تاني، فمفيش ترتيب ولا فورمة ولا توقعات ليها. النتيجة بتتحدث كل ساعة تقريبًا وممكن تتأخر عن البث.</div>` : `<div class="note">الغيابات والإصابات: غير متوفرة من مصدر مجاني موثوق، فمش مكتوبة هنا. الأرقام كلها من بيانات الماتش والدوري.</div>`;
 
   document.getElementById('dbody').innerHTML = big + pred + table + form + conds + text + note;
   document.getElementById('detail').classList.add('open');
