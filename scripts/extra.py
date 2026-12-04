@@ -13,6 +13,11 @@ LEAGUES = [
     ("ALG", "4753", "الدوري الجزائري"), ("QAT", "4663", "دوري نجوم قطر"),
 ]
 EXTRA_AR = {
+ "ASC Kara":"كارا","Abou Qir Fertilizers":"أبو قير للأسمدة","Al Ahli Tripoli":"الأهلي طرابلس","Al-Mokawloon al-Arab":"المقاولون العرب",
+ "Asyut Petroleum":"بترول أسيوط","Azam":"أزام","Black Bulls":"بلاك بولز","Colombe Sportive":"كولومب سبورتيف","Durban City":"دوربان سيتي",
+ "El Qanah":"القناة","Espérance de Tunis":"الترجي التونسي","Horoya":"حوروية","Maghreb Fez":"المغرب الفاسي","Maniema Union":"مانييما يونيون",
+ "Nouadhibou":"نواذيبو","Primeiro de Agosto":"بريميرو دي أغوستو","Red Arrows":"ريد أروز","Réal Bamako":"ريال باماكو","Simba":"سيمبا",
+ "Singida Black Stars":"سينجيدا بلاك ستارز","Young Africans":"يانج أفريكانز",
  "Al Ahly":"الأهلي","Zamalek":"الزمالك","Pyramids":"بيراميدز","Pyramids FC":"بيراميدز","Ceramica Cleopatra":"سيراميكا كليوباترا",
  "Al Masry":"المصري","Al Ittihad Alexandria":"الاتحاد السكندري","Al Ittihad":"الاتحاد","ENPPI":"إنبي","Enppi":"إنبي","Petrojet":"بتروجت",
  "Ghazl El Mahalla":"غزل المحلة","Tala'ea El Gaish":"طلائع الجيش","Wadi Degla":"وادي دجلة","ZED":"زد","ZED FC":"زد",
