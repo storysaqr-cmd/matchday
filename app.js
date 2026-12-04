@@ -37,26 +37,61 @@ function card(m){
   </button>`;
 }
 
+const COUNTRY = {
+  PL:'إنجلترا', ELC:'إنجلترا', SA:'إيطاليا', PD:'إسبانيا', BL1:'ألمانيا', FL1:'فرنسا',
+  DED:'هولندا', PPL:'البرتغال', BSA:'البرازيل', CL:'أوروبا', EC:'أوروبا', WC:'العالم'
+};
+const COUNTRY_FLAG = {'إنجلترا':FLAG.PL,'إيطاليا':FLAG.SA,'إسبانيا':FLAG.PD,'ألمانيا':FLAG.BL1,'فرنسا':FLAG.FL1,
+  'هولندا':FLAG.DED,'البرتغال':FLAG.PPL,'البرازيل':FLAG.BSA,'أوروبا':FLAG.CL,'العالم':FLAG.WC};
+const COUNTRY_ORDER = ['إنجلترا','إسبانيا','إيطاليا','ألمانيا','فرنسا','البرتغال','هولندا','البرازيل','أوروبا','العالم'];
+let VIEW = {country:null, comp:null};
+
+function byCountry(){
+  const out = {};
+  DATA.matches.forEach(m => {
+    const cn = COUNTRY[m.comp] || 'أخرى';
+    const c = out[cn] = out[cn] || {name: cn, comps: {}, n: 0};
+    const k = c.comps[m.comp] = c.comps[m.comp] || {code: m.comp, name: m.compAr, emblem: m.compEmblem, list: []};
+    k.list.push(m); c.n++;
+  });
+  Object.values(out).forEach(c => Object.values(c.comps).forEach(k => k.list.sort((a,b)=> a.utc<b.utc?-1:1)));
+  return out;
+}
+function setView(country, comp){ VIEW = {country, comp}; render(); window.scrollTo(0,0); }
+function crumb(title, backFn){
+  return `<div class="crumb"><button class="back" onclick="${backFn}">‹ رجوع</button><b>${title}</b></div>`;
+}
+function matchesHtml(list){
+  const days = {};
+  list.forEach(m => { (days[m.day] = days[m.day] || {label: m.dateLabel, list: []}).list.push(m); });
+  return Object.keys(days).sort().map(k => `<div class="day">${esc(days[k].label)}</div>` + days[k].list.map(card).join('')).join('');
+}
 function render(){
   const list = document.getElementById('list');
   document.getElementById('stamp').innerHTML = DATA.updated ? 'آخر تحديث ' + DATA.updated : '';
   if(!DATA.matches.length){ list.innerHTML = '<div class="empty">مفيش ماتشات في المدى ده.</div>'; return; }
-  const days = {};
-  DATA.matches.forEach(m => {
-    const d = days[m.day] = days[m.day] || {label: m.dateLabel, comps: {}};
-    const c = d.comps[m.comp] = d.comps[m.comp] || {name: m.compAr, emblem: m.compEmblem, list: []};
-    c.list.push(m);
-  });
+  const all = byCountry();
+  const names = COUNTRY_ORDER.filter(n => all[n]).concat(Object.keys(all).filter(n => !COUNTRY_ORDER.includes(n)));
   let html = '';
-  Object.keys(days).sort().forEach(k => {
-    const d = days[k];
-    html += `<div class="day">${esc(d.label)}</div>`;
-    Object.keys(d.comps).forEach(cc => {
-      const c = d.comps[cc];
-      html += `<div class="compbar">${c.emblem?`<img src="${esc(c.emblem)}" alt="">`:''}<span class="flag">${FLAG[cc] || ''}</span><b>${esc(c.name)}</b></div>`;
-      html += c.list.map(card).join('');
-    });
-  });
+  if(!VIEW.country || !all[VIEW.country]){
+    html = '<div class="day">اختار الدولة</div>' + names.map(n => {
+      const c = all[n], t = Object.keys(c.comps).length;
+      return `<button class="row" onclick="setView('${n}',null)"><span class="flag">${COUNTRY_FLAG[n]||''}</span><b>${esc(n)}</b><span class="cnt">${t>1?t+' بطولات · ':''}${c.n} ماتش</span><i>›</i></button>`;
+    }).join('');
+  } else {
+    const c = all[VIEW.country], comps = Object.values(c.comps);
+    if(VIEW.comp && c.comps[VIEW.comp]){
+      const k = c.comps[VIEW.comp];
+      const back = comps.length > 1 ? `setView('${VIEW.country}',null)` : 'setView(null,null)';
+      html = crumb(`${COUNTRY_FLAG[VIEW.country]||''} ${esc(VIEW.country)} · ${esc(k.name)}`, back) + matchesHtml(k.list);
+    } else if(comps.length === 1){
+      const k = comps[0];
+      html = crumb(`${COUNTRY_FLAG[VIEW.country]||''} ${esc(VIEW.country)} · ${esc(k.name)}`, 'setView(null,null)') + matchesHtml(k.list);
+    } else {
+      html = crumb(`${COUNTRY_FLAG[VIEW.country]||''} ${esc(VIEW.country)}`, 'setView(null,null)') + '<div class="day">اختار البطولة</div>' +
+        comps.map(k => `<button class="row" onclick="setView('${VIEW.country}','${k.code}')">${k.emblem?`<img src="${esc(k.emblem)}" alt="">`:''}<b>${esc(k.name)}</b><span class="cnt">${k.list.length} ماتش</span><i>›</i></button>`).join('');
+    }
+  }
   list.innerHTML = html;
 }
 
