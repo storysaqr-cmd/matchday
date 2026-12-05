@@ -511,53 +511,30 @@
   ]
  },
  "AFCON": {
-  "ts": 1796472656.993821,
+  "ts": 1796476262.9838216,
   "rows": []
  },
  "KSA": {
-  "ts": 1796472656.993821,
+  "ts": 1796476262.9838216,
   "rows": [
    {
-    "id": 102573424,
+    "id": 102573425,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-05T12:15:00Z",
-    "cairo": "2:15 م",
+    "utc": "2026-12-05T14:40:00Z",
+    "cairo": "4:40 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-05",
-    "home": "الفيحاء",
-    "away": "الفتح",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jl3spp1677530565.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a5cjf41662659789.png",
+    "home": "الرياض",
+    "away": "الحزم",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i4o0zy1755193321.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png",
     "status": "SCHEDULED",
     "matchday": 14,
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102573422,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-04T17:30:00Z",
-    "cairo": "7:30 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-04",
-    "home": "النصر",
-    "away": "القادسية",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png",
-    "status": "FINISHED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
    },
    {
     "id": 102573420,
@@ -675,6 +652,29 @@
     ]
    },
    {
+    "id": 102573422,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-04T17:30:00Z",
+    "cairo": "7:30 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-04",
+    "home": "النصر",
+    "away": "القادسية",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png",
+    "status": "FINISHED",
+    "matchday": 14,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
+   },
+   {
     "id": 102573426,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
@@ -696,34 +696,15 @@
      1,
      3
     ]
-   },
-   {
-    "id": 102573425,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-05T14:40:00Z",
-    "cairo": "4:40 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-05",
-    "home": "الرياض",
-    "away": "الحزم",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i4o0zy1755193321.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png",
-    "status": "SCHEDULED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": ""
    }
   ]
  },
  "KSC": {
-  "ts": 1796472656.993821,
+  "ts": 1796476262.9838216,
   "rows": []
  },
  "MAR": {
-  "ts": 1796472656.993821,
+  "ts": 1796476262.9838216,
   "rows": [
    {
     "id": 102631302,
