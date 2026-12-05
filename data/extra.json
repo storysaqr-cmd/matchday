@@ -519,11 +519,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796483329.6992204,
+  "ts": 1796487063.9969597,
   "rows": []
  },
  "KSA": {
-  "ts": 1796483329.6992204,
+  "ts": 1796487063.9969597,
   "rows": [
    {
     "id": 102573389,
@@ -731,31 +731,12 @@
   ]
  },
  "KSC": {
-  "ts": 1796483329.6992204,
+  "ts": 1796487063.9969597,
   "rows": []
  },
  "MAR": {
-  "ts": 1796483329.6992204,
+  "ts": 1796487063.9969597,
   "rows": [
-   {
-    "id": 102631302,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-05T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-05",
-    "home": "Hassania Agadir",
-    "away": "Widad Temara",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-    "status": "SCHEDULED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102631303,
     "comp": "MAR",
