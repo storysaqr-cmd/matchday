@@ -842,7 +842,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796469659.0583267,
+  "ts": 1796473268.363504,
   "rows": [
    {
     "id": 102553697,
@@ -1056,7 +1056,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796469659.0583267,
+  "ts": 1796473268.363504,
   "rows": [
    {
     "id": 102558964,
@@ -1147,26 +1147,6 @@
     ]
    },
    {
-    "id": 102558965,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-04T16:45:00Z",
-    "cairo": "6:45 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-04",
-    "home": "CR Témouchent",
-    "away": "اتحاد الجزائر",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "pending": true
-   },
-   {
     "id": 102558963,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
@@ -1188,7 +1168,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796469659.0583267,
+  "ts": 1796473268.363504,
   "rows": [
    {
     "id": 102629915,
