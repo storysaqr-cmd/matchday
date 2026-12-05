@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796479271.7943492,
+  "ts": 1796482870.663107,
   "rows": [
    {
     "id": 102561160,
@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796479271.7943492,
+  "ts": 1796482870.663107,
   "rows": [
    {
     "id": 102606384,
@@ -246,7 +246,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1796479271.7943492,
+  "ts": 1796482870.663107,
   "rows": [
    {
     "id": 102624756,
@@ -266,6 +266,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624757,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-05T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-05",
+    "home": "أورلاندو بيراتس",
+    "away": "نهضة بركان",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "id": 102624755,
@@ -369,7 +392,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796479271.7943492,
+  "ts": 1796482870.663107,
   "rows": [
    {
     "id": 102624990,
@@ -411,6 +434,29 @@
     "score": [
      0,
      1
+    ]
+   },
+   {
+    "id": 102624991,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-05T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-05",
+    "home": "ريد أروز",
+    "away": "مانييما يونيون",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
     ]
    },
    {
