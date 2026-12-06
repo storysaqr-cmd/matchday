@@ -700,7 +700,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796566854.0969946,
+  "ts": 1796570455.8575163,
   "rows": [
    {
     "id": 102631303,
@@ -785,7 +785,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796566854.0969946,
+  "ts": 1796570455.8575163,
   "rows": [
    {
     "id": 102553683,
@@ -805,6 +805,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102553698,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-06T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-06",
+    "home": "Olympique Béja",
+    "away": "ES Métlaoui",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "id": 102553686,
@@ -891,6 +914,52 @@
     ]
    },
    {
+    "id": 102553692,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-06T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-06",
+    "home": "US Ben Guerdane",
+    "away": "CA Bizertin",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vrk6l01589898068.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 102553696,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-06T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-06",
+    "home": "US Monastir",
+    "away": "AS Marsa",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     2
+    ]
+   },
+   {
     "id": 102553693,
     "comp": "TUN",
     "compAr": "الدوري التونسي",
@@ -950,7 +1019,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796566854.0969946,
+  "ts": 1796570455.8575163,
   "rows": [
    {
     "id": 102558963,
@@ -1066,7 +1135,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796566854.0969946,
+  "ts": 1796570455.8575163,
   "rows": [
    {
     "id": 102629916,
