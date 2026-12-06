@@ -426,5 +426,25 @@
  "Alverca do Ribatejo": {
   "lat": 38.89898,
   "lon": -9.03864
+ },
+ "Stavanger": {
+  "lat": 58.97005,
+  "lon": 5.73332
+ },
+ "Blackburn": {
+  "lat": 53.75,
+  "lon": -2.48333
+ },
+ "Wrexham": {
+  "lat": 53.04664,
+  "lon": -2.99132
+ },
+ "West Bromwich": {
+  "lat": 52.51868,
+  "lon": -1.9945
+ },
+ "Athens": {
+  "lat": 37.98376,
+  "lon": 23.72784
  }
 }
