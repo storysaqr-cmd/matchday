@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796565662.1335871,
+  "ts": 1796569257.3820317,
   "rows": [
    {
     "id": 102561160,
@@ -199,7 +199,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796565662.1335871,
+  "ts": 1796569257.3820317,
   "rows": [
    {
     "id": 102624759,
@@ -353,7 +353,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796565662.1335871,
+  "ts": 1796569257.3820317,
   "rows": [
    {
     "id": 102624992,
@@ -373,6 +373,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624995,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-06T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-06",
+    "home": "بلاك بولز",
+    "away": "اتحاد الجزائر",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     3
+    ]
    },
    {
     "id": 102624996,
