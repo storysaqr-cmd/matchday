@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796591454.9806876,
+  "ts": 1796595058.274619,
   "rows": []
  },
  "CAFCL": {
@@ -656,11 +656,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796591454.9806876,
+  "ts": 1796595058.274619,
   "rows": []
  },
  "KSA": {
-  "ts": 1796591454.9806876,
+  "ts": 1796595058.274619,
   "rows": [
    {
     "id": 102573389,
@@ -669,7 +669,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-07T13:40:00Z",
     "cairo": "3:40 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-07",
     "home": "Abha",
     "away": "الخلود",
@@ -688,7 +688,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-05T14:40:00Z",
     "cairo": "4:40 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "السبت 5 ديسمبر",
     "day": "2026-12-05",
     "home": "الرياض",
     "away": "الحزم",
@@ -705,105 +705,13 @@
     ]
    },
    {
-    "id": 102573418,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-04T12:55:00Z",
-    "cairo": "2:55 م",
-    "dateLabel": "الجمعة 4 ديسمبر",
-    "day": "2026-12-04",
-    "home": "الخليج",
-    "away": "الاتحاد",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png",
-    "status": "FINISHED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     2
-    ]
-   },
-   {
-    "id": 102573419,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-04T15:15:00Z",
-    "cairo": "5:15 م",
-    "dateLabel": "الجمعة 4 ديسمبر",
-    "day": "2026-12-04",
-    "home": "الأهلي السعودي",
-    "away": "Al-Faisaly",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/1bbtgb1755192301.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
-    "status": "FINISHED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     1
-    ]
-   },
-   {
-    "id": 102573422,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-04T17:30:00Z",
-    "cairo": "7:30 م",
-    "dateLabel": "الجمعة 4 ديسمبر",
-    "day": "2026-12-04",
-    "home": "النصر",
-    "away": "القادسية",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png",
-    "status": "FINISHED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 102573426,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-04T12:40:00Z",
-    "cairo": "2:40 م",
-    "dateLabel": "الجمعة 4 ديسمبر",
-    "day": "2026-12-04",
-    "home": "نيوم",
-    "away": "الخلود",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png",
-    "status": "FINISHED",
-    "matchday": 14,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     3
-    ]
-   },
-   {
     "id": 102573424,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-05T12:15:00Z",
     "cairo": "2:15 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "السبت 5 ديسمبر",
     "day": "2026-12-05",
     "home": "الفيحاء",
     "away": "الفتح",
@@ -822,7 +730,7 @@
   ]
  },
  "KSC": {
-  "ts": 1796591454.9806876,
+  "ts": 1796595058.274619,
   "rows": []
  },
  "MAR": {
