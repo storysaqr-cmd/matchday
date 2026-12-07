@@ -734,7 +734,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796610054.7346814,
+  "ts": 1796613656.6344128,
   "rows": [
    {
     "id": 102631306,
@@ -850,7 +850,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796610054.7346814,
+  "ts": 1796613656.6344128,
   "rows": [
    {
     "id": 102553683,
@@ -1084,7 +1084,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796610054.7346814,
+  "ts": 1796613656.6344128,
   "rows": [
    {
     "id": 102558963,
@@ -1108,11 +1108,34 @@
      3,
      0
     ]
+   },
+   {
+    "id": 102558964,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-05T16:45:00Z",
+    "cairo": "6:45 م",
+    "dateLabel": "السبت 5 ديسمبر",
+    "day": "2026-12-05",
+    "home": "ASO Chlef",
+    "away": "Olympique Akbou",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
+    "status": "FINISHED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    }
   ]
  },
  "QAT": {
-  "ts": 1796610054.7346814,
+  "ts": 1796613656.6344128,
   "rows": [
    {
     "id": 102629916,
