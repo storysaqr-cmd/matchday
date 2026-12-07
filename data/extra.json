@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796644872.7662137,
+  "ts": 1796648453.778895,
   "rows": [
    {
     "id": 102561160,
@@ -199,7 +199,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796644872.7662137,
+  "ts": 1796648453.778895,
   "rows": [
    {
     "id": 102624765,
@@ -242,6 +242,139 @@
      1,
      3
     ]
+   },
+   {
+    "id": 102624763,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-18T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "الجمعة 18 ديسمبر",
+    "day": "2026-12-18",
+    "home": "الترجي التونسي",
+    "away": "Atlético Petróleos",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/nqry6h1642709543.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624762,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "السبت 19 ديسمبر",
+    "day": "2026-12-19",
+    "home": "نهضة بركان",
+    "away": "سيمبا",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/52p6sd1790008641.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624764,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 19 ديسمبر",
+    "day": "2026-12-19",
+    "home": "النادي الأفريقي",
+    "away": "مولودية الجزائر",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624766,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 19 ديسمبر",
+    "day": "2026-12-19",
+    "home": "الزمالك",
+    "away": "يانج أفريكانز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624767,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "السبت 19 ديسمبر",
+    "day": "2026-12-19",
+    "home": "المغرب الفاسي",
+    "away": "حوروية",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624768,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-20T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "الأحد 20 ديسمبر",
+    "day": "2026-12-20",
+    "home": "كولومب سبورتيف",
+    "away": "أورلاندو بيراتس",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102624769,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-20T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "الأحد 20 ديسمبر",
+    "day": "2026-12-20",
+    "home": "Wiliete",
+    "away": "نواذيبو",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/k7jzxf1653070332.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
    },
    {
     "id": 102624756,
@@ -361,7 +494,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796644872.7662137,
+  "ts": 1796648453.778895,
   "rows": [
    {
     "id": 102635596,
