@@ -195,7 +195,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796656252.9985454,
+  "ts": 1796659858.039959,
   "rows": []
  },
  "CAFCL": {
@@ -656,11 +656,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796656252.9985454,
+  "ts": 1796659858.039959,
   "rows": []
  },
  "KSA": {
-  "ts": 1796656252.9985454,
+  "ts": 1796659858.039959,
   "rows": [
    {
     "id": 102573432,
@@ -680,6 +680,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573389,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-07T13:40:00Z",
+    "cairo": "3:40 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-07",
+    "home": "Abha",
+    "away": "الخلود",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "id": 102573427,
@@ -836,7 +859,7 @@
   ]
  },
  "KSC": {
-  "ts": 1796656252.9985454,
+  "ts": 1796659858.039959,
   "rows": []
  },
  "MAR": {
