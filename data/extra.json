@@ -603,7 +603,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796765457.09445,
+  "ts": 1796769088.267785,
   "rows": [
    {
     "id": 102631306,
@@ -612,7 +612,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
     "utc": "2026-12-09T20:00:00Z",
     "cairo": "10:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-09",
     "home": "نهضة بركان",
     "away": "الجيش الملكي",
@@ -623,80 +623,11 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102631305,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-06T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "FUS Rabat",
-    "away": "IR Tanger",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
-    "status": "FINISHED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 102631303,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-06T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "RCA Zemamra",
-    "away": "Wydad Casablanca",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
-    "status": "FINISHED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 102631304,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-06T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "Moghreb Tétouan",
-    "away": "Union Touarga Sport",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
-    "status": "FINISHED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
    }
   ]
  },
  "TUN": {
-  "ts": 1796765457.09445,
+  "ts": 1796769088.267785,
   "rows": [
    {
     "id": 102553683,
@@ -705,7 +636,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2026-12-09T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-09",
     "home": "الترجي التونسي",
     "away": "Hammam-Sousse",
@@ -718,36 +649,13 @@
     "text": ""
    },
    {
-    "id": 102553698,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-06T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "Olympique Béja",
-    "away": "ES Métlaoui",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
-    "status": "FINISHED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     1
-    ]
-   },
-   {
     "id": 102553686,
     "comp": "TUN",
     "compAr": "الدوري التونسي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2026-12-09T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-09",
     "home": "Étoile du Sahel",
     "away": "النادي الأفريقي",
@@ -766,7 +674,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2026-12-10T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الخميس 10 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-10",
     "home": "AS Marsa",
     "away": "الصفاقسي",
@@ -777,52 +685,6 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102553692,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-06T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "US Ben Guerdane",
-    "away": "CA Bizertin",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vrk6l01589898068.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
-    "status": "FINISHED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 102553696,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-06T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "US Monastir",
-    "away": "AS Marsa",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
-    "status": "FINISHED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     2
-    ]
    },
    {
     "id": 102553693,
@@ -884,35 +746,11 @@
   ]
  },
  "ALG": {
-  "ts": 1796765457.09445,
-  "rows": [
-   {
-    "id": 102558963,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-06T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الأحد 6 ديسمبر",
-    "day": "2026-12-06",
-    "home": "شبيبة القبائل",
-    "away": "ES Ben Aknoun",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png",
-    "status": "FINISHED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     3,
-     0
-    ]
-   }
-  ]
+  "ts": 1796769088.267785,
+  "rows": []
  },
  "QAT": {
-  "ts": 1796765457.09445,
+  "ts": 1796769088.267785,
   "rows": []
  }
 }
