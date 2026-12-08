@@ -1,20 +1,20 @@
 {
  "EGY": {
-  "ts": 1796738494.837413,
+  "ts": 1796742067.4822958,
   "rows": [
    {
-    "id": 102561160,
+    "id": 102561162,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-08T15:00:00Z",
-    "cairo": "5:00 م",
+    "utc": "2026-12-08T18:00:00Z",
+    "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-08",
-    "home": "طلائع الجيش",
-    "away": "وادي دجلة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+    "home": "الاتحاد السكندري",
+    "away": "إنبي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
@@ -41,18 +41,18 @@
     "text": ""
    },
    {
-    "id": 102561162,
+    "id": 102561160,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-08T18:00:00Z",
-    "cairo": "8:00 م",
+    "utc": "2026-12-08T15:00:00Z",
+    "cairo": "5:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-08",
-    "home": "الاتحاد السكندري",
-    "away": "إنبي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+    "home": "طلائع الجيش",
+    "away": "وادي دجلة",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
@@ -199,7 +199,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796738494.837413,
+  "ts": 1796742067.4822958,
   "rows": [
    {
     "id": 102624765,
@@ -425,7 +425,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796738494.837413,
+  "ts": 1796742067.4822958,
   "rows": [
    {
     "id": 102635596,
