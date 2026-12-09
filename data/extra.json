@@ -603,7 +603,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796787051.9498572,
+  "ts": 1796790651.3268876,
   "rows": [
    {
     "id": 102631306,
@@ -627,7 +627,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796787051.9498572,
+  "ts": 1796790651.3268876,
   "rows": [
    {
     "id": 102553683,
@@ -746,11 +746,31 @@
   ]
  },
  "ALG": {
-  "ts": 1796787051.9498572,
-  "rows": []
+  "ts": 1796790651.3268876,
+  "rows": [
+   {
+    "id": 102558968,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-15T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "الثلاثاء 15 ديسمبر",
+    "day": "2026-12-15",
+    "home": "اتحاد الجزائر",
+    "away": "ASO Chlef",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
+    "status": "SCHEDULED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   }
+  ]
  },
  "QAT": {
-  "ts": 1796787051.9498572,
+  "ts": 1796790651.3268876,
   "rows": []
  }
 }
