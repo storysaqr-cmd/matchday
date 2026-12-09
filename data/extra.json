@@ -1,7 +1,26 @@
 {
  "EGY": {
-  "ts": 1796796063.3250098,
+  "ts": 1796799652.9561772,
   "rows": [
+   {
+    "id": 102561165,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-09T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-09",
+    "home": "الزمالك",
+    "away": "المصري",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+    "status": "SCHEDULED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
    {
     "id": 102561163,
     "comp": "EGY",
@@ -93,25 +112,6 @@
      2,
      2
     ]
-   },
-   {
-    "id": 102561165,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-09T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-09",
-    "home": "الزمالك",
-    "away": "المصري",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
    },
    {
     "id": 102561166,
@@ -215,7 +215,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796796063.3250098,
+  "ts": 1796799652.9561772,
   "rows": [
    {
     "id": 102624765,
@@ -372,7 +372,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796796063.3250098,
+  "ts": 1796799652.9561772,
   "rows": [
    {
     "id": 102635596,
