@@ -603,7 +603,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796812261.7991636,
+  "ts": 1796815861.2906268,
   "rows": [
    {
     "id": 102631306,
@@ -627,7 +627,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796812261.7991636,
+  "ts": 1796815861.2906268,
   "rows": [
    {
     "id": 102553683,
@@ -746,23 +746,23 @@
   ]
  },
  "ALG": {
-  "ts": 1796812261.7991636,
+  "ts": 1796815861.2906268,
   "rows": [
    {
-    "id": 102558968,
+    "id": 102558912,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-15T19:00:00Z",
+    "utc": "2026-12-10T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "الثلاثاء 15 ديسمبر",
-    "day": "2026-12-15",
-    "home": "اتحاد الجزائر",
-    "away": "ASO Chlef",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
+    "dateLabel": "بكرة",
+    "day": "2026-12-10",
+    "home": "مولودية الجزائر",
+    "away": "ES Sétif",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
     "status": "SCHEDULED",
-    "matchday": 13,
+    "matchday": 6,
     "basic": true,
     "pre": {},
     "text": ""
@@ -770,7 +770,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796812261.7991636,
+  "ts": 1796815861.2906268,
   "rows": []
  }
 }
