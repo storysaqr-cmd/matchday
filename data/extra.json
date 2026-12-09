@@ -1,20 +1,20 @@
 {
  "EGY": {
-  "ts": 1796781656.1177347,
+  "ts": 1796785255.4337115,
   "rows": [
    {
-    "id": 102561164,
+    "id": 102561165,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-09T15:00:00Z",
-    "cairo": "5:00 م",
+    "utc": "2026-12-09T18:00:00Z",
+    "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-09",
-    "home": "بتروجت",
-    "away": "بيراميدز",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+    "home": "الزمالك",
+    "away": "المصري",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
@@ -114,25 +114,6 @@
     ]
    },
    {
-    "id": 102561165,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-09T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-09",
-    "home": "الزمالك",
-    "away": "المصري",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
     "id": 102561166,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
@@ -145,6 +126,25 @@
     "away": "القناة",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+    "status": "SCHEDULED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102561164,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-10T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-10",
+    "home": "بتروجت",
+    "away": "بيراميدز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
@@ -215,7 +215,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796781656.1177347,
+  "ts": 1796785255.4337115,
   "rows": [
    {
     "id": 102624765,
@@ -372,7 +372,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796781656.1177347,
+  "ts": 1796785255.4337115,
   "rows": [
    {
     "id": 102635596,
