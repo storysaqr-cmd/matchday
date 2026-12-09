@@ -603,7 +603,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796819440.516025,
+  "ts": 1796823085.0876055,
   "rows": [
    {
     "id": 102631306,
@@ -627,46 +627,8 @@
   ]
  },
  "TUN": {
-  "ts": 1796819440.516025,
+  "ts": 1796823085.0876055,
   "rows": [
-   {
-    "id": 102553683,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-09T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-09",
-    "home": "الترجي التونسي",
-    "away": "Hammam-Sousse",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wf634m1785432763.png",
-    "status": "SCHEDULED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553686,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-09T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-09",
-    "home": "Étoile du Sahel",
-    "away": "النادي الأفريقي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zyy5p81753933927.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-    "status": "SCHEDULED",
-    "matchday": 9,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102553688,
     "comp": "TUN",
@@ -685,68 +647,11 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102553693,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-12T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "السبت 12 ديسمبر",
-    "day": "2026-12-12",
-    "home": "النادي الأفريقي",
-    "away": "JS El Omrane",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0sgi751753933510.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553691,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-13T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الأحد 13 ديسمبر",
-    "day": "2026-12-13",
-    "home": "الصفاقسي",
-    "away": "CS Hammam-Lif",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553695,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-13T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الأحد 13 ديسمبر",
-    "day": "2026-12-13",
-    "home": "Stade Tunisien",
-    "away": "الترجي التونسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ig19641753933662.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
    }
   ]
  },
  "ALG": {
-  "ts": 1796819440.516025,
+  "ts": 1796823085.0876055,
   "rows": [
    {
     "id": 102558912,
@@ -770,7 +675,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796819440.516025,
+  "ts": 1796823085.0876055,
   "rows": []
  }
 }
