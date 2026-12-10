@@ -806,7 +806,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796934650.3648782,
+  "ts": 1796938253.6053414,
   "rows": [
    {
     "id": 102631307,
@@ -986,7 +986,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796934650.3648782,
+  "ts": 1796938253.6053414,
   "rows": [
    {
     "id": 102553693,
@@ -1117,7 +1117,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796934650.3648782,
+  "ts": 1796938253.6053414,
   "rows": [
    {
     "id": 102558937,
@@ -1137,11 +1137,34 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558912,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-10T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "مولودية الجزائر",
+    "away": "ES Sétif",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
+    "status": "FINISHED",
+    "matchday": 6,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    }
   ]
  },
  "QAT": {
-  "ts": 1796934650.3648782,
+  "ts": 1796938253.6053414,
   "rows": []
  }
 }
