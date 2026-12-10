@@ -181,7 +181,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796919049.5332522,
+  "ts": 1796922651.7118542,
   "rows": []
  },
  "CAFCL": {
@@ -366,11 +366,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796919049.5332522,
+  "ts": 1796922651.7118542,
   "rows": []
  },
  "KSA": {
-  "ts": 1796919049.5332522,
+  "ts": 1796922651.7118542,
   "rows": [
    {
     "id": 102573435,
@@ -390,6 +390,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573427,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-10T14:45:00Z",
+    "cairo": "4:45 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "Al-Faisaly",
+    "away": "الخليج",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
+    "status": "FINISHED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     3,
+     1
+    ]
    },
    {
     "id": 102573432,
@@ -531,7 +554,7 @@
   ]
  },
  "KSC": {
-  "ts": 1796919049.5332522,
+  "ts": 1796922651.7118542,
   "rows": []
  },
  "MAR": {
