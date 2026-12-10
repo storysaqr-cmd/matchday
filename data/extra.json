@@ -573,7 +573,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1796913053.3583212,
+  "ts": 1796916422.409386,
   "rows": [
    {
     "id": 102631307,
@@ -753,7 +753,7 @@
   ]
  },
  "TUN": {
-  "ts": 1796913053.3583212,
+  "ts": 1796916422.409386,
   "rows": [
    {
     "id": 102553693,
@@ -773,6 +773,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102553688,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-10T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "AS Marsa",
+    "away": "الصفاقسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+    "status": "FINISHED",
+    "matchday": 9,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    },
    {
     "id": 102553691,
@@ -861,7 +884,7 @@
   ]
  },
  "ALG": {
-  "ts": 1796913053.3583212,
+  "ts": 1796916422.409386,
   "rows": [
    {
     "id": 102558912,
@@ -885,7 +908,7 @@
   ]
  },
  "QAT": {
-  "ts": 1796913053.3583212,
+  "ts": 1796916422.409386,
   "rows": []
  }
 }
