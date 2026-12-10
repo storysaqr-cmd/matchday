@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1796932251.2525632,
+  "ts": 1796935852.0349877,
   "rows": [
    {
     "id": 102561170,
@@ -20,6 +20,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102561169,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-10T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "أبو قير للأسمدة",
+    "away": "سموحة",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102561171,
@@ -375,6 +398,29 @@
      0,
      2
     ]
+   },
+   {
+    "id": 102561168,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-10T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "غزل المحلة",
+    "away": "الأهلي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+    "status": "FINISHED",
+    "matchday": 10,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     2
+    ]
    }
   ]
  },
@@ -383,7 +429,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1796932251.2525632,
+  "ts": 1796935852.0349877,
   "rows": [
    {
     "id": 102624765,
@@ -540,7 +586,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1796932251.2525632,
+  "ts": 1796935852.0349877,
   "rows": [
    {
     "id": 102635596,
