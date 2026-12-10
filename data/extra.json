@@ -219,7 +219,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796911856.5604596,
+  "ts": 1796915455.0234177,
   "rows": []
  },
  "CAFCL": {
@@ -404,31 +404,12 @@
   ]
  },
  "AFCON": {
-  "ts": 1796911856.5604596,
+  "ts": 1796915455.0234177,
   "rows": []
  },
  "KSA": {
-  "ts": 1796911856.5604596,
+  "ts": 1796915455.0234177,
   "rows": [
-   {
-    "id": 102573427,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-10T14:45:00Z",
-    "cairo": "4:45 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-10",
-    "home": "Al-Faisaly",
-    "away": "الخليج",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
-    "status": "SCHEDULED",
-    "matchday": 15,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102573435,
     "comp": "KSA",
@@ -447,6 +428,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573432,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-10T12:30:00Z",
+    "cairo": "2:30 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-10",
+    "home": "Abha",
+    "away": "الرياض",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i4o0zy1755193321.png",
+    "status": "FINISHED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "id": 102573428,
@@ -565,7 +569,7 @@
   ]
  },
  "KSC": {
-  "ts": 1796911856.5604596,
+  "ts": 1796915455.0234177,
   "rows": []
  },
  "MAR": {
