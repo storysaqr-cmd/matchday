@@ -333,7 +333,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797004861.3535883,
+  "ts": 1797008458.13523,
   "rows": []
  },
  "CAFCL": {
@@ -518,11 +518,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797004861.3535883,
+  "ts": 1797008458.13523,
   "rows": []
  },
  "KSA": {
-  "ts": 1797004861.3535883,
+  "ts": 1797008458.13523,
   "rows": [
    {
     "id": 102573430,
@@ -542,6 +542,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573433,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-11T14:50:00Z",
+    "cairo": "4:50 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-11",
+    "home": "الخلود",
+    "away": "الهلال",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png",
+    "status": "FINISHED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     2
+    ]
    },
    {
     "id": 102573427,
@@ -695,7 +718,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797004861.3535883,
+  "ts": 1797008458.13523,
   "rows": []
  },
  "MAR": {
