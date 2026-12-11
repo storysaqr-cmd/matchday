@@ -703,50 +703,8 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797010287.2104185,
+  "ts": 1797013885.18702,
   "rows": [
-   {
-    "id": 102631307,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-11T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-11",
-    "home": "Kawkab Marrakech",
-    "away": "Moghreb Tétouan",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102631306,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-09T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "الأربعاء 9 ديسمبر",
-    "day": "2026-12-09",
-    "home": "نهضة بركان",
-    "away": "الجيش الملكي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
-    "status": "FINISHED",
-    "matchday": 2,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
-   },
    {
     "id": 102631308,
     "comp": "MAR",
@@ -883,7 +841,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797010287.2104185,
+  "ts": 1797013885.18702,
   "rows": [
    {
     "id": 102553693,
@@ -1014,7 +972,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797010287.2104185,
+  "ts": 1797013885.18702,
   "rows": [
    {
     "id": 102558973,
@@ -1114,7 +1072,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797010287.2104185,
+  "ts": 1797013885.18702,
   "rows": []
  }
 }
