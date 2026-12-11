@@ -333,7 +333,7 @@
   ]
  },
  "EGC": {
-  "ts": 1796994182.5805547,
+  "ts": 1796997716.616023,
   "rows": []
  },
  "CAFCL": {
@@ -518,11 +518,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1796994182.5805547,
+  "ts": 1796997716.616023,
   "rows": []
  },
  "KSA": {
-  "ts": 1796994182.5805547,
+  "ts": 1796997716.616023,
   "rows": [
    {
     "id": 102573433,
@@ -542,6 +542,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102573428,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-11T11:40:00Z",
+    "cairo": "1:40 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-11",
+    "home": "القادسية",
+    "away": "الفتح",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ok63wb1719134839.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a5cjf41662659789.png",
+    "status": "FINISHED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     1
+    ]
    },
    {
     "id": 102573427,
@@ -691,7 +714,7 @@
   ]
  },
  "KSC": {
-  "ts": 1796994182.5805547,
+  "ts": 1796997716.616023,
   "rows": []
  },
  "MAR": {
