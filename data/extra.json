@@ -726,27 +726,8 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797017301.141954,
+  "ts": 1797021062.1593041,
   "rows": [
-   {
-    "id": 102631308,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-11T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-11",
-    "home": "Widad Temara",
-    "away": "FUS Rabat",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-    "status": "SCHEDULED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102631309,
     "comp": "MAR",
@@ -864,7 +845,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797017301.141954,
+  "ts": 1797021062.1593041,
   "rows": [
    {
     "id": 102553693,
@@ -995,7 +976,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797017301.141954,
+  "ts": 1797021062.1593041,
   "rows": [
    {
     "id": 102558973,
@@ -1118,7 +1099,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797017301.141954,
+  "ts": 1797021062.1593041,
   "rows": []
  }
 }
