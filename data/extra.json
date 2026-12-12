@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797108058.6380925,
+  "ts": 1797111656.2683227,
   "rows": [
    {
     "id": 102561170,
@@ -291,7 +291,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797108058.6380925,
+  "ts": 1797111656.2683227,
   "rows": [
    {
     "id": 102624765,
@@ -448,7 +448,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797108058.6380925,
+  "ts": 1797111656.2683227,
   "rows": [
    {
     "id": 102625001,
@@ -468,6 +468,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102635596,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-12T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-12",
+    "home": "شباب بلوزداد",
+    "away": "ريد أروز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+    "status": "FINISHED",
+    "matchday": 2,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     4,
+     0
+    ]
    },
    {
     "id": 102624998,
