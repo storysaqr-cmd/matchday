@@ -665,49 +665,26 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797089468.5572226,
+  "ts": 1797093039.3911273,
   "rows": [
    {
-    "id": 102631309,
+    "id": 102631310,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-12T16:00:00Z",
-    "cairo": "6:00 م",
+    "utc": "2026-12-12T18:00:00Z",
+    "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-12",
-    "home": "Amal Tiznit",
-    "away": "RCA Zemamra",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+    "home": "Difaâ Hassani El Jadidi",
+    "away": "Hassania Agadir",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102631308,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-11T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-11",
-    "home": "Widad Temara",
-    "away": "FUS Rabat",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-    "status": "FINISHED",
-    "matchday": 10,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     3,
-     3
-    ]
    },
    {
     "id": 102631307,
@@ -733,23 +710,27 @@
     ]
    },
    {
-    "id": 102631310,
+    "id": 102631308,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-12T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-12",
-    "home": "Difaâ Hassani El Jadidi",
-    "away": "Hassania Agadir",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-    "status": "SCHEDULED",
+    "utc": "2026-12-11T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-11",
+    "home": "Widad Temara",
+    "away": "FUS Rabat",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+    "status": "FINISHED",
     "matchday": 10,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     3,
+     3
+    ]
    },
    {
     "id": 102631311,
@@ -830,7 +811,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797089468.5572226,
+  "ts": 1797093039.3911273,
   "rows": [
    {
     "id": 102553691,
@@ -896,7 +877,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797089468.5572226,
+  "ts": 1797093039.3911273,
   "rows": [
    {
     "id": 102558973,
@@ -1019,7 +1000,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797089468.5572226,
+  "ts": 1797093039.3911273,
   "rows": []
  }
 }
