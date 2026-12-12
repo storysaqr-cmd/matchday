@@ -287,7 +287,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797084130.5744023,
+  "ts": 1797087666.6794896,
   "rows": []
  },
  "CAFCL": {
@@ -472,25 +472,25 @@
   ]
  },
  "AFCON": {
-  "ts": 1797084130.5744023,
+  "ts": 1797087666.6794896,
   "rows": []
  },
  "KSA": {
-  "ts": 1797084130.5744023,
+  "ts": 1797087666.6794896,
   "rows": [
    {
-    "id": 102573429,
+    "id": 102573431,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-12T14:25:00Z",
-    "cairo": "4:25 م",
+    "utc": "2026-12-12T17:30:00Z",
+    "cairo": "7:30 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-12",
-    "home": "الاتفاق",
-    "away": "الحزم",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/m272h51694761970.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3uy27p1635871755.png",
+    "home": "النصر",
+    "away": "الشباب",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/zbums21755192520.png",
     "status": "SCHEDULED",
     "matchday": 15,
     "basic": true,
@@ -636,28 +636,32 @@
     ]
    },
    {
-    "id": 102573431,
+    "id": 102573434,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-12T17:30:00Z",
-    "cairo": "7:30 م",
+    "utc": "2026-12-12T12:40:00Z",
+    "cairo": "2:40 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-12",
-    "home": "النصر",
-    "away": "الشباب",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/zbums21755192520.png",
-    "status": "SCHEDULED",
+    "home": "نيوم",
+    "away": "التعاون",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png",
+    "status": "FINISHED",
     "matchday": 15,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    }
   ]
  },
  "KSC": {
-  "ts": 1797084130.5744023,
+  "ts": 1797087666.6794896,
   "rows": []
  },
  "MAR": {
