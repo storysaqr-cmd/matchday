@@ -996,21 +996,21 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797103862.7270021,
+  "ts": 1797107458.0599368,
   "rows": [
    {
-    "id": 102631311,
+    "id": 102631312,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-12T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-12",
-    "home": "CODM de Meknès",
-    "away": "الرجاء",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+    "utc": "2026-12-13T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-13",
+    "home": "IR Tanger",
+    "away": "نهضة بركان",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
     "status": "SCHEDULED",
     "matchday": 10,
     "basic": true,
@@ -1087,23 +1087,27 @@
     ]
    },
    {
-    "id": 102631312,
+    "id": 102631310,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-13T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-13",
-    "home": "IR Tanger",
-    "away": "نهضة بركان",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-    "status": "SCHEDULED",
+    "utc": "2026-12-12T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-12",
+    "home": "Difaâ Hassani El Jadidi",
+    "away": "Hassania Agadir",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+    "status": "FINISHED",
     "matchday": 10,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     2,
+     0
+    ]
    },
    {
     "id": 102631313,
@@ -1146,7 +1150,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797103862.7270021,
+  "ts": 1797107458.0599368,
   "rows": [
    {
     "id": 102553691,
@@ -1212,7 +1216,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797103862.7270021,
+  "ts": 1797107458.0599368,
   "rows": [
    {
     "id": 102558973,
@@ -1335,7 +1339,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797103862.7270021,
+  "ts": 1797107458.0599368,
   "rows": []
  }
 }
