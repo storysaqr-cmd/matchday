@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797198051.5530524,
+  "ts": 1797201651.9664772,
   "rows": [
    {
     "id": 102561170,
@@ -9,7 +9,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-14",
     "home": "سموحة",
     "away": "الزمالك",
@@ -28,7 +28,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-14",
     "home": "بيراميدز",
     "away": "البنك الأهلي",
@@ -47,7 +47,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-14",
     "home": "زد",
     "away": "بتروجت",
@@ -66,7 +66,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-14",
     "home": "الأهلي",
     "away": "بترول أسيوط",
@@ -85,7 +85,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "الثلاثاء 15 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-15",
     "home": "الجونة",
     "away": "أبو قير للأسمدة",
@@ -104,7 +104,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "الثلاثاء 15 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-15",
     "home": "وادي دجلة",
     "away": "سيراميكا كليوباترا",
@@ -123,7 +123,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "الثلاثاء 15 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-15",
     "home": "القناة",
     "away": "الاتحاد السكندري",
@@ -199,7 +199,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797198051.5530524,
+  "ts": 1797201651.9664772,
   "rows": [
    {
     "id": 102624765,
@@ -356,7 +356,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797198051.5530524,
+  "ts": 1797201651.9664772,
   "rows": [
    {
     "id": 102625001,
@@ -384,7 +384,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
     "utc": "2026-12-12T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "السبت 12 ديسمبر",
     "day": "2026-12-12",
     "home": "شباب بلوزداد",
     "away": "ريد أروز",
