@@ -789,7 +789,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797255053.608249,
+  "ts": 1797258651.3035944,
   "rows": [
    {
     "id": 102631314,
@@ -932,7 +932,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797255053.608249,
+  "ts": 1797258651.3035944,
   "rows": [
    {
     "id": 102553700,
@@ -1158,27 +1158,8 @@
   ]
  },
  "ALG": {
-  "ts": 1797255053.608249,
+  "ts": 1797258651.3035944,
   "rows": [
-   {
-    "id": 102558973,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-14T14:00:00Z",
-    "cairo": "4:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-14",
-    "home": "ES Ben Aknoun",
-    "away": "مولودية الجزائر",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102558968,
     "comp": "ALG",
@@ -1258,7 +1239,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797255053.608249,
+  "ts": 1797258651.3035944,
   "rows": []
  }
 }
