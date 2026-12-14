@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797284488.6694903,
+  "ts": 1797288049.5870197,
   "rows": [
    {
     "id": 102561173,
@@ -9,7 +9,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-15",
     "home": "الجونة",
     "away": "أبو قير للأسمدة",
@@ -28,7 +28,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-14",
     "home": "الأهلي",
     "away": "بترول أسيوط",
@@ -51,7 +51,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-14",
     "home": "سموحة",
     "away": "الزمالك",
@@ -74,7 +74,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-14",
     "home": "بيراميدز",
     "away": "البنك الأهلي",
@@ -97,7 +97,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-14T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-14",
     "home": "زد",
     "away": "بتروجت",
@@ -120,7 +120,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-15",
     "home": "وادي دجلة",
     "away": "سيراميكا كليوباترا",
@@ -139,7 +139,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-15",
     "home": "القناة",
     "away": "الاتحاد السكندري",
@@ -158,7 +158,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "الأربعاء 16 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-16",
     "home": "المقاولون العرب",
     "away": "مودرن سبورت",
@@ -177,7 +177,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "الأربعاء 16 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-16",
     "home": "المصري",
     "away": "غزل المحلة",
@@ -196,7 +196,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "الأربعاء 16 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-16",
     "home": "إنبي",
     "away": "طلائع الجيش",
@@ -215,7 +215,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797284488.6694903,
+  "ts": 1797288049.5870197,
   "rows": [
    {
     "id": 102624765,
@@ -372,7 +372,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797284488.6694903,
+  "ts": 1797288049.5870197,
   "rows": [
    {
     "id": 102625001,
@@ -392,29 +392,6 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102635596,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-12T19:00:00Z",
-    "cairo": "9:00 م",
-    "dateLabel": "السبت 12 ديسمبر",
-    "day": "2026-12-12",
-    "home": "شباب بلوزداد",
-    "away": "ريد أروز",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
-    "status": "FINISHED",
-    "matchday": 2,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     4,
-     0
-    ]
    },
    {
     "id": 102624998,
