@@ -1,48 +1,25 @@
 {
  "EGY": {
-  "ts": 1797357053.298726,
+  "ts": 1797360651.0319622,
   "rows": [
    {
-    "id": 102561175,
+    "id": 102561177,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-15T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-15",
-    "home": "وادي دجلة",
-    "away": "سيراميكا كليوباترا",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
+    "utc": "2026-12-16T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-16",
+    "home": "المقاولون العرب",
+    "away": "مودرن سبورت",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
     "status": "SCHEDULED",
     "matchday": 11,
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102561173,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-15T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-15",
-    "home": "الجونة",
-    "away": "أبو قير للأسمدة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     1
-    ]
    },
    {
     "id": 102561170,
@@ -137,42 +114,27 @@
     ]
    },
    {
-    "id": 102561176,
+    "id": 102561173,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-15T18:00:00Z",
-    "cairo": "8:00 م",
+    "utc": "2026-12-15T15:00:00Z",
+    "cairo": "5:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-15",
-    "home": "القناة",
-    "away": "الاتحاد السكندري",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "status": "SCHEDULED",
+    "home": "الجونة",
+    "away": "أبو قير للأسمدة",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+    "status": "FINISHED",
     "matchday": 11,
     "basic": true,
     "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102561177,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-16T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-16",
-    "home": "المقاولون العرب",
-    "away": "مودرن سبورت",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "id": 102561178,
@@ -219,7 +181,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797357053.298726,
+  "ts": 1797360651.0319622,
   "rows": [
    {
     "id": 102624765,
@@ -376,7 +338,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797357053.298726,
+  "ts": 1797360651.0319622,
   "rows": [
    {
     "id": 102635597,
