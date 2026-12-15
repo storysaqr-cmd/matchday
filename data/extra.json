@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797342649.8508413,
+  "ts": 1797346250.5216532,
   "rows": [
    {
     "id": 102561173,
@@ -215,7 +215,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797342649.8508413,
+  "ts": 1797346250.5216532,
   "rows": [
    {
     "id": 102624765,
@@ -372,21 +372,21 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797342649.8508413,
+  "ts": 1797346250.5216532,
   "rows": [
    {
-    "id": 102625001,
+    "id": 102635597,
     "comp": "CAFCC",
     "compAr": "كأس الكونفدرالية الأفريقية",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-19T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "السبت 19 ديسمبر",
-    "day": "2026-12-19",
-    "home": "ريد أروز",
-    "away": "سينجيدا بلاك ستارز",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png",
+    "utc": "2026-12-18T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "الجمعة 18 ديسمبر",
+    "day": "2026-12-18",
+    "home": "شباب بلوزداد",
+    "away": "مانييما يونيون",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png",
     "status": "SCHEDULED",
     "matchday": 3,
     "basic": true,
@@ -432,6 +432,25 @@
     "text": ""
    },
    {
+    "id": 102625001,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-19T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "السبت 19 ديسمبر",
+    "day": "2026-12-19",
+    "home": "ريد أروز",
+    "away": "سينجيدا بلاك ستارز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
     "id": 102625003,
     "comp": "CAFCC",
     "compAr": "كأس الكونفدرالية الأفريقية",
@@ -444,25 +463,6 @@
     "away": "الأهلي طرابلس",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102635597,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-19T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "السبت 19 ديسمبر",
-    "day": "2026-12-19",
-    "home": "شباب بلوزداد",
-    "away": "مانييما يونيون",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png",
     "status": "SCHEDULED",
     "matchday": 3,
     "basic": true,
