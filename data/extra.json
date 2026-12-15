@@ -223,7 +223,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797368448.5123684,
+  "ts": 1797372075.865444,
   "rows": []
  },
  "CAFCL": {
@@ -541,11 +541,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797368448.5123684,
+  "ts": 1797372075.865444,
   "rows": []
  },
  "KSA": {
-  "ts": 1797368448.5123684,
+  "ts": 1797372075.865444,
   "rows": [
    {
     "id": 102573438,
@@ -554,7 +554,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-16T14:30:00Z",
     "cairo": "4:30 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-16",
     "home": "الفتح",
     "away": "الخلود",
@@ -573,7 +573,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-15T17:00:00Z",
     "cairo": "7:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-15",
     "home": "الأهلي السعودي",
     "away": "الاتفاق",
@@ -596,7 +596,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-15T14:50:00Z",
     "cairo": "4:50 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-15",
     "home": "الحزم",
     "away": "القادسية",
@@ -619,7 +619,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-16T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-16",
     "home": "الشباب",
     "away": "نيوم",
@@ -636,9 +636,9 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-16T17:30:00Z",
-    "cairo": "7:30 م",
-    "dateLabel": "بكرة",
+    "utc": "2026-12-16T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
     "day": "2026-12-16",
     "home": "الفيحاء",
     "away": "النصر",
@@ -655,9 +655,9 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-17T17:30:00Z",
-    "cairo": "7:30 م",
-    "dateLabel": "الخميس 17 ديسمبر",
+    "utc": "2026-12-17T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "بكرة",
     "day": "2026-12-17",
     "home": "الهلال",
     "away": "Abha",
@@ -676,7 +676,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-17T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "الخميس 17 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-17",
     "home": "الرياض",
     "away": "الاتحاد",
@@ -712,8 +712,8 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T17:30:00Z",
-    "cairo": "7:30 م",
+    "utc": "2026-12-18T14:45:00Z",
+    "cairo": "4:45 م",
     "dateLabel": "الجمعة 18 ديسمبر",
     "day": "2026-12-18",
     "home": "التعاون",
@@ -729,7 +729,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797368448.5123684,
+  "ts": 1797372075.865444,
   "rows": []
  },
  "MAR": {
