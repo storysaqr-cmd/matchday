@@ -204,7 +204,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797436874.688885,
+  "ts": 1797440452.3108957,
   "rows": []
  },
  "CAFCL": {
@@ -522,11 +522,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797436874.688885,
+  "ts": 1797440452.3108957,
   "rows": []
  },
  "KSA": {
-  "ts": 1797436874.688885,
+  "ts": 1797440452.3108957,
   "rows": [
    {
     "id": 102573444,
@@ -594,6 +594,52 @@
     ]
    },
    {
+    "id": 102573438,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-16T14:30:00Z",
+    "cairo": "4:30 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-16",
+    "home": "الفتح",
+    "away": "الخلود",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/a5cjf41662659789.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png",
+    "status": "FINISHED",
+    "matchday": 16,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": 102573441,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-16T14:45:00Z",
+    "cairo": "4:45 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-16",
+    "home": "الشباب",
+    "away": "نيوم",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zbums21755192520.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png",
+    "status": "FINISHED",
+    "matchday": 16,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     4,
+     2
+    ]
+   },
+   {
     "id": 102573439,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
@@ -653,7 +699,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797436874.688885,
+  "ts": 1797440452.3108957,
   "rows": []
  },
  "MAR": {
