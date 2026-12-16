@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797457849.0235763,
+  "ts": 1797461454.1851327,
   "rows": [
    {
     "id": 102561180,
@@ -28,7 +28,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-16",
     "home": "إنبي",
     "away": "طلائع الجيش",
@@ -216,105 +216,13 @@
     "text": ""
    },
    {
-    "id": 102561170,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-14T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "الاثنين 14 ديسمبر",
-    "day": "2026-12-14",
-    "home": "سموحة",
-    "away": "الزمالك",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 102561171,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-14T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الاثنين 14 ديسمبر",
-    "day": "2026-12-14",
-    "home": "بيراميدز",
-    "away": "البنك الأهلي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     0
-    ]
-   },
-   {
-    "id": 102561172,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-14T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "الاثنين 14 ديسمبر",
-    "day": "2026-12-14",
-    "home": "زد",
-    "away": "بتروجت",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     5,
-     2
-    ]
-   },
-   {
-    "id": 102561174,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-14T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الاثنين 14 ديسمبر",
-    "day": "2026-12-14",
-    "home": "الأهلي",
-    "away": "بترول أسيوط",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     4,
-     1
-    ]
-   },
-   {
     "id": 102561173,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 15 ديسمبر",
     "day": "2026-12-15",
     "home": "الجونة",
     "away": "أبو قير للأسمدة",
@@ -337,7 +245,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 15 ديسمبر",
     "day": "2026-12-15",
     "home": "وادي دجلة",
     "away": "سيراميكا كليوباترا",
@@ -360,7 +268,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-15T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 15 ديسمبر",
     "day": "2026-12-15",
     "home": "القناة",
     "away": "الاتحاد السكندري",
@@ -383,7 +291,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-16",
     "home": "المقاولون العرب",
     "away": "مودرن سبورت",
@@ -406,7 +314,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-16T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-16",
     "home": "المصري",
     "away": "غزل المحلة",
@@ -429,7 +337,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797457849.0235763,
+  "ts": 1797461454.1851327,
   "rows": [
    {
     "id": 102624765,
@@ -438,7 +346,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
     "utc": "2026-12-18T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "الجمعة 18 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-18",
     "home": "بيراميدز",
     "away": "الهلال السوداني",
@@ -457,7 +365,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
     "utc": "2026-12-18T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "الجمعة 18 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-18",
     "home": "الترجي التونسي",
     "away": "Atlético Petróleos",
@@ -586,7 +494,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797457849.0235763,
+  "ts": 1797461454.1851327,
   "rows": [
    {
     "id": 102635597,
@@ -595,7 +503,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
     "utc": "2026-12-18T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "الجمعة 18 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-18",
     "home": "شباب بلوزداد",
     "away": "مانييما يونيون",
