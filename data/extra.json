@@ -204,7 +204,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797433257.5381713,
+  "ts": 1797436874.688885,
   "rows": []
  },
  "CAFCL": {
@@ -522,25 +522,25 @@
   ]
  },
  "AFCON": {
-  "ts": 1797433257.5381713,
+  "ts": 1797436874.688885,
   "rows": []
  },
  "KSA": {
-  "ts": 1797433257.5381713,
+  "ts": 1797436874.688885,
   "rows": [
    {
-    "id": 102573442,
+    "id": 102573444,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-16T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-16",
-    "home": "الفيحاء",
-    "away": "النصر",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jl3spp1677530565.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
+    "utc": "2026-12-17T14:45:00Z",
+    "cairo": "4:45 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-17",
+    "home": "الرياض",
+    "away": "الاتحاد",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i4o0zy1755193321.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png",
     "status": "SCHEDULED",
     "matchday": 16,
     "basic": true,
@@ -613,25 +613,6 @@
     "text": ""
    },
    {
-    "id": 102573444,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-17T14:45:00Z",
-    "cairo": "4:45 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-17",
-    "home": "الرياض",
-    "away": "الاتحاد",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i4o0zy1755193321.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png",
-    "status": "SCHEDULED",
-    "matchday": 16,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
     "id": 102573436,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
@@ -672,7 +653,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797433257.5381713,
+  "ts": 1797436874.688885,
   "rows": []
  },
  "MAR": {
