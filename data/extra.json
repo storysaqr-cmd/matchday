@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797439851.1575005,
+  "ts": 1797443451.220013,
   "rows": [
    {
     "id": 102561178,
@@ -20,6 +20,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102561177,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-16T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-16",
+    "home": "المقاولون العرب",
+    "away": "مودرن سبورت",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     3
+    ]
    },
    {
     "id": 102561170,
@@ -208,7 +231,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797439851.1575005,
+  "ts": 1797443451.220013,
   "rows": [
    {
     "id": 102624765,
@@ -365,7 +388,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797439851.1575005,
+  "ts": 1797443451.220013,
   "rows": [
    {
     "id": 102635597,
