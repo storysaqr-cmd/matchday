@@ -840,11 +840,11 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797542855.6361892,
+  "ts": 1797546494.0066721,
   "rows": []
  },
  "TUN": {
-  "ts": 1797542855.6361892,
+  "ts": 1797546494.0066721,
   "rows": [
    {
     "id": 102553700,
@@ -853,7 +853,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2026-12-19T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "السبت 19 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-19",
     "home": "ES Métlaoui",
     "away": "CA Bizertin",
@@ -1001,7 +1001,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797542855.6361892,
+  "ts": 1797546494.0066721,
   "rows": [
    {
     "id": 102558972,
@@ -1010,7 +1010,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2026-12-18T14:15:00Z",
     "cairo": "4:15 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-18",
     "home": "Olympique Akbou",
     "away": "ES Sétif",
@@ -1023,36 +1023,13 @@
     "text": ""
    },
    {
-    "id": 102558968,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-15T19:00:00Z",
-    "cairo": "9:00 م",
-    "dateLabel": "الثلاثاء 15 ديسمبر",
-    "day": "2026-12-15",
-    "home": "اتحاد الجزائر",
-    "away": "ASO Chlef",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     2
-    ]
-   },
-   {
     "id": 102558969,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2026-12-18T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-18",
     "home": "CS Constantine",
     "away": "MC Oran",
@@ -1071,7 +1048,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2026-12-18T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-18",
     "home": "JS Saoura",
     "away": "CR Témouchent",
@@ -1086,7 +1063,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797542855.6361892,
+  "ts": 1797546494.0066721,
   "rows": []
  }
 }
