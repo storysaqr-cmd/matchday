@@ -706,11 +706,11 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797600338.871271,
+  "ts": 1797603690.3632102,
   "rows": []
  },
  "TUN": {
-  "ts": 1797600338.871271,
+  "ts": 1797603690.3632102,
   "rows": [
    {
     "id": 102553700,
@@ -867,27 +867,8 @@
   ]
  },
  "ALG": {
-  "ts": 1797600338.871271,
+  "ts": 1797603690.3632102,
   "rows": [
-   {
-    "id": 102558972,
-    "comp": "ALG",
-    "compAr": "الدوري الجزائري",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-18T14:15:00Z",
-    "cairo": "4:15 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-18",
-    "home": "Olympique Akbou",
-    "away": "ES Sétif",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102558969,
     "comp": "ALG",
@@ -967,7 +948,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797600338.871271,
+  "ts": 1797603690.3632102,
   "rows": []
  }
 }
