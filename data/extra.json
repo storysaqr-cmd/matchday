@@ -264,7 +264,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797598889.757619,
+  "ts": 1797602462.5325866,
   "rows": []
  },
  "CAFCL": {
@@ -582,11 +582,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797598889.757619,
+  "ts": 1797602462.5325866,
   "rows": []
  },
  "KSA": {
-  "ts": 1797598889.757619,
+  "ts": 1797602462.5325866,
   "rows": [
    {
     "id": 102573440,
@@ -606,29 +606,6 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102573439,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-17T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-17",
-    "home": "الهلال",
-    "away": "Abha",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
-    "status": "FINISHED",
-    "matchday": 16,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
    },
    {
     "id": 102573438,
@@ -700,28 +677,32 @@
     ]
    },
    {
-    "id": 102573436,
+    "id": 102573439,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-18",
-    "home": "الخليج",
-    "away": "Al-Diriyah",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png",
-    "status": "SCHEDULED",
+    "utc": "2026-12-17T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-17",
+    "home": "الهلال",
+    "away": "Abha",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
+    "status": "FINISHED",
     "matchday": 16,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    }
   ]
  },
  "KSC": {
-  "ts": 1797598889.757619,
+  "ts": 1797602462.5325866,
   "rows": []
  },
  "MAR": {
