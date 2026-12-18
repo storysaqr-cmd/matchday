@@ -752,7 +752,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797614460.002479,
+  "ts": 1797618070.22759,
   "rows": [
    {
     "id": 102653793,
@@ -909,7 +909,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797614460.002479,
+  "ts": 1797618070.22759,
   "rows": [
    {
     "id": 102553700,
@@ -1066,7 +1066,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797614460.002479,
+  "ts": 1797618070.22759,
   "rows": [
    {
     "id": 102558971,
@@ -1086,6 +1086,52 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558970,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-18T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-18",
+    "home": "JS Saoura",
+    "away": "CR Témouchent",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
+    "status": "FINISHED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     4,
+     1
+    ]
+   },
+   {
+    "id": 102558969,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-18T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-18",
+    "home": "CS Constantine",
+    "away": "MC Oran",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/p8j1gx1582571268.png",
+    "status": "FINISHED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102558972,
@@ -1132,7 +1178,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797614460.002479,
+  "ts": 1797618070.22759,
   "rows": []
  }
 }
