@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797609090.633752,
+  "ts": 1797612674.0289173,
   "rows": [
    {
     "id": 102561180,
@@ -268,27 +268,8 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797609090.633752,
+  "ts": 1797612674.0289173,
   "rows": [
-   {
-    "id": 102624765,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-18T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-18",
-    "home": "بيراميدز",
-    "away": "الهلال السوداني",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102624763,
     "comp": "CAFCL",
@@ -425,7 +406,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797609090.633752,
+  "ts": 1797612674.0289173,
   "rows": [
    {
     "id": 102635597,
