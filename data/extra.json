@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797626972.8510973,
+  "ts": 1797630666.6018991,
   "rows": [
    {
     "id": 102561180,
@@ -268,7 +268,7 @@
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797626972.8510973,
+  "ts": 1797630666.6018991,
   "rows": [
    {
     "id": 102624764,
@@ -288,6 +288,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624763,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-18T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-18",
+    "home": "الترجي التونسي",
+    "away": "Atlético Petróleos",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/nqry6h1642709543.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     4,
+     3
+    ]
    },
    {
     "id": 102624765,
@@ -410,7 +433,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797626972.8510973,
+  "ts": 1797630666.6018991,
   "rows": [
    {
     "id": 102625001,
@@ -430,6 +453,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102635597,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-18T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-18",
+    "home": "شباب بلوزداد",
+    "away": "مانييما يونيون",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     0
+    ]
    },
    {
     "id": 102624998,
