@@ -264,7 +264,7 @@
   ]
  },
  "EGC": {
-  "ts": 1797595268.0869117,
+  "ts": 1797598889.757619,
   "rows": []
  },
  "CAFCL": {
@@ -582,25 +582,25 @@
   ]
  },
  "AFCON": {
-  "ts": 1797595268.0869117,
+  "ts": 1797598889.757619,
   "rows": []
  },
  "KSA": {
-  "ts": 1797595268.0869117,
+  "ts": 1797598889.757619,
   "rows": [
    {
-    "id": 102573436,
+    "id": 102573440,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T13:00:00Z",
-    "cairo": "3:00 م",
+    "utc": "2026-12-18T14:45:00Z",
+    "cairo": "4:45 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-18",
-    "home": "الخليج",
-    "away": "Al-Diriyah",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png",
+    "home": "التعاون",
+    "away": "Al-Faisaly",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
     "status": "SCHEDULED",
     "matchday": 16,
     "basic": true,
@@ -700,18 +700,18 @@
     ]
    },
    {
-    "id": 102573440,
+    "id": 102573436,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T14:45:00Z",
-    "cairo": "4:45 م",
+    "utc": "2026-12-18T13:00:00Z",
+    "cairo": "3:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-18",
-    "home": "التعاون",
-    "away": "Al-Faisaly",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
+    "home": "الخليج",
+    "away": "Al-Diriyah",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png",
     "status": "SCHEDULED",
     "matchday": 16,
     "basic": true,
@@ -721,7 +721,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797595268.0869117,
+  "ts": 1797598889.757619,
   "rows": []
  },
  "MAR": {
