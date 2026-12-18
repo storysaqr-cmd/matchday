@@ -737,27 +737,8 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797621682.2894638,
+  "ts": 1797625265.289862,
   "rows": [
-   {
-    "id": 102653793,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-18T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-18",
-    "home": "FUS Rabat",
-    "away": "Difaâ Hassani El Jadidi",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102653794,
     "comp": "MAR",
@@ -894,7 +875,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797621682.2894638,
+  "ts": 1797625265.289862,
   "rows": [
    {
     "id": 102553700,
@@ -1051,7 +1032,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797621682.2894638,
+  "ts": 1797625265.289862,
   "rows": [
    {
     "id": 102558971,
@@ -1163,7 +1144,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797621682.2894638,
+  "ts": 1797625265.289862,
   "rows": []
  }
 }
