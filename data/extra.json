@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797691860.1002944,
+  "ts": 1797695396.8099086,
   "rows": [
    {
     "id": 102561180,
@@ -195,11 +195,11 @@
   ]
  },
  "EGC": {
-  "ts": 1797691860.1002944,
+  "ts": 1797695396.8099086,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797691860.1002944,
+  "ts": 1797695396.8099086,
   "rows": [
    {
     "id": 102624764,
@@ -364,7 +364,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797691860.1002944,
+  "ts": 1797695396.8099086,
   "rows": [
    {
     "id": 102625000,
@@ -384,6 +384,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102625001,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-19T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "ريد أروز",
+    "away": "سينجيدا بلاك ستارز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "id": 102635597,
