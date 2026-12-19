@@ -649,21 +649,21 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797693061.9797437,
+  "ts": 1797696693.0937207,
   "rows": [
    {
-    "id": 102653794,
+    "id": 102653795,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-19T16:00:00Z",
+    "utc": "2026-12-20T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-19",
-    "home": "IR Tanger",
-    "away": "Union Touarga Sport",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+    "dateLabel": "بكرة",
+    "day": "2026-12-20",
+    "home": "Hassania Agadir",
+    "away": "CODM de Meknès",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
     "status": "SCHEDULED",
     "matchday": 11,
     "basic": true,
@@ -692,25 +692,6 @@
      2,
      0
     ]
-   },
-   {
-    "id": 102653795,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-20",
-    "home": "Hassania Agadir",
-    "away": "CODM de Meknès",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
    },
    {
     "id": 102653796,
@@ -810,7 +791,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797693061.9797437,
+  "ts": 1797696693.0937207,
   "rows": [
    {
     "id": 102553701,
@@ -971,7 +952,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797693061.9797437,
+  "ts": 1797696693.0937207,
   "rows": [
    {
     "id": 102558974,
@@ -1091,7 +1072,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797693061.9797437,
+  "ts": 1797696693.0937207,
   "rows": []
  }
 }
