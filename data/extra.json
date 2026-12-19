@@ -592,7 +592,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797700260.3246942,
+  "ts": 1797703802.846713,
   "rows": [
    {
     "id": 102653795,
@@ -612,6 +612,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102653794,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "IR Tanger",
+    "away": "Union Touarga Sport",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102653793,
@@ -734,7 +757,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797700260.3246942,
+  "ts": 1797703802.846713,
   "rows": [
    {
     "id": 102553701,
@@ -895,7 +918,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797700260.3246942,
+  "ts": 1797703802.846713,
   "rows": [
    {
     "id": 102558974,
@@ -1015,7 +1038,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797700260.3246942,
+  "ts": 1797703802.846713,
   "rows": []
  }
 }
