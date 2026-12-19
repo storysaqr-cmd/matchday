@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797702668.3928008,
+  "ts": 1797706263.0304239,
   "rows": [
    {
     "id": 102561180,
@@ -195,11 +195,11 @@
   ]
  },
  "EGC": {
-  "ts": 1797702668.3928008,
+  "ts": 1797706263.0304239,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797702668.3928008,
+  "ts": 1797706263.0304239,
   "rows": [
    {
     "id": 102624762,
@@ -219,6 +219,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102624766,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "الزمالك",
+    "away": "يانج أفريكانز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     3,
+     1
+    ]
    },
    {
     "id": 102624763,
@@ -263,6 +286,29 @@
     "text": "",
     "score": [
      1,
+     1
+    ]
+   },
+   {
+    "id": 102624764,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "النادي الأفريقي",
+    "away": "مولودية الجزائر",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
      1
     ]
    },
@@ -326,7 +372,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797702668.3928008,
+  "ts": 1797706263.0304239,
   "rows": [
    {
     "id": 102624998,
@@ -386,6 +432,29 @@
     "text": "",
     "score": [
      2,
+     0
+    ]
+   },
+   {
+    "id": 102625000,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "بريميرو دي أغوستو",
+    "away": "كارا",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/sg4l811653069283.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
      0
     ]
    },
