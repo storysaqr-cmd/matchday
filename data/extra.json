@@ -626,7 +626,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797689607.234434,
+  "ts": 1797693061.9797437,
   "rows": [
    {
     "id": 102653794,
@@ -787,7 +787,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797689607.234434,
+  "ts": 1797693061.9797437,
   "rows": [
    {
     "id": 102553701,
@@ -807,6 +807,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102553700,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-19T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "ES Métlaoui",
+    "away": "CA Bizertin",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/tpfo8k1753933830.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    },
    {
     "id": 102553702,
@@ -925,8 +948,31 @@
   ]
  },
  "ALG": {
-  "ts": 1797689607.234434,
+  "ts": 1797693061.9797437,
   "rows": [
+   {
+    "id": 102558974,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-19T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "JS El Biar",
+    "away": "US Biskra",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/37vej71785948348.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/de1uaw1729785654.png",
+    "status": "FINISHED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
+   },
    {
     "id": 102558969,
     "comp": "ALG",
@@ -995,11 +1041,34 @@
      2,
      1
     ]
+   },
+   {
+    "id": 102558971,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-19T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-19",
+    "home": "Khenchela",
+    "away": "MB Rouissat",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zcso871695448718.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
+    "status": "FINISHED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    }
   ]
  },
  "QAT": {
-  "ts": 1797689607.234434,
+  "ts": 1797693061.9797437,
   "rows": []
  }
 }
