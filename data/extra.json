@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797684678.7749765,
+  "ts": 1797688272.9703085,
   "rows": [
    {
     "id": 102561180,
@@ -195,11 +195,11 @@
   ]
  },
  "EGC": {
-  "ts": 1797684678.7749765,
+  "ts": 1797688272.9703085,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797684678.7749765,
+  "ts": 1797688272.9703085,
   "rows": [
    {
     "id": 102624764,
@@ -364,21 +364,21 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797684678.7749765,
+  "ts": 1797688272.9703085,
   "rows": [
    {
-    "id": 102625001,
+    "id": 102625000,
     "comp": "CAFCC",
     "compAr": "كأس الكونفدرالية الأفريقية",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-19T13:00:00Z",
-    "cairo": "3:00 م",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-19",
-    "home": "ريد أروز",
-    "away": "سينجيدا بلاك ستارز",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png",
+    "home": "بريميرو دي أغوستو",
+    "away": "كارا",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/sg4l811653069283.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
     "status": "SCHEDULED",
     "matchday": 3,
     "basic": true,
@@ -421,25 +421,6 @@
     "away": "أزام",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102625000,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-19T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-19",
-    "home": "بريميرو دي أغوستو",
-    "away": "كارا",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/sg4l811653069283.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
     "status": "SCHEDULED",
     "matchday": 3,
     "basic": true,
