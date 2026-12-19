@@ -557,11 +557,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797714092.8645163,
+  "ts": 1797717660.0051596,
   "rows": []
  },
  "KSA": {
-  "ts": 1797714092.8645163,
+  "ts": 1797717660.0051596,
   "rows": [
    {
     "id": 102573379,
@@ -570,7 +570,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-21T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "الاثنين 21 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-21",
     "home": "الرياض",
     "away": "الهلال",
@@ -589,7 +589,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-18T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الجمعة 18 ديسمبر",
     "day": "2026-12-18",
     "home": "التعاون",
     "away": "Al-Faisaly",
@@ -610,9 +610,9 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-21T17:30:00Z",
-    "cairo": "7:30 م",
-    "dateLabel": "الاثنين 21 ديسمبر",
+    "utc": "2026-12-21T17:00:00Z",
+    "cairo": "7:00 م",
+    "dateLabel": "بكرة",
     "day": "2026-12-21",
     "home": "الاتحاد",
     "away": "الشباب",
@@ -625,36 +625,13 @@
     "text": ""
    },
    {
-    "id": 102573439,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-17T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "الخميس 17 ديسمبر",
-    "day": "2026-12-17",
-    "home": "الهلال",
-    "away": "Abha",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/w0b80d1661656916.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/e00pwe1677530619.png",
-    "status": "FINISHED",
-    "matchday": 16,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
-   },
-   {
     "id": 102573436,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-18T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الجمعة 18 ديسمبر",
     "day": "2026-12-18",
     "home": "الخليج",
     "away": "Al-Diriyah",
@@ -673,7 +650,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797714092.8645163,
+  "ts": 1797717660.0051596,
   "rows": []
  },
  "MAR": {
