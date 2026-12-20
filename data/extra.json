@@ -654,7 +654,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797739859.060132,
+  "ts": 1797743476.5833502,
   "rows": [
    {
     "id": 102653795,
@@ -819,7 +819,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797739859.060132,
+  "ts": 1797743476.5833502,
   "rows": [
    {
     "id": 102553701,
@@ -980,8 +980,27 @@
   ]
  },
  "ALG": {
-  "ts": 1797739859.060132,
+  "ts": 1797743476.5833502,
   "rows": [
+   {
+    "id": 102558967,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-22T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "الثلاثاء 22 ديسمبر",
+    "day": "2026-12-22",
+    "home": "شباب بلوزداد",
+    "away": "شبيبة القبائل",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png",
+    "status": "SCHEDULED",
+    "matchday": 13,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
    {
     "id": 102558974,
     "comp": "ALG",
@@ -1100,7 +1119,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797739859.060132,
+  "ts": 1797743476.5833502,
   "rows": []
  }
 }
