@@ -654,7 +654,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797768657.4359424,
+  "ts": 1797772258.072247,
   "rows": [
    {
     "id": 102653795,
@@ -819,21 +819,21 @@
   ]
  },
  "TUN": {
-  "ts": 1797768657.4359424,
+  "ts": 1797772258.072247,
   "rows": [
    {
-    "id": 102553701,
+    "id": 102553699,
     "comp": "TUN",
     "compAr": "الدوري التونسي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-20T13:00:00Z",
+    "utc": "2026-12-22T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "Étoile du Sahel",
-    "away": "Stade Tunisien",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zyy5p81753933927.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ig19641753933662.png",
+    "dateLabel": "الثلاثاء 22 ديسمبر",
+    "day": "2026-12-22",
+    "home": "الترجي التونسي",
+    "away": "ES Zarzis",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
     "status": "SCHEDULED",
     "matchday": 11,
     "basic": true,
@@ -862,82 +862,6 @@
      0,
      1
     ]
-   },
-   {
-    "id": 102553702,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-20T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "CS Hammam-Lif",
-    "away": "US Monastir",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gj23q71589898013.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/l0og3b1793659071.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553705,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-20T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "Sakiet Eddaïer",
-    "away": "US Ben Guerdane",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vrk6l01589898068.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553706,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-20T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "JS El Omrane",
-    "away": "Hammam-Sousse",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0sgi751753933510.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wf634m1785432763.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553699,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-22T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الثلاثاء 22 ديسمبر",
-    "day": "2026-12-22",
-    "home": "الترجي التونسي",
-    "away": "ES Zarzis",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
    },
    {
     "id": 102553703,
@@ -980,7 +904,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797768657.4359424,
+  "ts": 1797772258.072247,
   "rows": [
    {
     "id": 102558967,
@@ -1119,7 +1043,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797768657.4359424,
+  "ts": 1797772258.072247,
   "rows": []
  }
 }
