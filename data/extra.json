@@ -654,49 +654,26 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797779475.5388484,
+  "ts": 1797783057.981593,
   "rows": [
    {
-    "id": 102653795,
+    "id": 102653796,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
+    "utc": "2026-12-20T18:00:00Z",
+    "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-20",
-    "home": "Hassania Agadir",
-    "away": "CODM de Meknès",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
+    "home": "RCA Zemamra",
+    "away": "Kawkab Marrakech",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
     "status": "SCHEDULED",
     "matchday": 11,
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102653794,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-19T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-19",
-    "home": "IR Tanger",
-    "away": "Union Touarga Sport",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
    },
    {
     "id": 102653793,
@@ -722,23 +699,27 @@
     ]
    },
    {
-    "id": 102653796,
+    "id": 102653794,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-20T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "RCA Zemamra",
-    "away": "Kawkab Marrakech",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
-    "status": "SCHEDULED",
+    "utc": "2026-12-19T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-19",
+    "home": "IR Tanger",
+    "away": "Union Touarga Sport",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+    "status": "FINISHED",
     "matchday": 11,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102653797,
@@ -819,7 +800,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797779475.5388484,
+  "ts": 1797783057.981593,
   "rows": [
    {
     "id": 102553699,
@@ -839,6 +820,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102553706,
+    "comp": "TUN",
+    "compAr": "الدوري التونسي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+    "utc": "2026-12-20T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-20",
+    "home": "JS El Omrane",
+    "away": "Hammam-Sousse",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0sgi751753933510.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/wf634m1785432763.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     1
+    ]
    },
    {
     "id": 102553700,
@@ -973,7 +977,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797779475.5388484,
+  "ts": 1797783057.981593,
   "rows": [
    {
     "id": 102558967,
@@ -1112,7 +1116,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797779475.5388484,
+  "ts": 1797783057.981593,
   "rows": []
  }
 }
