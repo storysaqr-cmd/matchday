@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797781255.3064454,
+  "ts": 1797784703.5120451,
   "rows": [
    {
     "id": 102561180,
@@ -195,54 +195,12 @@
   ]
  },
  "EGC": {
-  "ts": 1797781255.3064454,
+  "ts": 1797784703.5120451,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797781255.3064454,
+  "ts": 1797784703.5120451,
   "rows": [
-   {
-    "id": 102624768,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "كولومب سبورتيف",
-    "away": "أورلاندو بيراتس",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102624767,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-19T19:00:00Z",
-    "cairo": "9:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-19",
-    "home": "المغرب الفاسي",
-    "away": "حوروية",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
-    "status": "FINISHED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     4,
-     0
-    ]
-   },
    {
     "id": 102624763,
     "comp": "CAFCL",
@@ -359,70 +317,51 @@
     ]
    },
    {
-    "id": 102624769,
+    "id": 102624767,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "Wiliete",
-    "away": "نواذيبو",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/k7jzxf1653070332.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   }
-  ]
- },
- "CAFCC": {
-  "ts": 1797781255.3064454,
-  "rows": [
-   {
-    "id": 102624999,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "الأهلي",
-    "away": "الرجاء",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102625003,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
     "utc": "2026-12-19T19:00:00Z",
     "cairo": "9:00 م",
     "dateLabel": "امبارح",
     "day": "2026-12-19",
-    "home": "دوربان سيتي",
-    "away": "الأهلي طرابلس",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
+    "home": "المغرب الفاسي",
+    "away": "حوروية",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
     "status": "FINISHED",
     "matchday": 3,
     "basic": true,
     "pre": {},
     "text": "",
     "score": [
-     0,
-     5
+     4,
+     0
     ]
+   }
+  ]
+ },
+ "CAFCC": {
+  "ts": 1797784703.5120451,
+  "rows": [
+   {
+    "id": 102624997,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-20T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-20",
+    "home": "اتحاد الجزائر",
+    "away": "الصفاقسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+    "status": "SCHEDULED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": ""
    },
    {
     "id": 102635597,
@@ -517,42 +456,27 @@
     ]
    },
    {
-    "id": 102624997,
+    "id": 102625003,
     "comp": "CAFCC",
     "compAr": "كأس الكونفدرالية الأفريقية",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-20T19:00:00Z",
+    "utc": "2026-12-19T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "اتحاد الجزائر",
-    "away": "الصفاقسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-    "status": "SCHEDULED",
+    "dateLabel": "امبارح",
+    "day": "2026-12-19",
+    "home": "دوربان سيتي",
+    "away": "الأهلي طرابلس",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
+    "status": "FINISHED",
     "matchday": 3,
     "basic": true,
     "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102625002,
-    "comp": "CAFCC",
-    "compAr": "كأس الكونفدرالية الأفريقية",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
-    "utc": "2026-12-20T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-20",
-    "home": "ريال باماكو",
-    "away": "بلاك بولز",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/1183km1791908482.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
-    "status": "SCHEDULED",
-    "matchday": 3,
-    "basic": true,
-    "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     0,
+     5
+    ]
    }
   ]
  },
