@@ -508,11 +508,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797803453.0032945,
+  "ts": 1797806825.6761112,
   "rows": []
  },
  "KSA": {
-  "ts": 1797803453.0032945,
+  "ts": 1797806825.6761112,
   "rows": [
    {
     "id": 102573379,
@@ -521,7 +521,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-21T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-21",
     "home": "الرياض",
     "away": "الهلال",
@@ -534,36 +534,13 @@
     "text": ""
    },
    {
-    "id": 102573440,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T14:45:00Z",
-    "cairo": "4:45 م",
-    "dateLabel": "الجمعة 18 ديسمبر",
-    "day": "2026-12-18",
-    "home": "التعاون",
-    "away": "Al-Faisaly",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a81pz21646835057.png",
-    "status": "FINISHED",
-    "matchday": 16,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     2,
-     0
-    ]
-   },
-   {
     "id": 102573377,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-21T17:00:00Z",
     "cairo": "7:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-21",
     "home": "الاتحاد",
     "away": "الشباب",
@@ -574,34 +551,11 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102573436,
-    "comp": "KSA",
-    "compAr": "الدوري السعودي للمحترفين",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2026-12-18T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "الجمعة 18 ديسمبر",
-    "day": "2026-12-18",
-    "home": "الخليج",
-    "away": "Al-Diriyah",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/mvf6ga1755192630.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0m7ub31782452735.png",
-    "status": "FINISHED",
-    "matchday": 16,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     5
-    ]
    }
   ]
  },
  "KSC": {
-  "ts": 1797803453.0032945,
+  "ts": 1797806825.6761112,
   "rows": []
  },
  "MAR": {
