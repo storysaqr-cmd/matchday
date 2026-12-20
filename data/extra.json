@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1797799258.0329769,
+  "ts": 1797802892.870943,
   "rows": [
    {
     "id": 102561180,
@@ -195,11 +195,11 @@
   ]
  },
  "EGC": {
-  "ts": 1797799258.0329769,
+  "ts": 1797802892.870943,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1797799258.0329769,
+  "ts": 1797802892.870943,
   "rows": [
    {
     "id": 102624769,
@@ -388,8 +388,31 @@
   ]
  },
  "CAFCC": {
-  "ts": 1797799258.0329769,
+  "ts": 1797802892.870943,
   "rows": [
+   {
+    "id": 102624997,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2026-12-20T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-20",
+    "home": "اتحاد الجزائر",
+    "away": "الصفاقسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+    "status": "FINISHED",
+    "matchday": 3,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     2
+    ]
+   },
    {
     "id": 102635597,
     "comp": "CAFCC",
