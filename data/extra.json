@@ -651,7 +651,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1797793860.578732,
+  "ts": 1797797472.9019165,
   "rows": [
    {
     "id": 102653797,
@@ -671,6 +671,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102653796,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-20T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-20",
+    "home": "RCA Zemamra",
+    "away": "Kawkab Marrakech",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "id": 102653793,
@@ -801,7 +824,7 @@
   ]
  },
  "TUN": {
-  "ts": 1797793860.578732,
+  "ts": 1797797472.9019165,
   "rows": [
    {
     "id": 102553699,
@@ -978,7 +1001,7 @@
   ]
  },
  "ALG": {
-  "ts": 1797793860.578732,
+  "ts": 1797797472.9019165,
   "rows": [
    {
     "id": 102558967,
@@ -1117,7 +1140,7 @@
   ]
  },
  "QAT": {
-  "ts": 1797793860.578732,
+  "ts": 1797797472.9019165,
   "rows": []
  }
 }
