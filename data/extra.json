@@ -294,11 +294,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797965459.6457467,
+  "ts": 1797969054.795748,
   "rows": []
  },
  "KSA": {
-  "ts": 1797965459.6457467,
+  "ts": 1797969054.795748,
   "rows": [
    {
     "id": 102573447,
@@ -343,6 +343,25 @@
     ]
    },
    {
+    "id": 102573448,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2026-12-31T17:00:00Z",
+    "cairo": "7:00 م",
+    "dateLabel": "الخميس 31 ديسمبر",
+    "day": "2026-12-31",
+    "home": "الاتحاد",
+    "away": "التعاون",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8n1t1j1755192418.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/rlsmp91646835052.png",
+    "status": "SCHEDULED",
+    "matchday": 17,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
     "id": 102573451,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
@@ -366,8 +385,8 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2027-01-01T17:30:00Z",
-    "cairo": "7:30 م",
+    "utc": "2027-01-01T16:30:00Z",
+    "cairo": "6:30 م",
     "dateLabel": "الجمعة 1 يناير",
     "day": "2027-01-01",
     "home": "النصر",
@@ -400,6 +419,25 @@
     "text": ""
    },
    {
+    "id": 102573452,
+    "comp": "KSA",
+    "compAr": "الدوري السعودي للمحترفين",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
+    "utc": "2027-01-01T14:00:00Z",
+    "cairo": "4:00 م",
+    "dateLabel": "الجمعة 1 يناير",
+    "day": "2027-01-01",
+    "home": "نيوم",
+    "away": "الأهلي السعودي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/4luwe11737685220.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1bbtgb1755192301.png",
+    "status": "SCHEDULED",
+    "matchday": 17,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
     "id": 102573445,
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
@@ -423,8 +461,8 @@
     "comp": "KSA",
     "compAr": "الدوري السعودي للمحترفين",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
-    "utc": "2027-01-02T17:30:00Z",
-    "cairo": "7:30 م",
+    "utc": "2027-01-02T16:30:00Z",
+    "cairo": "6:30 م",
     "dateLabel": "السبت 2 يناير",
     "day": "2027-01-02",
     "home": "القادسية",
@@ -482,7 +520,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797965459.6457467,
+  "ts": 1797969054.795748,
   "rows": []
  },
  "MAR": {
