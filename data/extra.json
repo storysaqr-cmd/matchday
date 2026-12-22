@@ -529,11 +529,11 @@
   ]
  },
  "AFCON": {
-  "ts": 1797976275.765029,
+  "ts": 1797979854.569627,
   "rows": []
  },
  "KSA": {
-  "ts": 1797976275.765029,
+  "ts": 1797979854.569627,
   "rows": [
    {
     "id": 102573447,
@@ -561,7 +561,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-21T17:00:00Z",
     "cairo": "7:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الاثنين 21 ديسمبر",
     "day": "2026-12-21",
     "home": "الاتحاد",
     "away": "الشباب",
@@ -736,7 +736,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png",
     "utc": "2026-12-21T14:45:00Z",
     "cairo": "4:45 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الاثنين 21 ديسمبر",
     "day": "2026-12-21",
     "home": "الرياض",
     "away": "الهلال",
@@ -755,7 +755,7 @@
   ]
  },
  "KSC": {
-  "ts": 1797976275.765029,
+  "ts": 1797979854.569627,
   "rows": []
  },
  "MAR": {
