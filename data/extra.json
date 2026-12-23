@@ -740,27 +740,8 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798041660.5126226,
+  "ts": 1798045183.4408898,
   "rows": [
-   {
-    "id": 102653797,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-23T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-23",
-    "home": "نهضة بركان",
-    "away": "Widad Temara",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102653798,
     "comp": "MAR",
@@ -821,7 +802,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798041660.5126226,
+  "ts": 1798045183.4408898,
   "rows": [
    {
     "id": 102553704,
@@ -891,7 +872,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798041660.5126226,
+  "ts": 1798045183.4408898,
   "rows": [
    {
     "id": 102558953,
@@ -957,7 +938,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798041660.5126226,
+  "ts": 1798045183.4408898,
   "rows": [
    {
     "id": 102629917,
