@@ -759,7 +759,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798030588.3225632,
+  "ts": 1798034455.2341413,
   "rows": [
    {
     "id": 102653797,
@@ -840,21 +840,21 @@
   ]
  },
  "TUN": {
-  "ts": 1798030588.3225632,
+  "ts": 1798034455.2341413,
   "rows": [
    {
-    "id": 102553703,
+    "id": 102553704,
     "comp": "TUN",
     "compAr": "الدوري التونسي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-23T13:00:00Z",
+    "utc": "2026-12-24T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-23",
-    "home": "AS Marsa",
-    "away": "النادي الأفريقي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+    "dateLabel": "بكرة",
+    "day": "2026-12-24",
+    "home": "Olympique Béja",
+    "away": "الصفاقسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
     "status": "SCHEDULED",
     "matchday": 11,
     "basic": true,
@@ -883,30 +883,11 @@
      3,
      0
     ]
-   },
-   {
-    "id": 102553704,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-24T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-24",
-    "home": "Olympique Béja",
-    "away": "الصفاقسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
    }
   ]
  },
  "ALG": {
-  "ts": 1798030588.3225632,
+  "ts": 1798034455.2341413,
   "rows": [
    {
     "id": 102558953,
@@ -972,7 +953,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798030588.3225632,
+  "ts": 1798034455.2341413,
   "rows": [
    {
     "id": 102629917,
