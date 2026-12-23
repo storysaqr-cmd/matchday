@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798044053.2386947,
+  "ts": 1798047514.5139973,
   "rows": [
    {
     "id": 102561185,
@@ -20,6 +20,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102561184,
+    "comp": "EGY",
+    "compAr": "الدوري المصري الممتاز",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
+    "utc": "2026-12-23T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-23",
+    "home": "المصري",
+    "away": "الجونة",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
+    "status": "FINISHED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     5,
+     2
+    ]
    },
    {
     "id": 102561180,
@@ -192,11 +215,11 @@
   ]
  },
  "EGC": {
-  "ts": 1798044053.2386947,
+  "ts": 1798047514.5139973,
   "rows": []
  },
  "CAFCL": {
-  "ts": 1798044053.2386947,
+  "ts": 1798047514.5139973,
   "rows": [
    {
     "id": 102624770,
@@ -353,7 +376,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798044053.2386947,
+  "ts": 1798047514.5139973,
   "rows": [
    {
     "id": 102625004,
