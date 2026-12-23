@@ -725,7 +725,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798052451.6610956,
+  "ts": 1798056052.1200526,
   "rows": [
    {
     "id": 102653799,
@@ -791,7 +791,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798052451.6610956,
+  "ts": 1798056052.1200526,
   "rows": [
    {
     "id": 102553704,
@@ -861,7 +861,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798052451.6610956,
+  "ts": 1798056052.1200526,
   "rows": [
    {
     "id": 102558953,
@@ -927,7 +927,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798052451.6610956,
+  "ts": 1798056052.1200526,
   "rows": [
    {
     "id": 102629917,
@@ -942,101 +942,6 @@
     "away": "Al-Shahaniya",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/0h7hsd1784570223.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/k70rdq1787934947.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102629918,
-    "comp": "QAT",
-    "compAr": "دوري نجوم قطر",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/howrkx1796448219.png",
-    "utc": "2027-01-07T16:30:00Z",
-    "cairo": "6:30 م",
-    "dateLabel": "الخميس 7 يناير",
-    "day": "2027-01-07",
-    "home": "Lusail",
-    "away": "Al-Ahli Doha",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/3w9syb1787934376.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/k9f8x71787934388.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102629919,
-    "comp": "QAT",
-    "compAr": "دوري نجوم قطر",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/howrkx1796448219.png",
-    "utc": "2027-01-08T14:30:00Z",
-    "cairo": "4:30 م",
-    "dateLabel": "الجمعة 8 يناير",
-    "day": "2027-01-08",
-    "home": "Al-Shamal",
-    "away": "الغرافة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/qghkxn1720532526.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a2gm031796080607.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102629920,
-    "comp": "QAT",
-    "compAr": "دوري نجوم قطر",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/howrkx1796448219.png",
-    "utc": "2027-01-08T16:30:00Z",
-    "cairo": "6:30 م",
-    "dateLabel": "الجمعة 8 يناير",
-    "day": "2027-01-08",
-    "home": "العربي",
-    "away": "الدحيل",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/9tudph1693026180.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/n1vtjm1577985347.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102629921,
-    "comp": "QAT",
-    "compAr": "دوري نجوم قطر",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/howrkx1796448219.png",
-    "utc": "2027-01-09T14:30:00Z",
-    "cairo": "4:30 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
-    "home": "السد",
-    "away": "Qatar SC",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/908a011774579337.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102629922,
-    "comp": "QAT",
-    "compAr": "دوري نجوم قطر",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/howrkx1796448219.png",
-    "utc": "2027-01-09T16:30:00Z",
-    "cairo": "6:30 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
-    "home": "الريان",
-    "away": "Al-Wakrah",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/hvb3r41653090047.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gymffo1784570237.png",
     "status": "SCHEDULED",
     "matchday": 13,
     "basic": true,
