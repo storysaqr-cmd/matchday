@@ -725,7 +725,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798063268.303919,
+  "ts": 1798066855.0554872,
   "rows": [
    {
     "id": 102653800,
@@ -745,6 +745,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102653799,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-23T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-23",
+    "home": "الجيش الملكي",
+    "away": "Amal Tiznit",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     0
+    ]
    },
    {
     "id": 102653797,
@@ -795,7 +818,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798063268.303919,
+  "ts": 1798066855.0554872,
   "rows": [
    {
     "id": 102553704,
@@ -865,7 +888,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798063268.303919,
+  "ts": 1798066855.0554872,
   "rows": [
    {
     "id": 102558953,
@@ -931,7 +954,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798063268.303919,
+  "ts": 1798066855.0554872,
   "rows": [
    {
     "id": 102629917,
