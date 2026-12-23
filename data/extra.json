@@ -725,27 +725,8 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798048859.084011,
+  "ts": 1798052451.6610956,
   "rows": [
-   {
-    "id": 102653798,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-23T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-23",
-    "home": "المغرب الفاسي",
-    "away": "Moghreb Tétouan",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
    {
     "id": 102653799,
     "comp": "MAR",
@@ -764,6 +745,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102653797,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-23T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-23",
+    "home": "نهضة بركان",
+    "away": "Widad Temara",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "id": 102653800,
@@ -787,7 +791,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798048859.084011,
+  "ts": 1798052451.6610956,
   "rows": [
    {
     "id": 102553704,
@@ -857,7 +861,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798048859.084011,
+  "ts": 1798052451.6610956,
   "rows": [
    {
     "id": 102558953,
@@ -923,7 +927,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798048859.084011,
+  "ts": 1798052451.6610956,
   "rows": [
    {
     "id": 102629917,
