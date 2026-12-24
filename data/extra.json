@@ -881,7 +881,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798135255.3778381,
+  "ts": 1798138866.139489,
   "rows": [
    {
     "id": 102653801,
@@ -898,25 +898,6 @@
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
     "status": "SCHEDULED",
     "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102653800,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-24T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-24",
-    "home": "الرجاء",
-    "away": "Wydad Casablanca",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
-    "status": "SCHEDULED",
-    "matchday": 11,
     "basic": true,
     "pre": {},
     "text": ""
@@ -1126,7 +1107,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798135255.3778381,
+  "ts": 1798138866.139489,
   "rows": [
    {
     "id": 102553707,
@@ -1352,7 +1333,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798135255.3778381,
+  "ts": 1798138866.139489,
   "rows": [
    {
     "id": 102558953,
@@ -1418,7 +1399,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798135255.3778381,
+  "ts": 1798138866.139489,
   "rows": [
    {
     "id": 102629917,
