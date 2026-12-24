@@ -725,7 +725,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798117253.7303922,
+  "ts": 1798120854.005576,
   "rows": [
    {
     "id": 102653800,
@@ -818,7 +818,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798117253.7303922,
+  "ts": 1798120854.005576,
   "rows": [
    {
     "id": 102553707,
@@ -838,29 +838,6 @@
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102553703,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-23T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-23",
-    "home": "AS Marsa",
-    "away": "النادي الأفريقي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-    "status": "FINISHED",
-    "matchday": 11,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     0,
-     1
-    ]
    },
    {
     "id": 102553712,
@@ -1019,28 +996,32 @@
     ]
    },
    {
-    "id": 102553704,
+    "id": 102553703,
     "comp": "TUN",
     "compAr": "الدوري التونسي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-24T13:00:00Z",
+    "utc": "2026-12-23T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-24",
-    "home": "Olympique Béja",
-    "away": "الصفاقسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/zhofzo1607356608.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
-    "status": "SCHEDULED",
+    "dateLabel": "امبارح",
+    "day": "2026-12-23",
+    "home": "AS Marsa",
+    "away": "النادي الأفريقي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/479oun1691565385.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+    "status": "FINISHED",
     "matchday": 11,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     0,
+     1
+    ]
    }
   ]
  },
  "ALG": {
-  "ts": 1798117253.7303922,
+  "ts": 1798120854.005576,
   "rows": [
    {
     "id": 102558953,
@@ -1106,7 +1087,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798117253.7303922,
+  "ts": 1798120854.005576,
   "rows": [
    {
     "id": 102629917,
