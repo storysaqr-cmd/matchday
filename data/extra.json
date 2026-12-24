@@ -706,8 +706,27 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798131653.368189,
+  "ts": 1798135255.3778381,
   "rows": [
+   {
+    "id": 102653801,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-25T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-25",
+    "home": "Kawkab Marrakech",
+    "away": "FUS Rabat",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/vxk3aj1551518378.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
    {
     "id": 102653800,
     "comp": "MAR",
@@ -728,27 +747,137 @@
     "text": ""
    },
    {
-    "id": 102653799,
+    "id": 102653802,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-23T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-23",
-    "home": "الجيش الملكي",
-    "away": "Amal Tiznit",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-    "status": "FINISHED",
-    "matchday": 11,
+    "utc": "2026-12-26T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 26 ديسمبر",
+    "day": "2026-12-26",
+    "home": "Union Touarga Sport",
+    "away": "RCA Zemamra",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/y9wy0z1743053322.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/kuboz21791791093.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
     "basic": true,
     "pre": {},
-    "text": "",
-    "score": [
-     2,
-     0
-    ]
+    "text": ""
+   },
+   {
+    "id": 102653803,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-26T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "السبت 26 ديسمبر",
+    "day": "2026-12-26",
+    "home": "Moghreb Tétouan",
+    "away": "الجيش الملكي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/rv29gp1653311570.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653804,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-26T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "السبت 26 ديسمبر",
+    "day": "2026-12-26",
+    "home": "CODM de Meknès",
+    "away": "المغرب الفاسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653805,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-27T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "الأحد 27 ديسمبر",
+    "day": "2026-12-27",
+    "home": "Amal Tiznit",
+    "away": "الرجاء",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653806,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-27T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "الأحد 27 ديسمبر",
+    "day": "2026-12-27",
+    "home": "Wydad Casablanca",
+    "away": "Hassania Agadir",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653807,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-27T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "الأحد 27 ديسمبر",
+    "day": "2026-12-27",
+    "home": "Widad Temara",
+    "away": "IR Tanger",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653808,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-27T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "الأحد 27 ديسمبر",
+    "day": "2026-12-27",
+    "home": "Difaâ Hassani El Jadidi",
+    "away": "نهضة بركان",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
    },
    {
     "id": 102653797,
@@ -795,11 +924,34 @@
      1,
      0
     ]
+   },
+   {
+    "id": 102653799,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-23T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "امبارح",
+    "day": "2026-12-23",
+    "home": "الجيش الملكي",
+    "away": "Amal Tiznit",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     0
+    ]
    }
   ]
  },
  "TUN": {
-  "ts": 1798131653.368189,
+  "ts": 1798135255.3778381,
   "rows": [
    {
     "id": 102553707,
@@ -1025,7 +1177,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798131653.368189,
+  "ts": 1798135255.3778381,
   "rows": [
    {
     "id": 102558953,
@@ -1091,7 +1243,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798131653.368189,
+  "ts": 1798135255.3778381,
   "rows": [
    {
     "id": 102629917,
