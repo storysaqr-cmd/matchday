@@ -835,7 +835,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798203675.5305245,
+  "ts": 1798207292.5062094,
   "rows": [
    {
     "id": 102653801,
@@ -1084,7 +1084,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798203675.5305245,
+  "ts": 1798207292.5062094,
   "rows": [
    {
     "id": 102553709,
@@ -1099,44 +1099,6 @@
     "away": "الترجي التونسي",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vrk6l01589898068.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553712,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-25T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-25",
-    "home": "Stade Tunisien",
-    "away": "JS El Omrane",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ig19641753933662.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0sgi751753933510.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102553707,
-    "comp": "TUN",
-    "compAr": "الدوري التونسي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
-    "utc": "2026-12-25T13:00:00Z",
-    "cairo": "3:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-25",
-    "home": "CA Bizertin",
-    "away": "Sakiet Eddaïer",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -1241,7 +1203,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798203675.5305245,
+  "ts": 1798207292.5062094,
   "rows": [
    {
     "id": 102558953,
@@ -1284,7 +1246,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798203675.5305245,
+  "ts": 1798207292.5062094,
   "rows": [
    {
     "id": 102629917,
