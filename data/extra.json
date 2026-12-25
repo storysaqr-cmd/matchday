@@ -835,7 +835,7 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798225256.4770572,
+  "ts": 1798228887.993271,
   "rows": [
    {
     "id": 102653802,
@@ -996,7 +996,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798225256.4770572,
+  "ts": 1798228887.993271,
   "rows": [
    {
     "id": 102553709,
@@ -1161,7 +1161,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798225256.4770572,
+  "ts": 1798228887.993271,
   "rows": [
    {
     "id": 102558911,
@@ -1181,6 +1181,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558953,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-25T17:00:00Z",
+    "cairo": "7:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-25",
+    "home": "اتحاد الجزائر",
+    "away": "مولودية الجزائر",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
+    "status": "FINISHED",
+    "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     0
+    ]
    },
    {
     "id": 102558951,
@@ -1204,7 +1227,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798225256.4770572,
+  "ts": 1798228887.993271,
   "rows": [
    {
     "id": 102629917,
