@@ -824,21 +824,21 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798311662.8924146,
+  "ts": 1798315259.379181,
   "rows": [
    {
-    "id": 102653804,
+    "id": 102653805,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-26T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-26",
-    "home": "CODM de Meknès",
-    "away": "المغرب الفاسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+    "utc": "2026-12-27T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-27",
+    "home": "Amal Tiznit",
+    "away": "الرجاء",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -892,18 +892,18 @@
     ]
    },
    {
-    "id": 102653805,
+    "id": 102653804,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-27T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-27",
-    "home": "Amal Tiznit",
-    "away": "الرجاء",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+    "utc": "2026-12-26T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-26",
+    "home": "CODM de Meknès",
+    "away": "المغرب الفاسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/up66n11791791189.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -970,7 +970,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798311662.8924146,
+  "ts": 1798315259.379181,
   "rows": [
    {
     "id": 102553708,
@@ -1143,7 +1143,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798311662.8924146,
+  "ts": 1798315259.379181,
   "rows": [
    {
     "id": 102558965,
@@ -1163,6 +1163,29 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102558911,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2026-12-26T17:00:00Z",
+    "cairo": "7:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-26",
+    "home": "شباب بلوزداد",
+    "away": "Olympique Akbou",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
+    "status": "FINISHED",
+    "matchday": 6,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     2,
+     1
+    ]
    },
    {
     "id": 102558960,
@@ -1186,7 +1209,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798311662.8924146,
+  "ts": 1798315259.379181,
   "rows": [
    {
     "id": 102629917,
