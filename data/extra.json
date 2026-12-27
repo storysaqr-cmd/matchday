@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798407057.8858266,
+  "ts": 1798410659.008116,
   "rows": [
    {
     "id": 102561190,
@@ -9,7 +9,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-28T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-28",
     "home": "الجونة",
     "away": "غزل المحلة",
@@ -28,7 +28,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-27T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-27",
     "home": "بيراميدز",
     "away": "الزمالك",
@@ -51,7 +51,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-27T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-27",
     "home": "إنبي",
     "away": "البنك الأهلي",
@@ -74,7 +74,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-27T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-27",
     "home": "مودرن سبورت",
     "away": "المصري",
@@ -94,7 +94,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-28T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-28",
     "home": "المقاولون العرب",
     "away": "أبو قير للأسمدة",
@@ -113,7 +113,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-28T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-28",
     "home": "زد",
     "away": "سموحة",
@@ -132,7 +132,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-28T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-28",
     "home": "القناة",
     "away": "بتروجت",
@@ -151,7 +151,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-28T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2026-12-28",
     "home": "الأهلي",
     "away": "الاتحاد السكندري",
@@ -170,7 +170,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "الثلاثاء 29 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-29",
     "home": "وادي دجلة",
     "away": "بترول أسيوط",
@@ -189,7 +189,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "الثلاثاء 29 ديسمبر",
+    "dateLabel": "بكرة",
     "day": "2026-12-29",
     "home": "طلائع الجيش",
     "away": "سيراميكا كليوباترا",
@@ -204,7 +204,7 @@
   ]
  },
  "EGC": {
-  "ts": 1798407057.8858266,
+  "ts": 1798410659.008116,
   "rows": [
    {
     "id": 102606386,
@@ -300,11 +300,68 @@
     "basic": true,
     "pre": {},
     "text": ""
+   },
+   {
+    "id": 102606391,
+    "comp": "EGC",
+    "compAr": "كأس الرابطة المصرية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nvw1fl1645320012.png",
+    "utc": "2027-01-14T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "الخميس 14 يناير",
+    "day": "2027-01-14",
+    "home": "أبو قير للأسمدة",
+    "away": "المصري",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102606392,
+    "comp": "EGC",
+    "compAr": "كأس الرابطة المصرية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nvw1fl1645320012.png",
+    "utc": "2027-01-14T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "الخميس 14 يناير",
+    "day": "2027-01-14",
+    "home": "وادي دجلة",
+    "away": "طلائع الجيش",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102606393,
+    "comp": "EGC",
+    "compAr": "كأس الرابطة المصرية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nvw1fl1645320012.png",
+    "utc": "2027-01-14T18:00:00Z",
+    "cairo": "8:00 م",
+    "dateLabel": "الخميس 14 يناير",
+    "day": "2027-01-14",
+    "home": "غزل المحلة",
+    "away": "بتروجت",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
    }
   ]
  },
  "CAFCL": {
-  "ts": 1798407057.8858266,
+  "ts": 1798410659.008116,
   "rows": [
    {
     "id": 102624770,
@@ -461,7 +518,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798407057.8858266,
+  "ts": 1798410659.008116,
   "rows": [
    {
     "id": 102625004,
