@@ -797,10 +797,29 @@
   "rows": []
  },
  "MAR": {
-  "ts": 1798390865.8002443,
+  "ts": 1798394466.259451,
   "rows": [
    {
-    "id": 102653806,
+    "id": 102653808,
+    "comp": "MAR",
+    "compAr": "الدوري المغربي",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
+    "utc": "2026-12-27T20:00:00Z",
+    "cairo": "10:00 م",
+    "dateLabel": "النهاردة",
+    "day": "2026-12-27",
+    "home": "Difaâ Hassani El Jadidi",
+    "away": "نهضة بركان",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "status": "SCHEDULED",
+    "matchday": 12,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102653807,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
@@ -808,10 +827,10 @@
     "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-27",
-    "home": "Wydad Casablanca",
-    "away": "Hassania Agadir",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
+    "home": "Widad Temara",
+    "away": "IR Tanger",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -911,7 +930,7 @@
     ]
    },
    {
-    "id": 102653807,
+    "id": 102653806,
     "comp": "MAR",
     "compAr": "الدوري المغربي",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
@@ -919,29 +938,10 @@
     "cairo": "8:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-27",
-    "home": "Widad Temara",
-    "away": "IR Tanger",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/mv4lnb1551975475.png",
-    "status": "SCHEDULED",
-    "matchday": 12,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
-    "id": 102653808,
-    "comp": "MAR",
-    "compAr": "الدوري المغربي",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/bhuork1638558615.png",
-    "utc": "2026-12-27T20:00:00Z",
-    "cairo": "10:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-27",
-    "home": "Difaâ Hassani El Jadidi",
-    "away": "نهضة بركان",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/v8y3qa1638560041.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png",
+    "home": "Wydad Casablanca",
+    "away": "Hassania Agadir",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/vio4271750784379.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/0ps0811573417879.png",
     "status": "SCHEDULED",
     "matchday": 12,
     "basic": true,
@@ -951,7 +951,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798390865.8002443,
+  "ts": 1798394466.259451,
   "rows": [
    {
     "id": 102553715,
@@ -1292,7 +1292,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798390865.8002443,
+  "ts": 1798394466.259451,
   "rows": [
    {
     "id": 102558965,
@@ -1358,7 +1358,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798390865.8002443,
+  "ts": 1798394466.259451,
   "rows": [
    {
     "id": 102629917,
