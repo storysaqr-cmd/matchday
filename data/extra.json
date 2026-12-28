@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798432259.7905943,
+  "ts": 1798435857.6743457,
   "rows": [
    {
     "id": 102561190,
@@ -203,7 +203,7 @@
   ]
  },
  "EGC": {
-  "ts": 1798432259.7905943,
+  "ts": 1798435857.6743457,
   "rows": [
    {
     "id": 102606386,
@@ -360,15 +360,34 @@
   ]
  },
  "CAFCL": {
-  "ts": 1798432259.7905943,
+  "ts": 1798435857.6743457,
   "rows": [
+   {
+    "id": 102624775,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2027-01-09T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "يانج أفريكانز",
+    "away": "الزمالك",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
    {
     "id": 102624770,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
-    "cairo": "6:00 م",
+    "utc": "2027-01-09T19:00:00Z",
+    "cairo": "9:00 م",
     "dateLabel": "السبت 9 يناير",
     "day": "2027-01-09",
     "home": "مولودية الجزائر",
@@ -401,25 +420,6 @@
     "text": ""
    },
    {
-    "id": 102624772,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
-    "home": "حوروية",
-    "away": "المغرب الفاسي",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
-    "status": "SCHEDULED",
-    "matchday": 4,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
     "id": 102624773,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
@@ -439,14 +439,33 @@
     "text": ""
    },
    {
+    "id": 102624772,
+    "comp": "CAFCL",
+    "compAr": "دوري أبطال أفريقيا",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+    "utc": "2027-01-10T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
+    "home": "حوروية",
+    "away": "المغرب الفاسي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
     "id": 102624774,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
+    "utc": "2027-01-10T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
     "home": "الهلال السوداني",
     "away": "بيراميدز",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png",
@@ -458,33 +477,14 @@
     "text": ""
    },
    {
-    "id": 102624775,
-    "comp": "CAFCL",
-    "compAr": "دوري أبطال أفريقيا",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
-    "home": "يانج أفريكانز",
-    "away": "الزمالك",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-    "status": "SCHEDULED",
-    "matchday": 4,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
     "id": 102624776,
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
+    "utc": "2027-01-10T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
     "home": "نواذيبو",
     "away": "Wiliete",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png",
@@ -500,10 +500,10 @@
     "comp": "CAFCL",
     "compAr": "دوري أبطال أفريقيا",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
-    "utc": "2027-01-09T16:00:00Z",
-    "cairo": "6:00 م",
-    "dateLabel": "السبت 9 يناير",
-    "day": "2027-01-09",
+    "utc": "2027-01-10T13:00:00Z",
+    "cairo": "3:00 م",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
     "home": "سيمبا",
     "away": "نهضة بركان",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/52p6sd1790008641.png",
@@ -517,7 +517,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798432259.7905943,
+  "ts": 1798435857.6743457,
   "rows": [
    {
     "id": 102625004,
