@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798421459.7309194,
+  "ts": 1798425003.2216184,
   "rows": [
    {
     "id": 102561190,
@@ -203,7 +203,7 @@
   ]
  },
  "EGC": {
-  "ts": 1798421459.7309194,
+  "ts": 1798425003.2216184,
   "rows": [
    {
     "id": 102606386,
@@ -360,7 +360,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1798421459.7309194,
+  "ts": 1798425003.2216184,
   "rows": [
    {
     "id": 102624770,
@@ -517,8 +517,161 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798421459.7309194,
-  "rows": []
+  "ts": 1798425003.2216184,
+  "rows": [
+   {
+    "id": 102625004,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "الرجاء",
+    "away": "الأهلي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625005,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "الصفاقسي",
+    "away": "اتحاد الجزائر",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625006,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "كارا",
+    "away": "بريميرو دي أغوستو",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/sg4l811653069283.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625007,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "أزام",
+    "away": "الجيش الملكي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625008,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "الأهلي طرابلس",
+    "away": "دوربان سيتي",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625009,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "بلاك بولز",
+    "away": "ريال باماكو",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/1183km1791908482.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102625010,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "سينجيدا بلاك ستارز",
+    "away": "ريد أروز",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102635598,
+    "comp": "CAFCC",
+    "compAr": "كأس الكونفدرالية الأفريقية",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+    "utc": "2027-01-09T16:00:00Z",
+    "cairo": "6:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "مانييما يونيون",
+    "away": "شباب بلوزداد",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+    "status": "SCHEDULED",
+    "matchday": 4,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   }
+  ]
  },
  "AFCON": {
   "ts": 1798422655.5760355,
