@@ -1,48 +1,25 @@
 {
  "EGY": {
-  "ts": 1798479059.5036542,
+  "ts": 1798482659.9268792,
   "rows": [
    {
-    "id": 102561197,
+    "id": 102561196,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-28",
-    "home": "القناة",
-    "away": "بتروجت",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+    "utc": "2026-12-29T15:00:00Z",
+    "cairo": "5:00 م",
+    "dateLabel": "بكرة",
+    "day": "2026-12-29",
+    "home": "وادي دجلة",
+    "away": "بترول أسيوط",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
     "status": "SCHEDULED",
     "matchday": 13,
     "basic": true,
     "pre": {},
     "text": ""
-   },
-   {
-    "id": 102561193,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "النهاردة",
-    "day": "2026-12-28",
-    "home": "المقاولون العرب",
-    "away": "أبو قير للأسمدة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
    },
    {
     "id": 102561191,
@@ -114,23 +91,27 @@
     ]
    },
    {
-    "id": 102561199,
+    "id": 102561193,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T18:00:00Z",
-    "cairo": "8:00 م",
+    "utc": "2026-12-28T15:00:00Z",
+    "cairo": "5:00 م",
     "dateLabel": "النهاردة",
     "day": "2026-12-28",
-    "home": "الأهلي",
-    "away": "الاتحاد السكندري",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "status": "SCHEDULED",
+    "home": "المقاولون العرب",
+    "away": "أبو قير للأسمدة",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+    "status": "FINISHED",
     "matchday": 13,
     "basic": true,
     "pre": {},
-    "text": ""
+    "text": "",
+    "score": [
+     1,
+     0
+    ]
    },
    {
     "id": 102561192,
@@ -171,25 +152,6 @@
     "text": ""
    },
    {
-    "id": 102561196,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-29T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "بكرة",
-    "day": "2026-12-29",
-    "home": "وادي دجلة",
-    "away": "بترول أسيوط",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
-    "status": "SCHEDULED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": ""
-   },
-   {
     "id": 102561198,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
@@ -211,7 +173,7 @@
   ]
  },
  "EGC": {
-  "ts": 1798479059.5036542,
+  "ts": 1798482659.9268792,
   "rows": [
    {
     "id": 102606386,
@@ -368,7 +330,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1798479059.5036542,
+  "ts": 1798482659.9268792,
   "rows": [
    {
     "id": 102624775,
@@ -525,7 +487,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798479059.5036542,
+  "ts": 1798482659.9268792,
   "rows": [
    {
     "id": 102625004,
