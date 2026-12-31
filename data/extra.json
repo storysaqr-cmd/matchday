@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798675776.9818585,
+  "ts": 1798726836.7196367,
   "rows": [
    {
     "id": 102561200,
@@ -1039,7 +1039,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798656602.5383825,
+  "ts": 1798726836.7196367,
   "rows": [
    {
     "id": 102553715,
@@ -1196,7 +1196,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798656602.5383825,
+  "ts": 1798726836.7196367,
   "rows": [
    {
     "id": 102558951,
@@ -1205,68 +1205,121 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2026-12-30T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "النهاردة",
+    "dateLabel": "امبارح",
     "day": "2026-12-30",
     "home": "شباب بلوزداد",
     "away": "CS Constantine",
     "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
     "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/2kve241695448896.png",
-    "status": "SCHEDULED",
+    "status": "FINISHED",
     "matchday": 11,
+    "basic": true,
+    "pre": {},
+    "text": "",
+    "score": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 102558988,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2027-01-09T12:00:00Z",
+    "cairo": "2:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "Olympique Akbou",
+    "away": "Khenchela",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/hl8efx1729785429.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/zcso871695448718.png",
+    "status": "SCHEDULED",
+    "matchday": 15,
     "basic": true,
     "pre": {},
     "text": ""
    },
    {
-    "id": 102558960,
+    "id": 102558990,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-29T19:00:00Z",
-    "cairo": "9:00 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-29",
-    "home": "مولودية الجزائر",
-    "away": "JS Saoura",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
-    "status": "FINISHED",
-    "matchday": 12,
+    "utc": "2027-01-09T12:00:00Z",
+    "cairo": "2:00 م",
+    "dateLabel": "السبت 9 يناير",
+    "day": "2027-01-09",
+    "home": "JS El Biar",
+    "away": "MB Rouissat",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/37vej71785948348.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gyyiic1754241657.png",
+    "status": "SCHEDULED",
+    "matchday": 15,
     "basic": true,
     "pre": {},
-    "text": "",
-    "score": [
-     3,
-     3
-    ]
+    "text": ""
    },
    {
-    "id": 102558965,
+    "id": 102558984,
     "comp": "ALG",
     "compAr": "الدوري الجزائري",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
-    "utc": "2026-12-29T16:45:00Z",
-    "cairo": "6:45 م",
-    "dateLabel": "امبارح",
-    "day": "2026-12-29",
-    "home": "CR Témouchent",
-    "away": "اتحاد الجزائر",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/jznjj61785948641.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png",
-    "status": "FINISHED",
-    "matchday": 12,
+    "utc": "2027-01-10T19:00:00Z",
+    "cairo": "9:00 م",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
+    "home": "MC Oran",
+    "away": "شبيبة القبائل",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/p8j1gx1582571268.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/h3w0w71581543584.png",
+    "status": "SCHEDULED",
+    "matchday": 15,
     "basic": true,
     "pre": {},
-    "text": "",
-    "score": [
-     2,
-     0
-    ]
+    "text": ""
+   },
+   {
+    "id": 102558987,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2027-01-10T17:00:00Z",
+    "cairo": "7:00 م",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
+    "home": "JS Saoura",
+    "away": "ES Sétif",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/7tjuon1785948034.png",
+    "status": "SCHEDULED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": ""
+   },
+   {
+    "id": 102558989,
+    "comp": "ALG",
+    "compAr": "الدوري الجزائري",
+    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
+    "utc": "2027-01-10T14:00:00Z",
+    "cairo": "4:00 م",
+    "dateLabel": "الأحد 10 يناير",
+    "day": "2027-01-10",
+    "home": "ES Ben Aknoun",
+    "away": "ASO Chlef",
+    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/hfw2sj1688661028.png",
+    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/8idcms1582571061.png",
+    "status": "SCHEDULED",
+    "matchday": 15,
+    "basic": true,
+    "pre": {},
+    "text": ""
    }
   ]
  },
  "QAT": {
-  "ts": 1798656602.5383825,
+  "ts": 1798726836.7196367,
   "rows": [
    {
     "id": 102629917,
