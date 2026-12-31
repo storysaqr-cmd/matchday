@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798631781.8173673,
+  "ts": 1798675776.9818585,
   "rows": [
    {
     "id": 102561200,
@@ -28,7 +28,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 29 ديسمبر",
     "day": "2026-12-29",
     "home": "زد",
     "away": "سموحة",
@@ -216,105 +216,13 @@
     "text": ""
    },
    {
-    "id": 102561190,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "الاثنين 28 ديسمبر",
-    "day": "2026-12-28",
-    "home": "الجونة",
-    "away": "غزل المحلة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     0,
-     1
-    ]
-   },
-   {
-    "id": 102561193,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T15:00:00Z",
-    "cairo": "5:00 م",
-    "dateLabel": "الاثنين 28 ديسمبر",
-    "day": "2026-12-28",
-    "home": "المقاولون العرب",
-    "away": "أبو قير للأسمدة",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 102561197,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الاثنين 28 ديسمبر",
-    "day": "2026-12-28",
-    "home": "القناة",
-    "away": "بتروجت",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 102561199,
-    "comp": "EGY",
-    "compAr": "الدوري المصري الممتاز",
-    "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
-    "utc": "2026-12-28T18:00:00Z",
-    "cairo": "8:00 م",
-    "dateLabel": "الاثنين 28 ديسمبر",
-    "day": "2026-12-28",
-    "home": "الأهلي",
-    "away": "الاتحاد السكندري",
-    "homeCrest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-    "awayCrest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-    "status": "FINISHED",
-    "matchday": 13,
-    "basic": true,
-    "pre": {},
-    "text": "",
-    "score": [
-     3,
-     0
-    ]
-   },
-   {
     "id": 102561192,
     "comp": "EGY",
     "compAr": "الدوري المصري الممتاز",
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T18:00:00Z",
     "cairo": "8:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 29 ديسمبر",
     "day": "2026-12-29",
     "home": "مودرن سبورت",
     "away": "المصري",
@@ -337,7 +245,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 29 ديسمبر",
     "day": "2026-12-29",
     "home": "وادي دجلة",
     "away": "بترول أسيوط",
@@ -360,7 +268,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/v0iz601786057987.png",
     "utc": "2026-12-29T15:00:00Z",
     "cairo": "5:00 م",
-    "dateLabel": "امبارح",
+    "dateLabel": "الثلاثاء 29 ديسمبر",
     "day": "2026-12-29",
     "home": "طلائع الجيش",
     "away": "سيراميكا كليوباترا",
@@ -536,7 +444,7 @@
   ]
  },
  "CAFCL": {
-  "ts": 1798604244.3058364,
+  "ts": 1798675776.9818585,
   "rows": [
    {
     "id": 102624775,
@@ -693,7 +601,7 @@
   ]
  },
  "CAFCC": {
-  "ts": 1798604244.3058364,
+  "ts": 1798675776.9818585,
   "rows": [
    {
     "id": 102625004,
@@ -850,7 +758,7 @@
   ]
  },
  "AFCON": {
-  "ts": 1798604244.3058364,
+  "ts": 1798675776.9818585,
   "rows": []
  },
  "KSA": {
