@@ -1,6 +1,6 @@
 {
  "EGY": {
-  "ts": 1798822895.7272124,
+  "ts": 1798858456.7601368,
   "rows": [
    {
     "id": 102561200,
@@ -1031,7 +1031,7 @@
   ]
  },
  "TUN": {
-  "ts": 1798793828.7357726,
+  "ts": 1798858456.7601368,
   "rows": [
    {
     "id": 102553715,
@@ -1040,7 +1040,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "الترجي التونسي",
     "away": "CA Bizertin",
@@ -1059,7 +1059,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "ES Métlaoui",
     "away": "Sakiet Eddaïer",
@@ -1078,7 +1078,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "AS Marsa",
     "away": "Stade Tunisien",
@@ -1097,7 +1097,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "Olympique Béja",
     "away": "النادي الأفريقي",
@@ -1116,7 +1116,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-03T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "الصفاقسي",
     "away": "US Monastir",
@@ -1135,7 +1135,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-03T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "Étoile du Sahel",
     "away": "US Ben Guerdane",
@@ -1154,7 +1154,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-03T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "CS Hammam-Lif",
     "away": "Hammam-Sousse",
@@ -1173,7 +1173,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
     "utc": "2027-01-03T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "JS El Omrane",
     "away": "ES Zarzis",
@@ -1188,7 +1188,7 @@
   ]
  },
  "ALG": {
-  "ts": 1798793828.7357726,
+  "ts": 1798858456.7601368,
   "rows": [
    {
     "id": 102558977,
@@ -1197,7 +1197,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "US Biskra",
     "away": "Olympique Akbou",
@@ -1216,7 +1216,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-02T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "بكرة",
+    "dateLabel": "النهاردة",
     "day": "2027-01-02",
     "home": "MB Rouissat",
     "away": "MC Oran",
@@ -1235,7 +1235,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-03T19:00:00Z",
     "cairo": "9:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "مولودية الجزائر",
     "away": "شباب بلوزداد",
@@ -1254,7 +1254,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-03T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "ASO Chlef",
     "away": "JS Saoura",
@@ -1273,7 +1273,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-03T16:00:00Z",
     "cairo": "6:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "CR Témouchent",
     "away": "ES Ben Aknoun",
@@ -1292,7 +1292,7 @@
     "compEmblem": "https://r2.thesportsdb.com/images/media/league/badge/ac4ga11714895756.png",
     "utc": "2027-01-03T13:00:00Z",
     "cairo": "3:00 م",
-    "dateLabel": "الأحد 3 يناير",
+    "dateLabel": "بكرة",
     "day": "2027-01-03",
     "home": "Khenchela",
     "away": "JS El Biar",
@@ -1440,7 +1440,7 @@
   ]
  },
  "QAT": {
-  "ts": 1798793828.7357726,
+  "ts": 1798858456.7601368,
   "rows": [
    {
     "id": 102629917,
